@@ -1,0 +1,50 @@
+onit@73b7f7333af1:{run-worktree}/.ct/projects/notes$ treehouse get
+🌳 Setting up worktree...
+🌳 Entered worktree at {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes. T
+ype 'exit' to return.
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes$ cd --
+'{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes'
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes$ export
+ GOTMPDIR=/tmp/fm-trust-other-1797994/gotmp
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes$ export
+ COMPACT_ADVISER_DISABLE=1
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes$ export
+ FM_TASK_ID=trust-other-1797994
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes$ . '/tm
+p/fm-trust-other-1797994+28dddba3c75e55c5fb75a4bb4af24f208a07abbac4e12eb32556b5bf45b51a43/launch.s1796050974.1799442.21079.sh'
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Adding a new directory:
+
+ {run-worktree}/.ct/state/operational-inbox
+
+ This directory is part of the repository at ~/.no-mistakes/repos/91d79474e1a0.git. Trusting it trusts that whole repository, including its other
+ worktrees and subdirectories.
+
+ This session hasn't worked here before. Is this a directory you created or one you trust?
+
+ Claude Code'll be able to read, edit, and execute files here. Its skills, commands, and agents load and can run commands, and so can the git settings of its
+ repository. Your answer holds for this session. Starting Claude Code in this directory and trusting it there lasts, and covers its whole repository or
+ everything below it.
+
+ Security guide
+
+   No, exit
+   Yes, add it
+
+ Enter to confirm · Esc to cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

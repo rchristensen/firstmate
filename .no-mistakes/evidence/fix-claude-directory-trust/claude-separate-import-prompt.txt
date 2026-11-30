@@ -1,0 +1,50 @@
+/fm-trust-default-1578512+28dddba3c75e55c5fb75a4bb4af24f208a07abbac4e12eb32556b5bf45b51a43/launch.s1796050736.1578925.1258.sh'
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Adding a new directory:
+
+ {run-worktree}/.ct/state/operational-inbox
+
+ This directory is part of the repository at ~/.no-mistakes/repos/91d79474e1a0.git. Trusting it trusts that whole repository, including its other
+ worktrees and subdirectories.
+
+ This session hasn't worked here before. Is this a directory you created or one you trust?
+
+ Claude Code'll be able to read, edit, and execute files here. Its skills, commands, and agents load and can run commands, and so can the git settings of its
+ repository. Your answer holds for this session. Starting Claude Code in this directory and trusting it there lasts, and covers its whole repository or
+ everything below it.
+
+ Security guide
+
+ ❯ No, exit
+   Yes, add it
+
+ Enter to confirm · Esc to cancel
+To go on without it, start again with the same flags but without --add-dir {run-worktree}/.ct/state/o
+perational-inbox. Add --resume to pick up an earlier conversation.
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes$ cd -- '
+{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes'
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes$ export
+GOTMPDIR=/tmp/fm-trust-default-1578512/gotmp
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes$ export
+COMPACT_ADVISER_DISABLE=1
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes$ export
+FM_TASK_ID=trust-default-1578512
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/2/notes$ . '/tmp
+/fm-trust-default-1578512+28dddba3c75e55c5fb75a4bb4af24f208a07abbac4e12eb32556b5bf45b51a43/launch.s1796050743.1585571.22488.sh'
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Allow external CLAUDE.md file imports?
+
+  This project's CLAUDE.md or .claude/rules imports files outside the current working directory. Never allow this for third-party repositories.
+
+  External imports:
+    {run-worktree}/AGENTS.md
+
+  Important: Only use Claude Code with files you trust. Accessing untrusted files may pose security risks https://code.claude.com/docs/en/security
+
+  ❯ No, disable external imports
+    Yes, allow external imports
+
+  Enter to confirm · Esc to cancel
+

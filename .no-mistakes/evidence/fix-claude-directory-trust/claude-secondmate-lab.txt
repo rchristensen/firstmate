@@ -1,0 +1,34 @@
+{run-worktree}/.ct
+
+=== Secondmate scope ===
+scaffolded: {run-worktree}/.ct/data/trust-mateoff-1869084/brief.md (secondmate charter)
+home={run-worktree}/.claude-trust-lab/mate-off-1869084
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+spawned trust-mateoff-1869084 harness=claude kind=secondmate mode=secondmate yolo=off window=primary:fm-trust-mateoff-1869084 worktree={run-worktree}/.claude-trust-lab/mate-off-1869084
+  {run-worktree}/.claude-trust-lab/mate-off-1869084: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/state/trust-mateoff-1869084.inbox: {}
+  {run-worktree}/.ct: no broader trust
+  {run-worktree}/.ct/state: no broader trust
+  {run-worktree}/.ct/data/trust-mateoff-1869084: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-code-1869084: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-code-1869084/.agents/skills: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-off-1869084/state: no broader trust
+scaffolded: {run-worktree}/.ct/data/trust-mateon-1869084/brief.md (secondmate charter)
+home={run-worktree}/.claude-trust-lab/mate-on-1869084
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no live watcher process holds this home lock (last beat: 4s ago).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+spawned trust-mateon-1869084 harness=claude kind=secondmate mode=secondmate yolo=off window=primary:fm-trust-mateon-1869084 worktree={run-worktree}/.claude-trust-lab/mate-on-1869084
+  {run-worktree}/.claude-trust-lab/mate-on-1869084: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/state/trust-mateon-1869084.inbox: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct: no broader trust
+  {run-worktree}/.ct/state: no broader trust
+  {run-worktree}/.ct/data/trust-mateon-1869084: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-code-1869084: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-code-1869084/.agents/skills: no broader trust
+  {run-worktree}/.claude-trust-lab/mate-on-1869084/state: no broader trust

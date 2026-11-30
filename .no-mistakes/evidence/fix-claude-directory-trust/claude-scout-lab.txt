@@ -1,0 +1,96 @@
+{run-worktree}/.ct
+
+=== Default-off scout ===
+scaffolded: {run-worktree}/.ct/data/trust-default-1797994/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+spawned trust-default-1797994 harness=claude kind=scout window=primary:fm-trust-default-1797994 worktree={run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/9/notes
+Store for trust-default-1797994 (channel trust off):
+  {run-worktree}/.ct/state/operational-inbox: {}
+  {run-worktree}/.ct/state/trust-default-1797994.inbox: {}
+  {run-worktree}/.ct/data/trust-default-1797994: {}
+  {run-worktree}/.agents/skills: {}
+  {run-worktree}/.ct: no parent trust
+  {run-worktree}/.ct/state: no parent trust
+  {run-worktree}/.ct/data: no parent trust
+  {run-worktree}: no parent trust
+  {run-worktree}/.agents: no parent trust
+  {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/9/notes: workspace trust recorded
+  {run-worktree}/.ct/projects/notes: workspace trust recorded
+
+=== Other flag value remains off ===
+scaffolded: {run-worktree}/.ct/data/trust-other-1797994/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no live watcher process holds this home lock (last beat: 5s ago).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+spawned trust-other-1797994 harness=claude kind=scout window=primary:fm-trust-other-1797994 worktree={run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes
+Store for trust-other-1797994 (channel trust off):
+  {run-worktree}/.ct/state/operational-inbox: {}
+  {run-worktree}/.ct/state/trust-other-1797994.inbox: {}
+  {run-worktree}/.ct/data/trust-other-1797994: {}
+  {run-worktree}/.agents/skills: {}
+  {run-worktree}/.ct: no parent trust
+  {run-worktree}/.ct/state: no parent trust
+  {run-worktree}/.ct/data: no parent trust
+  {run-worktree}: no parent trust
+  {run-worktree}/.agents: no parent trust
+  {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/10/notes: workspace trust recorded
+  {run-worktree}/.ct/projects/notes: workspace trust recorded
+
+=== Relaunch after opting in ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+WARNING: watcher still down (same stale episode; last beat: 10s ago, grace 300s) - full banner already printed this episode.
+relaunched trust-default-1797994 harness=claude from=claude model=default effort=default backend=tmux endpoint=primary:fm-trust-default-1797994 worktree={run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/9/notes
+Store for trust-default-1797994 (channel trust on):
+  {run-worktree}/.ct/state/operational-inbox: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/state/trust-default-1797994.inbox: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/data/trust-default-1797994: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.agents/skills: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct: no parent trust
+  {run-worktree}/.ct/state: no parent trust
+  {run-worktree}/.ct/data: no parent trust
+  {run-worktree}: no parent trust
+  {run-worktree}/.agents: no parent trust
+  {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/9/notes: workspace trust recorded
+  {run-worktree}/.ct/projects/notes: workspace trust recorded
+Relaunch reused endpoint primary:fm-trust-default-1797994 and its worktree and recorded a new launch generation.
+
+=== Fresh opted-in scout ===
+scaffolded: {run-worktree}/.ct/data/trust-opted-1797994/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+WARNING: watcher still down (same stale episode; last beat: 12s ago, grace 300s) - full banner already printed this episode.
+spawned trust-opted-1797994 harness=claude kind=scout window=primary:fm-trust-opted-1797994 worktree={run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/11/notes
+Store for trust-opted-1797994 (channel trust on):
+  {run-worktree}/.ct/state/operational-inbox: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/state/trust-opted-1797994.inbox: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct/data/trust-opted-1797994: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.agents/skills: {"hasTrustDialogAccepted": true}
+  {run-worktree}/.ct: no parent trust
+  {run-worktree}/.ct/state: no parent trust
+  {run-worktree}/.ct/data: no parent trust
+  {run-worktree}: no parent trust
+  {run-worktree}/.agents: no parent trust
+  {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/11/notes: workspace trust recorded
+  {run-worktree}/.ct/projects/notes: workspace trust recorded
+
+=== Escaped path refusal ===
+scaffolded: {run-worktree}/.ct/data/trust-escape-1797994/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+WARNING: watcher still down (same stale episode; last beat: 17s ago, grace 300s) - full banner already printed this episode.
+error: task channel '{run-worktree}/.ct/state/trust-escape-1797994.inbox' resolves outside its declared path; refusing to prepare Claude channel trust for trust-escape-1797994
+Exit 1. Trust store bytes unchanged. No writes at the symlink target, no task metadata, and the prepared window still runs bash.
+
+=== Prior import decline refusal ===
+scaffolded: {run-worktree}/.ct/data/trust-decline-1797994/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.ct
+WARNING: watcher still down (same stale episode; last beat: 20s ago, grace 300s) - full banner already printed this episode.
+error: project entry for {run-worktree}/.ct/projects/notes in {run-worktree}/.claude-trust-lab/user/refusal-store/.claude.json already declined external CLAUDE.md imports; refusing to override that consent. To recover, remove hasClaudeMdExternalIncludesApproved and hasClaudeMdExternalIncludesWarningShown from that project entry and approve the imports dialog interactively once
+error: refusing to pre-register Claude trust: could not record trust for '{run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/13/notes' and project '{run-worktree}/.ct/projects/notes' in '{run-worktree}/.claude-trust-lab/user/refusal-store/.claude.json'
+error: could not pre-register Claude workspace trust for {run-worktree}/.claude-trust-lab/treehouse/.treehouse/notes-2f95e9/13/notes; refusing to launch a claude worker that would wedge on the trust dialog; inspect window primary:fm-trust-decline-1797994
+Exit 1. Prior consent decision and trust store bytes unchanged. No task metadata, and the prepared window still runs bash.
+

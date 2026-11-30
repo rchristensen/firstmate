@@ -1,0 +1,50 @@
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/mate-on-1869084$ export GOTMPDIR=/tmp/fm-trust-mat
+eon-1869084/gotmp
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/mate-on-1869084$ export COMPACT_ADVISER_DISABLE=1
+onit@73b7f7333af1:{run-worktree}/.claude-trust-lab/mate-on-1869084$ . '/tmp/fm-trust-mateon-1869084+2
+8dddba3c75e55c5fb75a4bb4af24f208a07abbac4e12eb32556b5bf45b51a43/launch.s1796051038.1877638.8975.sh'
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Allow external CLAUDE.md file imports?
+
+  This project's CLAUDE.md or .claude/rules imports files outside the current working directory. Never allow this for third-party repositories.
+
+  External imports:
+    {run-worktree}/AGENTS.md
+
+  Important: Only use Claude Code with files you trust. Accessing untrusted files may pose security risks https://code.claude.com/docs/en/security
+
+  ❯ No, disable external imports
+    Yes, allow external imports
+
+  Enter to confirm · Esc to cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
