@@ -1,0 +1,46 @@
+lab core session fm-hclab-smoke-8416-24424 ready (server pid 8472)
+{run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+fixture hcforeground-8354: fm-hclab-smoke-8416-24424:t1 in {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/work-hcforeground-8354
+control: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeground-8354's hc terminal reads 'occupied'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+spawn: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeground-8354's hc terminal reads 'occupied'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+Original foreground process still has PID 8555
+exit: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeground-8354 runs on the hc backend, which has no recovery-grade agent-state classifier, so 'exit' cannot prove the agent actually stopped; refusing rather than reporting an unproven transition as done
+fixture hcforeign-8354: fm-hclab-smoke-8416-24424:t2 in {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/work-hcforeign-8354
+control: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeign-8354's hc terminal reads 'foreign'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+spawn: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeign-8354's hc terminal reads 'foreign'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+control: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeign-8354's hc terminal reads 'unreadable'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+spawn: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+error: task hcforeign-8354's hc terminal reads 'unreadable'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+The foreign shell remains live at t3; the removed record stays absent.
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354. Run 'treehouse return {run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354' to release it.
+fixture hcpool-8354: fm-hclab-smoke-8416-24424:t4 in {run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354
+spawn: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-hcpool-8354
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: hcpool-8354 ships mode=local-only while the standing posture for project-hcpool-8354 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: hcpool-8354 ships branch=task-hcpool-8354 while project-hcpool-8354 registers the ship-branch prefix 'fm/' (branch fm/hcpool-8354) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: task hcpool-8354's recorded Treehouse slot no longer has a verifiable claim for this task (owner: other); refusing to relaunch
+spawn with replacement shell in project root: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-hcpool-8354
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: hcpool-8354 ships mode=local-only while the standing posture for project-hcpool-8354 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: hcpool-8354 ships branch=task-hcpool-8354 while project-hcpool-8354 registers the ship-branch prefix 'fm/' (branch fm/hcpool-8354) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: task hcpool-8354's endpoint is in '{run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/project-hcpool-8354', not its recorded worktree '{run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354'; refusing to relaunch an agent outside the copy holding its work
+spawn after moving the shell: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-hcpool-8354
+warning: {run-worktree}/.hc-check.v62dY7/tmp/fm-backend-hc-smoke.F2glWA/home/data/hcpool-8354/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: hcpool-8354 ships mode=local-only while the standing posture for project-hcpool-8354 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: hcpool-8354 ships branch=task-hcpool-8354 while project-hcpool-8354 registers the ship-branch prefix 'fm/' (branch fm/hcpool-8354) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned hcpool-8354 harness=codex kind=ship mode=local-only yolo=off window=fm-hclab-smoke-8416-24424:t5 worktree={run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354
+Finished terminal t4 rebound to pre-existing t5; commit d4f04e5a600fb7ad7bb15527af4b2f26a108c8a5 and local edits kept.
+Worker proof (task, terminal, checkout):
+hcpool-8354
+t5
+{run-worktree}/.hc-check.v62dY7/tmp/fm-treehouse-pool.WzMwbQ/.treehouse/project-hcpool-8354-52319a/1/project-hcpool-8354
