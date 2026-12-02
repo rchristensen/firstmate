@@ -1,0 +1,13 @@
+Two live cores both allocated t1.
+fm-afk-launch: no non-visible daemon-launch primitive for backend 'hc' yet (supported: herdr, tmux, rex)
+error: supervisor target 'fm-hclab-startup-10714-6336:t1' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-startup-10714-6336.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-collision-10722-19013.sock that session fm-hclab-startup-10714-6336 names, so fm-hclab-startup-10714-6336:t1 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+Wrong-core startup exited 1.
+[2026-12-02T19:20:00+0000] daemon starting (pid 11714); target=fm-hclab-startup-10714-6336:t1; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=90s
+{"stopped":true}
+[2026-12-02T19:20:01+0000] warn: supervisor target 'fm-hclab-startup-10714-6336:t1' gone; backing off 1s, will retry
+[2026-12-02T19:20:02+0000] warn: supervisor target 'fm-hclab-startup-10714-6336:t1' gone; backing off 1s, will retry
+[2026-12-02T19:20:03+0000] warn: supervisor target 'fm-hclab-startup-10714-6336:t1' gone; backing off 1s, will retry
+[2026-12-02T19:20:04+0000] warn: supervisor target 'fm-hclab-startup-10714-6336:t1' gone; backing off 1s, will retry
+After repeated daemon polls, the stopped core socket still rejects connections.
+fm-afk-launch: away mode stopped; no daemon terminal was running, .afk cleared, and the posture record archived
+[2026-12-02T19:20:05+0000] daemon shutting down
