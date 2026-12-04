@@ -1,0 +1,58 @@
+
+=== Scout agy-default (config/agy-runtime-trust absent) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {disposable-lab}
+error: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-default; inspect window primary:fm-agy-default
+warning: leaving task agy-default's slot claim on {disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+AGY 1.5.23 rendered pane during agy-default
+
+ Welcome to the Antigravity CLI. You are currently not signed in.
+
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+
+   ↑/↓ Navigate · enter Select
+Persisted task status: failed [at=1796401163]: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-default
+Remaining windows in private tmux session:
+bash
+Host trust settings: {"testMarker":"preserve","trustedWorkspaces":["/synthetic-existing","{disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic"]}
+
+=== Scout agy-other (config/agy-runtime-trust yes) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {disposable-lab}
+error: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-other; inspect window primary:fm-agy-other
+warning: leaving task agy-other's slot claim on {disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+AGY 1.5.23 rendered pane during agy-other
+
+ Welcome to the Antigravity CLI. You are currently not signed in.
+
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+
+   ↑/↓ Navigate · enter Select
+Persisted task status: failed [at=1796401172]: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-other
+Remaining windows in private tmux session:
+bash
+Host trust settings: {"testMarker":"preserve","trustedWorkspaces":["/synthetic-existing","{disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic"]}
+
+=== Scout agy-runtime (config/agy-runtime-trust on) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {disposable-lab}
+error: agy did not start processing its brief with runtime-managed workspace trust in window primary:fm-agy-runtime; inspect window primary:fm-agy-runtime
+warning: leaving task agy-runtime's slot claim on {disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+AGY 1.5.23 rendered pane during agy-runtime
+
+ Welcome to the Antigravity CLI. You are currently not signed in.
+
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+
+   ↑/↓ Navigate · enter Select
+Persisted task status: failed [at=1796401181]: agy did not start processing its brief with runtime-managed workspace trust in window primary:fm-agy-runtime
+Remaining windows in private tmux session:
+bash
+Host trust settings byte-for-byte unchanged.
+Runtime trust settings: {"trustedWorkspaces":["{disposable-lab}/user/.treehouse/synthetic-caa9c1/1/synthetic"]}
