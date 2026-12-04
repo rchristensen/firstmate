@@ -1,0 +1,19 @@
+lab core session fm-hclab-t ready (server pid 1307962)
+hc terminal t1 reports done
+Firstmate guarded submit on done with done guard returned empty
+❯
+wake-from-done-guard-done
+Received [wake-from-done-guard-done]
+hc terminal t2 reports idle
+Firstmate guarded submit on idle with idle guard returned empty
+❯
+wake-from-idle-guard-idle
+Received [wake-from-idle-guard-idle]
+hc terminal t3 reports working
+Firstmate guarded submit on working with done guard returned unknown
+❯
+Firstmate guarded submit on working with idle guard returned unknown
+❯
+{"stopped":true}
+Pinned socket refused a connection after retry
+Stopped-core submission returned send-failed. Socket inode before=5692678 after=5692678

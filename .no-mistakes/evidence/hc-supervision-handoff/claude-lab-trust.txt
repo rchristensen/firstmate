@@ -1,0 +1,13 @@
+trusted: {run-worktree}/.hc-validation/trust/lab
+true
+error: refusing to remove Claude lab trust: '{run-worktree}/.hc-validation/trust/existing' carries no lab-home marker owned by this user, so it is not a disposable lab home (exit 1)
+removed lab trust: {run-worktree}/.hc-validation/trust/lab
+removed lab trust: {run-worktree}/.hc-validation/trust/lab
+{
+  "keep": 7,
+  "projects": {
+    "existing-project": {
+      "hasTrustDialogAccepted": true
+    }
+  }
+}
