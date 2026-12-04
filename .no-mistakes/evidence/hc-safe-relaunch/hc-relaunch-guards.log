@@ -1,0 +1,49 @@
+lab core session fm-hclab-smoke-945653-13988 ready (server pid 945713)
+ok - hc smoke: create_task started fm-hclab-smoke-945653-13988:t1
+ok - hc smoke: current_path follows the shell's cwd
+ok - hc smoke: send_text_line ran the command and capture shows its output
+ok - hc smoke: send_text_submit delivers through send --wait (verdict unknown)
+ok - hc smoke: relaunch input executes with stale TUI keyboard modes
+ok - hc smoke: agent_state reads dead for a shell and alive for an agent-named foreground
+ok - hc smoke: kill closes and removes the terminal
+
+$ fm-control.sh guards-945588 exit
+error: task guards-945588 runs on the hc backend, which has no recovery-grade agent-state classifier, so 'exit' cannot prove the agent actually stopped; refusing rather than reporting an unproven transition as done
+
+$ fm-control.sh guards-945588 relaunch --note wrong home
+error: task guards-945588's hc terminal reads 'foreign'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+
+$ fm-spawn.sh guards-945588 --relaunch
+error: task guards-945588's hc terminal reads 'foreign'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+
+$ fm-spawn.sh guards-945588 --relaunch
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/guards-945588/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-guards-945588
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/guards-945588/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: guards-945588 ships mode=local-only while the standing posture for project-guards-945588 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: guards-945588 ships branch=task-guards-945588 while project-guards-945588 registers the ship-branch prefix 'fm/' (branch fm/guards-945588) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: task guards-945588's endpoint is in '/', not its recorded worktree '<lab>/tmp/fm-backend-hc-smoke.KjbFG0/work-guards-945588'; refusing to relaunch an agent outside the copy holding its work
+
+$ fm-control.sh guards-945588 relaunch --note missing terminal
+error: task guards-945588's hc terminal reads 'unreadable'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+
+$ fm-spawn.sh guards-945588 --relaunch
+error: task guards-945588's hc terminal reads 'unreadable'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+
+$ fm-spawn.sh pool-945588 --relaunch
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/pool-945588/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-pool-945588
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/pool-945588/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: pool-945588 ships mode=local-only while the standing posture for project-pool-945588 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: pool-945588 ships branch=task-pool-945588 while project-pool-945588 registers the ship-branch prefix 'fm/' (branch fm/pool-945588) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: task pool-945588's recorded Treehouse slot no longer has a verifiable claim for this task (owner: other); refusing to relaunch
+
+$ fm-spawn.sh retry-945588 --relaunch
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/retry-945588/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-retry-945588
+warning: <lab>/tmp/fm-backend-hc-smoke.KjbFG0/home/data/retry-945588/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: retry-945588 ships mode=local-only while the standing posture for project-retry-945588 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: retry-945588 ships branch=task-retry-945588 while project-retry-945588 registers the ship-branch prefix 'fm/' (branch fm/retry-945588) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned retry-945588 harness=codex kind=ship mode=local-only yolo=off window=fm-hclab-smoke-945653-13988:t6 worktree=<lab>/tmp/fm-backend-hc-smoke.KjbFG0/work-retry-945588
+Finished terminal t5, pre-existing idle replacement t6, recorded replacement t6
+Retained commit Local unpublished work Local unpublished work
+ M README.md
+?? launch-proof
+FM_TEST_COMPLETE
