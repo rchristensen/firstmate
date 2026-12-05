@@ -1,0 +1,30 @@
+{run-worktree}/.agy-live/l.r6eY4E/fm
+
+=== untrusted ===
+1.5.24
+$ bin/fm-spawn.sh agy-lab-untrusted-r6eY4E <local project> --scout --harness agy --backend tmux
+
+Real agy pane before append
+     ▄▀▀▄
+    ▀▀▀▀▀▀
+   ▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+ Welcome to the Antigravity CLI. You are currently not signed in.
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+   ↑/↓ Navigate · enter Select
+
+Synthetic append after observing the running agy pane
+working [at=1796430000]: synthetic post-launch worker report
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.agy-live/l.r6eY4E/fm
+error: refusing to pre-register agy trust: '{run-worktree}/.agy-live/l.r6eY4E/home/.gemini/antigravity-cli/settings.json' is not writable
+warning: could not pre-register agy workspace trust for {run-worktree}/.agy-live/l.r6eY4E/pool/.treehouse/project-f71095/1/project; the launch will answer the folder-trust dialog in window primary:fm-agy-lab-untrusted-r6eY4E instead
+error: agy never showed its folder-trust dialog on an unregistered worktree in window primary:fm-agy-lab-untrusted-r6eY4E, so the brief could not be confirmed to run there; inspect window primary:fm-agy-lab-untrusted-r6eY4E
+warning: leaving task agy-lab-untrusted-r6eY4E's slot claim on {run-worktree}/.agy-live/l.r6eY4E/pool/.treehouse/project-f71095/1/project in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+Status log
+working [at=1796430000]: synthetic post-launch worker report
+failed [at=1796436885]: agy never showed its folder-trust dialog on an unregistered worktree in window primary:fm-agy-lab-untrusted-r6eY4E, so the brief could not be confirmed to run there
+Worker window remains: 0

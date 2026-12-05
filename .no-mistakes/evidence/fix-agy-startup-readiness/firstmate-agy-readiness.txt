@@ -1,0 +1,109 @@
+Firstmate spawn readiness in a disposable local tmux session
+Target 0056b655f687d06a076a27a8de4c08a49f27440c. Control c136fa75c856eb1bbe9556dcd734c66b10728592.
+The real agy 1.5.24 pane was captured before appending synthetic status-protocol input.
+
+=== working ===
+1.5.24
+$ bin/fm-spawn.sh agy-lab-working-l7biNF <local project> --scout --harness agy --backend tmux
+
+Real agy pane before append
+     ▄▀▀▄
+    ▀▀▀▀▀▀
+   ▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+ Welcome to the Antigravity CLI. You are currently not signed in.
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+   ↑/↓ Navigate · enter Select
+
+Synthetic append after observing the running agy pane
+working [at=1796430000]: synthetic post-launch worker report
+spawned agy-lab-working-l7biNF harness=agy kind=scout window=primary:fm-agy-lab-working-l7biNF worktree={run-worktree}/.agy-live/l.l7biNF/pool/.treehouse/project-e9d961/1/project
+Spawn exit: 0
+Status log
+working [at=1796430000]: synthetic post-launch worker report
+Worker window remains: 1
+Supervisor classifier after spawn
+unknown agy-regex
+
+=== done ===
+1.5.24
+$ bin/fm-spawn.sh agy-lab-done-tuRU59 <local project> --scout --harness agy --backend tmux
+
+Real agy pane before append
+     ▄▀▀▄
+    ▀▀▀▀▀▀
+   ▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+ Welcome to the Antigravity CLI. You are currently not signed in.
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+   ↑/↓ Navigate · enter Select
+
+Synthetic append after observing the running agy pane
+done [at=1796430000]: synthetic post-launch worker report
+spawned agy-lab-done-tuRU59 harness=agy kind=scout window=primary:fm-agy-lab-done-tuRU59 worktree={run-worktree}/.agy-live/l.tuRU59/pool/.treehouse/project-5c69f6/1/project
+Spawn exit: 0
+Status log
+note: retained history
+done [at=1796430000]: synthetic post-launch worker report
+Worker window remains: 1
+Supervisor classifier after spawn
+unknown agy-regex
+
+=== stale ===
+1.5.24
+$ bin/fm-spawn.sh agy-lab-stale-9EoQ1c <local project> --scout --harness agy --backend tmux
+
+Real agy pane before append
+     ▄▀▀▄
+    ▀▀▀▀▀▀
+   ▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+ Welcome to the Antigravity CLI. You are currently not signed in.
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+   ↑/↓ Navigate · enter Select
+
+Synthetic append after observing the running agy pane
+note: synthetic post-launch diagnostic
+error: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-lab-stale-9EoQ1c; inspect window primary:fm-agy-lab-stale-9EoQ1c
+warning: leaving task agy-lab-stale-9EoQ1c's slot claim on {run-worktree}/.agy-live/l.9EoQ1c/pool/.treehouse/project-1aeeeb/1/project in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+Status log
+working: prior launch
+note: synthetic post-launch diagnostic
+failed [at=1796436833]: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-lab-stale-9EoQ1c
+Worker window remains: 0
+
+=== base ===
+1.5.24
+$ bin/fm-spawn.sh agy-lab-base-G7S3sy <local project> --scout --harness agy --backend tmux
+
+Real agy pane before append
+     ▄▀▀▄
+    ▀▀▀▀▀▀
+   ▀▀▀▀▀▀▀▀
+  ▄▀▀    ▀▀▄
+ ▄▀▀      ▀▀▄
+ Welcome to the Antigravity CLI. You are currently not signed in.
+ Select login method:
+ > 1. Google OAuth
+   2. Use a Google Cloud project
+   ↑/↓ Navigate · enter Select
+
+Synthetic append after observing the running agy pane
+working [at=1796430000]: synthetic post-launch worker report
+error: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-lab-base-G7S3sy; inspect window primary:fm-agy-lab-base-G7S3sy
+warning: leaving task agy-lab-base-G7S3sy's slot claim on {run-worktree}/.agy-live/l.G7S3sy/pool/.treehouse/project-37ce5c/1/project in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Spawn exit: 1
+Status log
+working [at=1796430000]: synthetic post-launch worker report
+failed [at=1796436855]: agy did not start processing its brief in the pre-trusted worktree in window primary:fm-agy-lab-base-G7S3sy
+Worker window remains: 0
