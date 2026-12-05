@@ -1,0 +1,12 @@
+[bff432f0]
+Bound listener 313549 at /tmp/fm-dhc.j4GWzn/herdr-core/default.sock
+not ok - deliberate assertion failure with a bound fake-core socket
+Test shell exit=1
+Immediately after assertion exit: listener_alive=True, socket_present=True, socket_directory_present=True
+Probe removed the control listener and socket directory.
+[d0d36217]
+Bound listener 313977 at /tmp/fm-dhc.JJbKpm/herdr-core/default.sock
+not ok - deliberate assertion failure with a bound fake-core socket
+Test shell exit=1
+Immediately after assertion exit: listener_alive=False, socket_present=False, socket_directory_present=False
+Cleanup regression verified=True

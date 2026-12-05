@@ -1,0 +1,23 @@
+FM_TEST_COVERAGE ok total=354 parallel=27 parallel_max_ms=1387786 parallel_imbalance_ms=220 parallel_unhinted=0 serial=311 serial_shards=19 serial_unhinted=1 serial_max_ms=959433 serial_budget_ms=900000 herdr=16
+portable-serial-1of19
+portable-serial-2of19
+portable-serial-3of19
+portable-serial-4of19
+portable-serial-5of19
+portable-serial-6of19
+portable-serial-7of19
+portable-serial-8of19
+portable-serial-9of19
+portable-serial-10of19
+portable-serial-11of19
+portable-serial-12of19
+portable-serial-13of19
+portable-serial-14of19
+portable-serial-15of19
+portable-serial-16of19
+portable-serial-17of19
+portable-serial-18of19
+portable-serial-19of19
+fm-test-run: lane 'portable-serial-1of20' asks for 20 portable serial shards but this runner is configured for 19 (see --list-lanes)
+20-shard lane exit=2
+tests/fm-afk-inject-hc-smoke.test.sh

@@ -1,0 +1,11 @@
+ok - discover_supervisor_backend: override > TMUX_PANE > HERDR_ENV+HERDR_PANE_ID > tmux fallback
+ok - discover_supervisor_target: override > TMUX_PANE > herdr '<session>:<pane-id>' composition > firstmate:0 fallback
+ok - discover_supervisor_{target,backend}: hc markers resolve <session>:<address> + hc; bare id, nested tmux/herdr keep their verdicts; hc is a supported supervisor backend
+ok - hc supervisor: identity requires the terminal's own live core; existence never contacts a dead core
+ok - inject_msg: hc native busy state defers before any submit
+ok - inject_msg: hc composer guard defers on typed text and on an unproven screen
+ok - inject_msg: an hc supervisor whose core is gone defers without contacting hc
+ok - inject_msg: hc submits once through send --wait, confirms the started turn, and never forces a blocked terminal
+ok - fm-afk-start.sh: an hc supervisor passes the supported-backend check, refuses another core's address, and validates existence on its own core
+ok - discover_supervisor_*: t3code resolves from the home's live thread after env, TMUX_PANE, and herdr; zero, ambiguous, and no-bearer fall through
+Portable daemon suite exit=0
