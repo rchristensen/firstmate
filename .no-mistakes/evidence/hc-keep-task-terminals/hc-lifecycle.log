@@ -1,0 +1,250 @@
+{run-worktree}/.phase-lab/fm
+lab core session fm-hclab-k ready (server pid 294849)
+
+== Default and opted-in spawn (hc 0.1.15 / v3.1.8) ==
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warning: {run-worktree}/.phase-lab/fm/data/normal/launch-brief.md records no ship branch; defaulting to legacy branch fm/normal
+warning: {run-worktree}/.phase-lab/fm/data/normal/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned normal harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-k:t1 worktree={run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warning: {run-worktree}/.phase-lab/fm/data/kept/launch-brief.md records no ship branch; defaulting to legacy branch fm/kept
+warning: {run-worktree}/.phase-lab/fm/data/kept/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project. Run 'treehouse return {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project' to release it.
+spawned kept harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-k:t2 worktree={run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project
+{
+  "address": "t1",
+  "state": "live",
+  "keep": false,
+  "cwd": "{run-worktree}/.phase-lab/project",
+  "pid": 295210,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-normal",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-normal"
+  },
+  "foreground": {
+    "argv": [
+      "sleep",
+      "240"
+    ],
+    "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project",
+    "name": "sleep",
+    "pid": 296128
+  }
+}
+{
+  "address": "t2",
+  "state": "live",
+  "keep": true,
+  "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+  "pid": 296531,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-kept",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-kept"
+  },
+  "foreground": {
+    "argv": [
+      "sleep",
+      "240"
+    ],
+    "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+    "name": "sleep",
+    "pid": 297488
+  }
+}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"in-use","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[{"pid":295299,"name":"bash"},{"pid":296128,"name":"sleep"}]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"leased","branch":"","detached":true,"flavor":"git","lease_id":"6e27c74a5085720cbdfd6dbe274e771c","lease_holder":"kept","leased_at":"2026-12-07T22:23:15.914648408Z","processes":[{"pid":296531,"name":"bash"},{"pid":297488,"name":"sleep"}]}]
+
+== Restart the private core ==
+{"stopped":true}
+{
+  "address": "t2",
+  "state": "live",
+  "keep": true,
+  "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+  "pid": 297681,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-kept",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-kept"
+  },
+  "foreground": {
+    "argv": [
+      "/bin/bash"
+    ],
+    "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+    "name": "bash",
+    "pid": 297681
+  }
+}
+{
+  "address": "t1",
+  "state": "finished",
+  "keep": false,
+  "cwd": "{run-worktree}/.phase-lab/project",
+  "pid": 295210,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-normal",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-normal"
+  },
+  "foreground": null
+}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"leased","branch":"","detached":true,"flavor":"git","lease_id":"6e27c74a5085720cbdfd6dbe274e771c","lease_holder":"kept","leased_at":"2026-12-07T22:23:15.914648408Z","processes":[{"pid":297681,"name":"bash"}]}]
+{"started":null,"status":null,"turn":0}
+onit@5e47bad47a66:{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project$ printf "restored-shell=%s\n" "$PWD"
+restored-shell={run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project
+onit@5e47bad47a66:{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project$
+
+== Relabel the live endpoint and attempt forced teardown ==
+{"address":"t2","argv":["/bin/bash"],"cols":200,"created_ms":1796682195967,"cwd":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","die_with_parent":false,"exit_code":null,"finished_ms":null,"foreground":{"argv":["/bin/bash"],"cwd":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","name":"bash","pid":297681},"identity":"ghostty","keep":true,"labels":{"firstmate.home":"firstmate-1395b93d","firstmate.task":"fm-other","herdr.space":"fm-firstmate-1395b93d","herdr.tab":"firstmate-1395b93d-fm-kept"},"name":null,"notify":false,"parent":null,"pid":297681,"reason":null,"reported":false,"rm":false,"rows":120,"screen":"exact","signal":null,"state":"live","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  2 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: hc terminal fm-hclab-k:t2 does not carry this task's labels; refusing to close it
+error: the hc endpoint fm-hclab-k:t2 for kept could not be closed, so it may still be live.
+error: stopping this cleanup without removing the task's records, so the record naming fm-hclab-k:t2 is still here to reconcile from.
+error: if a pending backlog close is already recorded for this task, the next session start can replay it and remove the retained record. Reconcile the surviving endpoint before then.
+Retained task endpoint = fm-hclab-k:t2
+{
+  "address": "t2",
+  "state": "live",
+  "keep": true,
+  "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+  "pid": 297681,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-other",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-kept"
+  },
+  "foreground": {
+    "argv": [
+      "/bin/bash"
+    ],
+    "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project",
+    "name": "bash",
+    "pid": 297681
+  }
+}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"leased","branch":"","detached":true,"flavor":"git","lease_id":"6e27c74a5085720cbdfd6dbe274e771c","lease_holder":"kept","leased_at":"2026-12-07T22:23:15.914648408Z","processes":[{"pid":297681,"name":"bash"}]}]
+
+== Restore ownership and retry teardown with retention unset ==
+{"address":"t2","argv":["/bin/bash"],"cols":200,"created_ms":1796682195967,"cwd":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","die_with_parent":false,"exit_code":null,"finished_ms":null,"foreground":{"argv":["/bin/bash"],"cwd":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","name":"bash","pid":297681},"identity":"ghostty","keep":true,"labels":{"firstmate.home":"firstmate-1395b93d","firstmate.task":"fm-kept","herdr.space":"fm-firstmate-1395b93d","herdr.tab":"firstmate-1395b93d-fm-kept"},"name":null,"notify":false,"parent":null,"pid":297681,"reason":null,"reported":false,"rm":false,"rows":120,"screen":"exact","signal":null,"state":"live","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+🌳 Worktree returned to pool.
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+{run-worktree}/.phase-lab/project: already current
+teardown kept complete (window fm-hclab-k:t2, worktree {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project)
+Backlog: kept just finished (this home keeps no markdown backlog at {run-worktree}/.phase-lab/fm/data/backlog.md). Update {run-worktree}/.phase-lab/fm/data/backlog.md - move kept to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+{"error":{"hint":"see `hc ls --all`","kind":"not_found","message":"no terminal \"t2\""}}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+🌳 Worktree returned to pool.
+{run-worktree}/.phase-lab/project: already current
+teardown normal complete (window fm-hclab-k:t1, worktree {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project)
+Backlog: normal just finished (this home keeps no markdown backlog at {run-worktree}/.phase-lab/fm/data/backlog.md). Update {run-worktree}/.phase-lab/fm/data/backlog.md - move normal to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]}]
+
+== Fail a kept spawn after its terminal is created ==
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warn: no registry at {run-worktree}/.phase-lab/fm/data/projects.md; defaulting project to no-mistakes off
+warning: {run-worktree}/.phase-lab/fm/data/abortknown/launch-brief.md records no ship branch; defaulting to legacy branch fm/abortknown
+warning: {run-worktree}/.phase-lab/fm/data/abortknown/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project. Run 'treehouse return {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project' to release it.
+fatal: couldn't find remote ref refs/heads/missing
+error: could not fetch 'origin/missing' for pooled worktree '{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project'; refusing to launch from a potentially stale base
+error: could not fetch 'origin/missing' for pooled worktree '{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project'; refusing to launch from a potentially stale base
+{"hidden_finished":0,"terminals":[]}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]}]
+
+== Fail a kept spawn when an existing terminal holds its labels ==
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warning: {run-worktree}/.phase-lab/fm/data/abortunknown/launch-brief.md records no ship branch; defaulting to legacy branch fm/abortunknown
+warning: {run-worktree}/.phase-lab/fm/data/abortunknown/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project. Run 'treehouse return {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project' to release it.
+error: hc terminal for fm-abortunknown already exists in session 'fm-hclab-k'
+warning: {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project stays leased to abortunknown after the failed spawn; inspect the copy and close any kept terminal for fm-abortunknown before returning the slot
+error: hc terminal for fm-abortunknown already exists in session 'fm-hclab-k'
+warning: {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project stays leased to abortunknown after the failed spawn; inspect the copy and close any kept terminal for fm-abortunknown before returning the slot
+{
+  "address": "t4",
+  "state": "live",
+  "keep": true,
+  "cwd": "{run-worktree}/.phase-lab/project",
+  "pid": 301592,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-abortunknown"
+  },
+  "foreground": null
+}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"leased","branch":"","detached":true,"flavor":"git","lease_id":"7104105d5e4b271078b11e0fed19d591","lease_holder":"abortunknown","leased_at":"2026-12-07T22:23:28.275787131Z","processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]}]
+{"address":"t4","argv":["/bin/bash"],"cols":200,"created_ms":1796682207894,"cwd":"{run-worktree}/.phase-lab/project","die_with_parent":false,"exit_code":null,"finished_ms":1796682208411,"identity":"ghostty","keep":true,"labels":{"firstmate.home":"firstmate-1395b93d","firstmate.task":"fm-abortunknown"},"name":null,"notify":true,"parent":null,"pid":301592,"reason":"killed","reported":false,"rm":false,"rows":120,"screen":"exact","signal":1,"state":"finished","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+{"removed":"t4"}
+{"error":{"hint":"see `hc ls --all`","kind":"not_found","message":"no terminal \"t4\""}}
+🌳 Worktree returned to pool.
+lab core session fm-hclab-v ready (server pid 302319)
+
+== Opted-in and default spawn with hc 0.1.14 ==
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warning: {run-worktree}/.phase-lab/fm/data/oldkeep/launch-brief.md records no ship branch; defaulting to legacy branch fm/oldkeep
+warning: {run-worktree}/.phase-lab/fm/data/oldkeep/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+error: herdr-core 0.1.14 is older than the verified minimum 0.1.15; update herdr-core before using backend=hc
+error: herdr-core 0.1.14 is older than the verified minimum 0.1.15; update herdr-core before using backend=hc
+{"hidden_finished":0,"terminals":[]}
+[{"name":"1","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/2/project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]}]
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+warning: {run-worktree}/.phase-lab/fm/data/oldnormal/launch-brief.md records no ship branch; defaulting to legacy branch fm/oldnormal
+warning: {run-worktree}/.phase-lab/fm/data/oldnormal/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned oldnormal harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-v:t1 worktree={run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project
+{
+  "address": "t1",
+  "state": "live",
+  "keep": false,
+  "cwd": "{run-worktree}/.phase-lab/project",
+  "pid": 303059,
+  "labels": {
+    "firstmate.home": "firstmate-1395b93d",
+    "firstmate.task": "fm-oldnormal",
+    "herdr.space": "fm-firstmate-1395b93d",
+    "herdr.tab": "firstmate-1395b93d-fm-oldnormal"
+  },
+  "foreground": {
+    "argv": [
+      "sleep",
+      "240"
+    ],
+    "cwd": "{run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project",
+    "name": "sleep",
+    "pid": 303984
+  }
+}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.phase-lab/fm
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+teardown: reaping leaked worktree process(es) for oldnormal: 303158 303984
+teardown: force-killing leaked worktree process(es) for oldnormal: 303158
+🌳 Worktree returned to pool.
+{run-worktree}/.phase-lab/project: already current
+teardown oldnormal complete (window fm-hclab-v:t1, worktree {run-worktree}/.phase-lab/pool/.treehouse/project-1f3460/1/project)
+Backlog: oldnormal just finished (this home keeps no markdown backlog at {run-worktree}/.phase-lab/fm/data/backlog.md). Update {run-worktree}/.phase-lab/fm/data/backlog.md - move oldnormal to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+Lab ended in completed, exit 0

@@ -1,0 +1,17 @@
+lab core session fm-hclab-appdetect-277732-3345 ready (server pid 277782)
+ok - app-terminal: spawn env claiming a herdr.space-labeled terminal auto-selects hc, notices, records backend_detect=app-terminal, and labels the worker
+ok - app-window is not a signal: a live herdr-app.sock over a running spawn core keeps the default backend silently and records nothing
+ok - app-window is not a signal: a live window beside a session with no running core keeps the default silently and starts nothing
+ok - explicit: config/backend=hc wins over the app signals and records no detection provenance
+warning: {run-worktree}/.phase-lab/smoke/tmp/fm-backend-hc-appdetect.nz0grw/data/keepdefault/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepdefault
+warning: {run-worktree}/.phase-lab/smoke/tmp/fm-backend-hc-appdetect.nz0grw/data/keepdefault/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned keepdefault harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-277732-3345:t5 worktree={run-worktree}/.phase-lab/smoke/tmp/fm-treehouse-pool.jq8rSd/.treehouse/scratch-project-50956b/1/scratch-project
+warning: {run-worktree}/.phase-lab/smoke/tmp/fm-backend-hc-appdetect.nz0grw/data/keepoptin/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepoptin
+warning: {run-worktree}/.phase-lab/smoke/tmp/fm-backend-hc-appdetect.nz0grw/data/keepoptin/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.phase-lab/smoke/tmp/fm-treehouse-pool.jq8rSd/.treehouse/scratch-project-50956b/2/scratch-project. Run 'treehouse return {run-worktree}/.phase-lab/smoke/tmp/fm-treehouse-pool.jq8rSd/.treehouse/scratch-project-50956b/2/scratch-project' to release it.
+spawned keepoptin harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-277732-3345:t6 worktree={run-worktree}/.phase-lab/smoke/tmp/fm-treehouse-pool.jq8rSd/.treehouse/scratch-project-50956b/2/scratch-project
+{"stopped":true}
+hc: no systemd user manager here: the core ends with whatever started it
+ok - keep: the lab core restores only the opted-in terminal in its leased worktree, and teardown removes it
+FM_TEST_COMPLETE
