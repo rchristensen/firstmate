@@ -1,0 +1,109 @@
+lab core session fm-hclab-a ready (server pid 696917)
+ok: added hctc4xabefore (ship) -> Queued
+task:
+  id: hctc4xabefore
+  title: Synthetic prelaunch fixture
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+help[2]:
+  - Run `tasks-axi start hctc4xabefore --file=<worktree>/.hct.C4xXYW/abort-home/data/backlog.md` to move it to in flight
+  - Run `tasks-axi block hctc4xabefore --by <other> --file=<worktree>/.hct.C4xXYW/abort-home/data/backlog.md` to record a dependency
+ok: added hctc4xaafter (ship) -> Queued
+task:
+  id: hctc4xaafter
+  title: Synthetic postlaunch fixture
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+help[2]:
+  - Run `tasks-axi start hctc4xaafter --file=<worktree>/.hct.C4xXYW/abort-home/data/backlog.md` to move it to in flight
+  - Run `tasks-axi block hctc4xaafter --by <other> --file=<worktree>/.hct.C4xXYW/abort-home/data/backlog.md` to record a dependency
+=== Fail task-record staging before launch ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/abort-home
+warning: <worktree>/.hct.C4xXYW/abort-home/data/hctc4xabefore/launch-brief.md records no ship branch; defaulting to legacy branch fm/hctc4xabefore
+warning: <worktree>/.hct.C4xXYW/abort-home/data/hctc4xabefore/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture. Run 'treehouse return <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture' to release it.
+<worktree>/bin/fm-spawn.sh: line 7610: <worktree>/.hct.C4xXYW/abort-home/state/.hctc4xabefore.meta.spawn.696949: Is a directory
+error: task record for hctc4xabefore could not be prepared at <worktree>/.hct.C4xXYW/abort-home/state/.hctc4xabefore.meta.spawn.696949
+{"hidden_finished":0,"terminals":[]}
+base  main  (repository default)
+1     available    <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture  (detached)
+task:
+  id: hctc4xabefore
+  title: Synthetic prelaunch fixture
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+CHECKPOINT prelaunch
+=== Move the backlog out of place after committing inside the launched task ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/abort-home
+warning: <worktree>/.hct.C4xXYW/abort-home/data/hctc4xaafter/launch-brief.md records no ship branch; defaulting to legacy branch fm/hctc4xaafter
+warning: <worktree>/.hct.C4xXYW/abort-home/data/hctc4xaafter/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture. Run 'treehouse return <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture' to release it.
+error: task hctc4xaafter's backlog item could not be moved to In flight (backlog file is not a regular file at <worktree>/.hct.C4xXYW/abort-home/data/backlog.md); its record was removed so no worker is left that the backlog does not own - close out endpoint fm-hclab-a:t2 and local copy <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture by hand, then re-run the spawn
+warning: <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture stays leased to hctc4xaafter after the failed spawn; inspect the copy and close any kept terminal for fm-hctc4xaafter before returning the slot
+warning: leaving task hctc4xaafter's slot claim on <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+Clean worktree still points to the unpublished worker commit:
+4456f4d unpublished-worker
+base  main  (repository default)
+1     leased       <worktree>/.hct.C4xXYW/abort-pool/.treehouse/fixture-e82c93/1/fixture  (detached)  (held by hctc4xaafter)
+{"hidden_finished":0,"terminals":[]}
+task:
+  id: hctc4xaafter
+  title: Synthetic postlaunch fixture
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+CHECKPOINT postlaunch
+Lab exit status 0

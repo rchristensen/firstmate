@@ -1,0 +1,126 @@
+=== Version guard on Herdr Core 0.1.14 ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xguard/launch-brief.md records no ship branch; defaulting to legacy branch fm/hctc4xguard
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xguard/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+error: herdr-core 0.1.14 is older than the verified minimum 0.1.15; update herdr-core before using backend=hc
+Opt-in refused before starting a core or allocating a slot.
+lab core session fm-hclab-t ready (server pid 689098)
+=== Spawn one default task and one kept task ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xordinary/launch-brief.md records no ship branch; defaulting to legacy branch fm/hctc4xordinary
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xordinary/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned hctc4xordinary harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-t:t1 worktree=<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/1/fixture
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xkept/launch-brief.md records no ship branch; defaulting to legacy branch fm/hctc4xkept
+warning: <worktree>/.hct.C4xXYW/home/data/hctc4xkept/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture. Run 'treehouse return <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture' to release it.
+spawned hctc4xkept harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-t:t2 worktree=<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture
+{
+  "address": "t1",
+  "keep": false,
+  "state": "live",
+  "cwd": "<worktree>/.hct.C4xXYW/home/projects/fixture",
+  "pid": 689451,
+  "labels": {
+    "firstmate.home": "firstmate-9e0236e4",
+    "firstmate.task": "fm-hctc4xordinary",
+    "herdr.space": "fm-firstmate-9e0236e4",
+    "herdr.tab": "firstmate-9e0236e4-fm-hctc4xordinary"
+  }
+}
+{
+  "address": "t2",
+  "keep": true,
+  "state": "live",
+  "cwd": "<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture",
+  "pid": 690765,
+  "labels": {
+    "firstmate.home": "firstmate-9e0236e4",
+    "firstmate.task": "fm-hctc4xkept",
+    "herdr.space": "fm-firstmate-9e0236e4",
+    "herdr.tab": "firstmate-9e0236e4-fm-hctc4xkept"
+  }
+}
+base  main  (repository default)
+1     in-use       <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/1/fixture  (detached)
+                   bash (689539), sleep (690359)
+2     leased       <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture  (detached)  (held by hctc4xkept)
+                   bash (690765), sleep (691728)
+=== Restart, compare addresses, labels, cwd and PID ===
+{"stopped":true}
+hc: no systemd user manager here: the core ends with whatever started it
+{
+  "address": "t2",
+  "keep": true,
+  "state": "live",
+  "cwd": "<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture",
+  "pid": 691916,
+  "labels": {
+    "firstmate.home": "firstmate-9e0236e4",
+    "firstmate.task": "fm-hctc4xkept",
+    "herdr.space": "fm-firstmate-9e0236e4",
+    "herdr.tab": "firstmate-9e0236e4-fm-hctc4xkept"
+  }
+}
+{
+  "address": "t1",
+  "keep": false,
+  "state": "finished",
+  "cwd": "<worktree>/.hct.C4xXYW/home/projects/fixture",
+  "pid": 689451,
+  "labels": {
+    "firstmate.home": "firstmate-9e0236e4",
+    "firstmate.task": "fm-hctc4xordinary",
+    "herdr.space": "fm-firstmate-9e0236e4",
+    "herdr.tab": "firstmate-9e0236e4-fm-hctc4xordinary"
+  }
+}
+lab-shell:<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture$ printf "\nRESTORED-SHELL cwd=%s\n" "$PWD"
+
+RESTORED-SHELL cwd=<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture
+lab-shell:<worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture$
+=== Refuse forced teardown when a live terminal carries another task label ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  2 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: hc terminal fm-hclab-t:t2 does not carry this task's labels; refusing to close it
+error: the hc endpoint fm-hclab-t:t2 for hctc4xkept could not be closed, so it may still be live.
+error: stopping this cleanup without removing the task's records, so the record naming fm-hclab-t:t2 is still here to reconcile from.
+error: if a pending backlog close is already recorded for this task, this retention is not durable across a session start. Startup can replay the pending close and remove the retained record. Reconcile the surviving endpoint before then.
+error: hc terminal fm-hclab-t:t2 does not carry this task's labels; refusing to close it
+error: if a pending backlog close is already recorded for this task, this retention is not durable across a session start. Startup can replay the pending close and remove the retained record. Reconcile the surviving endpoint before then.
+true
+base  main  (repository default)
+1     available    <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/1/fixture  (detached)
+2     leased       <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture  (detached)  (held by hctc4xkept)
+                   bash (691916), sleep (692094)
+=== Restore the correct label and complete safe teardown ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+🌳 Worktree returned to pool.
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+fixture: already current
+teardown hctc4xkept complete (window fm-hclab-t:t2, worktree <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture)
+Backlog: hctc4xkept just finished (this home keeps no markdown backlog at <worktree>/.hct.C4xXYW/home/data/backlog.md). Update <worktree>/.hct.C4xXYW/home/data/backlog.md - move hctc4xkept to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+{"error":{"hint":"see `hc ls --all`","kind":"not_found","message":"no terminal \"t2\""}}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home <worktree>/.hct.C4xXYW/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+🌳 Worktree returned to pool.
+fixture: already current
+teardown hctc4xordinary complete (window fm-hclab-t:t1, worktree <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/1/fixture)
+Backlog: hctc4xordinary just finished (this home keeps no markdown backlog at <worktree>/.hct.C4xXYW/home/data/backlog.md). Update <worktree>/.hct.C4xXYW/home/data/backlog.md - move hctc4xordinary to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+base  main  (repository default)
+1     available    <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/1/fixture  (detached)
+2     available    <worktree>/.hct.C4xXYW/pool/.treehouse/fixture-e82c93/2/fixture  (detached)
+CHECKPOINT restart-and-teardown
+Lab exit status 0
+
+=== Existing restart smoke case run in a marked lab home ===
+ok - keep: the lab core restores only the opted-in terminal in its leased worktree, and teardown removes it
+FM_TEST_COMPLETE
