@@ -1,0 +1,22 @@
+lab core session fm-hclab-appdetect-543558-31714 ready (server pid 543613)
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.dVD6zz/data/keepdefault/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepdefault
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.dVD6zz/data/keepdefault/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned keepdefault harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-543558-31714:t1 worktree={run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/1/scratch-project
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.dVD6zz/data/keepoptin/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepoptin
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.dVD6zz/data/keepoptin/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project. Run 'treehouse return {run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project' to release it.
+spawned keepoptin harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-543558-31714:t2 worktree={run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project
+{"stopped":true}
+Kept terminal before restart:
+{"address":"t2","keep":true,"state":"live","cwd":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project","pid":545324,"labels":{"firstmate.home":"firstmate-c74cd5dc","firstmate.task":"fm-keepoptin","herdr.space":"fm-firstmate-c74cd5dc","herdr.tab":"firstmate-c74cd5dc-fm-keepoptin"}}
+Kept terminal after restart:
+{"address":"t2","keep":true,"state":"live","cwd":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project","pid":546367,"labels":{"firstmate.home":"firstmate-c74cd5dc","firstmate.task":"fm-keepoptin","herdr.space":"fm-firstmate-c74cd5dc","herdr.tab":"firstmate-c74cd5dc-fm-keepoptin"}}
+Default terminal after restart:
+{"address":"t1","keep":false,"state":"finished","reason":"server_stop","cwd":"{run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.dVD6zz/scratch-project"}
+[{"name":"1","path":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/1/scratch-project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project","status":"leased","branch":"","detached":true,"flavor":"git","lease_id":"eab30687684fe0dd4da737e9c5aefcd0","lease_holder":"keepoptin","leased_at":"2026-12-08T10:09:47.38853911Z","processes":[{"pid":546367,"name":"bash"}]}]
+Kept terminal after teardown:
+{"error":{"hint":"see `hc ls --all`","kind":"not_found","message":"no terminal \"t2\""}}
+[{"name":"1","path":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/1/scratch-project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]},{"name":"2","path":"{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.jQSxYg/.treehouse/scratch-project-e1c863/2/scratch-project","status":"available","branch":"","detached":true,"flavor":"git","lease_id":"","lease_holder":"","leased_at":null,"processes":[]}]
+ok - keep: the lab core restores only the opted-in terminal in its leased worktree, and teardown removes it
+FM_TEST_COMPLETE

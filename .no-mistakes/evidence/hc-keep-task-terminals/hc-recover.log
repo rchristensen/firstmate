@@ -1,0 +1,16 @@
+lab core session fm-hclab-appdetect-557332-17110 ready (server pid 557386)
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.EEP7My/data/keepdefault/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepdefault
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.EEP7My/data/keepdefault/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned keepdefault harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-557332-17110:t1 worktree={run-worktree}/.hc-validation/tmp/fm-treehouse-pool.2R5zuW/.treehouse/scratch-project-983443/1/scratch-project
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.EEP7My/data/keepoptin/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepoptin
+warning: {run-worktree}/.hc-validation/tmp/fm-backend-hc-appdetect.EEP7My/data/keepoptin/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-validation/tmp/fm-treehouse-pool.2R5zuW/.treehouse/scratch-project-983443/2/scratch-project. Run 'treehouse return {run-worktree}/.hc-validation/tmp/fm-treehouse-pool.2R5zuW/.treehouse/scratch-project-983443/2/scratch-project' to release it.
+spawned keepoptin harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-557332-17110:t2 worktree={run-worktree}/.hc-validation/tmp/fm-treehouse-pool.2R5zuW/.treehouse/scratch-project-983443/2/scratch-project
+{"stopped":true}
+{"started":null,"status":null,"turn":0}
+Fresh process cwd and recovered data
+{run-worktree}/.hc-validation/tmp/fm-treehouse-pool.2R5zuW/.treehouse/scratch-project-983443/2/scratch-project
+prior-worker-data
+ok - keep: the lab core restores only the opted-in terminal in its leased worktree, and teardown removes it
+FM_TEST_COMPLETE

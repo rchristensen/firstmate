@@ -1,0 +1,103 @@
+{run-worktree}/.hc-validation/faults.sHjP9i/home
+lab core session fm-hclab-faults-549688-26347 ready (server pid 549741)
+
+=== Refusal before launch ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-validation/faults.sHjP9i/home
+warn: no registry at {run-worktree}/.hc-validation/faults.sHjP9i/home/data/projects.md; defaulting demo to no-mistakes off
+warning: {run-worktree}/.hc-validation/faults.sHjP9i/home/data/hc-pre-549678/launch-brief.md records no ship branch; defaulting to legacy branch fm/hc-pre-549678
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo. Run 'treehouse return {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo' to release it.
+fatal: couldn't find remote ref refs/heads/absent-lab-base
+error: could not fetch 'origin/absent-lab-base' for pooled worktree '{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo'; refusing to launch from a potentially stale base
+spawn exit=1
+error: could not fetch 'origin/absent-lab-base' for pooled worktree '{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo'; refusing to launch from a potentially stale base
+task:
+  id: hc-pre-549678
+  title: Lab case for hc-pre-549678
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+{"hidden_finished":0,"terminals":[]}
+[{"name":"1","status":"available","lease_holder":""}]
+RESULT pre-launch returned the clean slot and removed the terminal
+
+=== Dispatch rollback after worker commit ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-validation/faults.sHjP9i/home
+warning: {run-worktree}/.hc-validation/faults.sHjP9i/home/data/hc-post-549678/launch-brief.md records no ship branch; defaulting to legacy branch fm/hc-post-549678
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo. Run 'treehouse return {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo' to release it.
+error: task hc-post-549678's backlog item could not be moved to In flight (error: "EACCES: permission denied, open '{run-worktree}/.hc-validation/faults.sHjP9i/home/data/backlog.md.lock'"); its record was removed so no worker is left that the backlog does not own - close out endpoint fm-hclab-faults-549688-26347:t2 and local copy {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo by hand, then re-run the spawn
+warning: {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo stays leased to hc-post-549678 after the failed spawn; inspect the copy and close any kept terminal for fm-hc-post-549678 before returning the slot
+warning: leaving task hc-post-549678's slot claim on {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo in place; the Treehouse project lock is no longer held, so the next spawn's claim replaces it
+spawn exit=1
+error: task hc-post-549678's backlog item could not be moved to In flight (error: "EACCES: permission denied, open '{run-worktree}/.hc-validation/faults.sHjP9i/home/data/backlog.md.lock'"); its record was removed so no worker is left that the backlog does not own - close out endpoint fm-hclab-faults-549688-26347:t2 and local copy {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo by hand, then re-run the spawn
+error: task hc-post-549678's backlog item could not be moved to In flight (error: "EACCES: permission denied, open '{run-worktree}/.hc-validation/faults.sHjP9i/home/data/backlog.md.lock'"); its record was removed so no worker is left that the backlog does not own - close out endpoint fm-hclab-faults-549688-26347:t2 and local copy {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo by hand, then re-run the spawn
+warning: {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo stays leased to hc-post-549678 after the failed spawn; inspect the copy and close any kept terminal for fm-hc-post-549678 before returning the slot
+task:
+  id: hc-post-549678
+  title: Lab case for hc-post-549678
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: no
+  hold_reason: "-"
+  hold_kind: "-"
+  hold_until: "-"
+  kind: ship
+  repo: "-"
+  priority: "-"
+  created: 2026-12-08
+  closed: "-"
+  deps: none
+  links: none
+  body: ""
+Unpublished worker commit 26b5d79db400c87c09c5dcf05a1cb6de2dad8233
+26b5d79 unpublished-worker
+{"path":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/1/demo","status":"leased","lease_holder":"hc-post-549678"}
+{"hidden_finished":0,"terminals":[]}
+RESULT task record rolled back, terminal removed, clean unpublished commit and lease retained
+
+=== Forced teardown with a foreign terminal label ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-validation/faults.sHjP9i/home
+warning: {run-worktree}/.hc-validation/faults.sHjP9i/home/data/hc-guard-549678/launch-brief.md records no ship branch; defaulting to legacy branch fm/hc-guard-549678
+🌳 Setting up worktree...
+🌳 Leased worktree at {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo. Run 'treehouse return {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo' to release it.
+spawned hc-guard-549678 harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-faults-549688-26347:t3 worktree={run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo
+{"address":"t3","argv":["/bin/bash"],"cols":200,"created_ms":1796724683157,"cwd":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","die_with_parent":false,"exit_code":null,"finished_ms":null,"foreground":{"argv":["sh","-c","sleep 120"],"cwd":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","name":"sh","pid":554256},"identity":"ghostty","keep":true,"labels":{"firstmate.home":"firstmate-c74cd5dc","firstmate.task":"fm-other","herdr.space":"fm-firstmate-c74cd5dc","herdr.tab":"firstmate-c74cd5dc-fm-hc-guard-549678"},"name":null,"notify":false,"parent":null,"pid":553491,"reason":null,"reported":false,"rm":false,"rows":120,"screen":"exact","signal":null,"state":"live","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-validation/faults.sHjP9i/home
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: hc terminal fm-hclab-faults-549688-26347:t3 does not carry this task's labels; refusing to close it
+error: the hc endpoint fm-hclab-faults-549688-26347:t3 for hc-guard-549678 could not be closed, so it may still be live.
+error: stopping this cleanup without removing the task's records, so the record naming fm-hclab-faults-549688-26347:t3 is still here to reconcile from.
+error: if a pending backlog close is already recorded for this task, the next session start can replay it and remove the retained record. Reconcile the surviving endpoint before then.
+teardown exit=1
+error: hc terminal fm-hclab-faults-549688-26347:t3 does not carry this task's labels; refusing to close it
+{"address":"t3","state":"live","pid":553491,"cwd":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","labels":{"firstmate.home":"firstmate-c74cd5dc","firstmate.task":"fm-other","herdr.space":"fm-firstmate-c74cd5dc","herdr.tab":"firstmate-c74cd5dc-fm-hc-guard-549678"}}
+{"path":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","status":"leased","lease_holder":"hc-guard-549678"}
+RESULT foreign terminal process, task record, and lease survived forced teardown
+{"address":"t3","argv":["/bin/bash"],"cols":200,"created_ms":1796724683157,"cwd":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","die_with_parent":false,"exit_code":null,"finished_ms":null,"foreground":{"argv":["sh","-c","sleep 120"],"cwd":"{run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo","name":"sh","pid":554256},"identity":"ghostty","keep":true,"labels":{"firstmate.home":"firstmate-c74cd5dc","firstmate.task":"fm-hc-guard-549678","herdr.space":"fm-firstmate-c74cd5dc","herdr.tab":"firstmate-c74cd5dc-fm-hc-guard-549678"},"name":null,"notify":false,"parent":null,"pid":553491,"reason":null,"reported":false,"rm":false,"rows":120,"screen":"exact","signal":null,"state":"live","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.hc-validation/faults.sHjP9i/home
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+🌳 Worktree returned to pool.
+demo: already current
+teardown hc-guard-549678 complete (window fm-hclab-faults-549688-26347:t3, worktree {run-worktree}/.hc-validation/faults.sHjP9i/pool/.treehouse/demo-5f5168/2/demo)
+Backlog: hc-guard-549678 is closed in {run-worktree}/.hc-validation/faults.sHjP9i/home/data/backlog.md. Run bin/fm-tasks-axi.sh ready for dependency-cleared candidates, check date gates, and dispatch only work whose blockers are gone and date is due.
+Lab teardown completed
