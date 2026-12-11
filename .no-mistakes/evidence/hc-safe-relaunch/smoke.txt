@@ -1,0 +1,17 @@
+lab core session fm-hclab-smoke-633799-25190 ready (server pid 633858)
+ok - hc smoke: create_task started fm-hclab-smoke-633799-25190:t1
+ok - hc smoke: current_path follows the shell's cwd
+ok - hc smoke: send_text_line ran the command and capture shows its output
+ok - hc smoke: send_text_submit delivers through send --wait (verdict unknown)
+ok - hc smoke: relaunch input executes with stale TUI keyboard modes
+ok - hc smoke: agent_state reads dead for a shell and alive for an agent-named foreground
+ok - hc smoke: kill closes and removes the terminal
+ok - hc smoke: both relaunch commands refuse unreadable and occupied targets, and control relaunches bare sh in place
+ok - hc smoke: direct relaunch rebinds a finished terminal while preserving the checkout
+ok - hc smoke: relaunch of an ordinary task ignores the ambient keep variable
+ok - hc smoke: relaunch keeps a recorded kept task kept
+FM_TEST_COMPLETE
+
+real	0m32.055s
+user	0m25.720s
+sys	0m5.945s
