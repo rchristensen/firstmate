@@ -1,0 +1,153 @@
+lab core session fm-hclab-native-170142-9532 ready (server pid 170202)
+2.1.346 (Claude Code)
+codex-cli 0.177.3
+hc 0.1.23
+Real clients, private Herdr Core, isolated homes, synthetic loopback model responses.
+
+claude: fresh interactive terminal
+hc get: {"address": "t1", "created_ms": 1797096765028, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-claude-native"}, "reported": true, "state": "live", "status": {"app": "claude-code", "state": "idle"}, "status_ms": 1797096765171}
+classifier: idle hc-native
+fm-crew-state: state: paused · source: status-log · waiting for local review
+
+claude: turn in flight, paused log and no record
+hc get: {"address": "t1", "created_ms": 1797096765028, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-claude-native"}, "reported": true, "state": "live", "status": {"app": "claude-code", "state": "working"}, "status_ms": 1797096771733}
+classifier: busy hc-native
+fm-crew-state: state: working · source: pane · harness busy (hc-native)
+
+hc read t1:
+▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Sonnet 5.5 · API Usage Billing
+ ▝▝   ▝▝   {run-worktree}/.hc-validation/project
+▎ Auto mode is now Claude Code's default permission mode.
+▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and prompt injection before executing, runs the ones it assesses as lower-risk, and
+▎ blocks the rest.
+▎ https://code.claude.com/docs/en/permission-modes
+❯ Reply using the local synthetic provider.
+✽ Undulating…
+                                                                                                                                                                                    ◐ medium · /effort
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle) · esc to interrupt · ← for agents
+
+claude: conflicting idle hook record while native is working
+hc get: {"address": "t1", "created_ms": 1797096765028, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-claude-native"}, "reported": true, "state": "live", "status": {"app": "claude-code", "state": "working"}, "status_ms": 1797096771733}
+classifier: idle claude-hook
+fm-crew-state: state: paused · source: status-log · waiting for local review
+
+claude: corrupt record while native is working
+hc get: {"address": "t1", "created_ms": 1797096765028, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-claude-native"}, "reported": true, "state": "live", "status": {"app": "claude-code", "state": "working"}, "status_ms": 1797096771733}
+classifier: unknown malformed
+fm-crew-state: state: unknown · source: pane · harness state unavailable (unknown malformed)
+
+claude: submitted turn settled
+hc get: {"address": "t1", "created_ms": 1797096765028, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-claude-native"}, "reported": true, "state": "live", "status": {"app": "claude-code", "state": "done"}, "status_ms": 1797096772378}
+classifier: idle hc-native
+fm-crew-state: state: paused · source: status-log · waiting for local review
+
+hc read t1:
+▐▛███▛█   Claude Code v2.1.346
+▝▜██████▀  Sonnet 5.5 · API Usage Billing
+ ▝▝   ▝▝   {run-worktree}/.hc-validation/project
+▎ Auto mode is now Claude Code's default permission mode.
+▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and prompt injection before executing, runs the ones it assesses as lower-risk, and
+▎ blocks the rest.
+▎ https://code.claude.com/docs/en/permission-modes
+❯ Reply using the local synthetic provider.
+● Local Claude turn complete.
+✻ Cooked for 0s · done 5:32 PM
+                                                                                                                                                                                    ◐ medium · /effort
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+
+codex: fresh interactive terminal
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "state": "idle"}, "status_ms": 1797096775183}
+classifier: idle hc-native
+fm-crew-state: state: paused · source: status-log · waiting for local review
+
+codex: turn in flight, paused log and no record
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "state": "working"}, "status_ms": 1797096776255}
+classifier: busy hc-native
+fm-crew-state: state: working · source: pane · harness busy (hc-native)
+
+hc read t2:
+>_ OpenAI Codex (v0.177.3)
+     {run-worktree}/.hc-validation/project
+  Tip: Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra performance at a lower cost.
+› Reply using the local synthetic provider.
+• Working (0s • esc to interrupt)
+› Ask Codex to do anything
+  gpt-5.6 default · {run-worktree}/.hc-validation/project · Reply using the local synthetic provider.
+  ← for agents · ? for shortcuts                                                                                                                                              ⚠ 4 warnings · f2 to view
+
+codex: conflicting idle hook record while native is working
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "state": "working"}, "status_ms": 1797096776255}
+classifier: unknown codex-unverified
+fm-crew-state: state: unknown · source: pane · harness state unavailable (unknown codex-unverified)
+
+codex: corrupt record while native is working
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "state": "working"}, "status_ms": 1797096776255}
+classifier: unknown codex-unverified
+fm-crew-state: state: unknown · source: pane · harness state unavailable (unknown codex-unverified)
+
+codex: submitted turn settled
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "state": "done"}, "status_ms": 1797096776950}
+classifier: idle hc-native
+fm-crew-state: state: paused · source: status-log · waiting for local review
+
+hc read t2:
+>_ OpenAI Codex (v0.177.3)
+     {run-worktree}/.hc-validation/project
+  Tip: Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra performance at a lower cost.
+› Reply using the local synthetic provider.
+• Local Codex turn complete.
+  Worked for <1s • 17:32
+› Ask Codex to do anything
+  gpt-5.6 default · {run-worktree}/.hc-validation/project · Reply using the local synthetic provider.
+  ← for agents · ? for shortcuts                                                                                                                                              ⚠ 4 warnings · f2 to view
+
+codex: permission prompt, no hook record
+hc get: {"address": "t2", "created_ms": 1797096775126, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-codex-native"}, "reported": true, "state": "live", "status": {"app": "codex", "kind": "permission", "state": "blocked"}, "status_ms": 1797096777999}
+classifier: unknown codex-unverified
+fm-crew-state: state: unknown · source: pane · harness state unavailable (unknown codex-unverified)
+
+hc read t2:
+>_ OpenAI Codex (v0.177.3)
+     {run-worktree}/.hc-validation/project
+  Tip: Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra performance at a lower cost.
+› Reply using the local synthetic provider.
+• Local Codex turn complete.
+  Worked for <1s • 17:32
+› approval-check
+• Running touch approved-only.txt
+• Working (0s • esc to interrupt)
+› Ask Codex to do anything
+  gpt-5.6 default · {run-worktree}/.hc-validation/project · Reply using the local synthetic provider.
+  ← for agents · ? for shortcuts                                                                                                                                              ⚠ 4 warnings · f2 to view
+
+identity control: owned terminal with a working OSC report
+hc get: {"address": "t3", "created_ms": 1797096778378, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-boundary"}, "reported": true, "state": "live", "status": {"app": "fixture", "state": "working"}, "status_ms": 1797096778379}
+classifier: busy hc-native
+fm-crew-state: state: working · source: pane · harness busy (hc-native)
+
+wrong task label on still-working terminal
+hc get: {"address": "t3", "created_ms": 1797096778378, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-unrelated"}, "reported": true, "state": "live", "status": {"app": "fixture", "state": "working"}, "status_ms": 1797096778379}
+classifier: unknown missing
+fm-crew-state: state: unknown · source: none · backend target gone: fm-hclab-native-170142-9532:t3
+
+wrong home label on still-working terminal
+hc get: {"address": "t3", "created_ms": 1797096778378, "labels": {"firstmate.home": "unrelated-home", "firstmate.task": "fm-boundary"}, "reported": true, "state": "live", "status": {"app": "fixture", "state": "working"}, "status_ms": 1797096778379}
+classifier: unknown missing
+fm-crew-state: state: unknown · source: none · backend target gone: fm-hclab-native-170142-9532:t3
+
+correct labels with Firstmate bridge echo
+hc get: {"address": "t3", "created_ms": 1797096778378, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-boundary"}, "reported": true, "state": "live", "status": {"app": "firstmate-claude", "state": "working"}, "status_ms": 1797096778379}
+classifier: unknown missing
+fm-crew-state: state: unknown · source: pane · harness state unavailable (unknown missing)
+
+finished terminal ignores previous status
+hc get: {"address": "t3", "created_ms": 1797096778378, "labels": {"firstmate.home": "firstmate-6c369776", "firstmate.task": "fm-boundary"}, "reported": true, "state": "finished", "status": null, "status_ms": 1797096779635}
+classifier: unknown missing
+fm-crew-state: state: unknown · source: none · backend target gone: fm-hclab-native-170142-9532:t3

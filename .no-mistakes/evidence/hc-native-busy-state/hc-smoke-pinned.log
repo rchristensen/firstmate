@@ -1,0 +1,9 @@
+lab core session fm-hclab-smoke-133824-7307 ready (server pid 133886)
+ok - hc smoke: create_task started fm-hclab-smoke-133824-7307:t1
+ok - hc smoke: current_path follows the shell's cwd
+ok - hc smoke: send_text_line ran the command and capture shows its output
+ok - hc smoke: send_text_submit delivers through send --wait (verdict unknown)
+ok - hc smoke: hc 0.1.14 maps OSC 7501 working and done to busy and idle with no hook record
+ok - hc smoke: agent_state reads dead for a shell and alive for an agent-named foreground
+ok - hc smoke: kill closes and removes the terminal
+FM_TEST_COMPLETE
