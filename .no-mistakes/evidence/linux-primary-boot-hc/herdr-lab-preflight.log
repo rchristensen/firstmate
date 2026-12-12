@@ -1,0 +1,18 @@
+Attempting Herdr lab preparation for fm-lab-boot-620503-9701 in fresh isolated XDG roots.
+fm-herdr-lab: cannot list Herdr sessions before provisioning 'fm-lab-boot-620503-9701'
+herdr 0.9.5
+Error: Os { code: 13, kind: PermissionDenied, message: "Permission denied" }
+Guarded session list exit 1
+fm-herdr-lab: cannot list Herdr sessions before provisioning 'fm-lab-boot-621496-16427'
+Guarded lab provision exit 1
+fm-herdr-lab: session 'fm-lab-pinned-621602-3275' would bind a 168-byte socket path, over the 103-byte sun_path limit: {run-worktree}/.boot-check.trPqAn/herdr-isolated/c/herdr/sessions/fm-lab-pinned-621602-3275/herdr-client.sock
+fm-install-herdr.sh: downloading herdr-linux-aarch64 from https://github.com/herdrdev/herdr/releases/download/v0.7.4/herdr-linux-aarch64
+fm-install-herdr.sh: installed herdr version is '<empty>', expected exact pin 0.7.4
+Workspace-local pinned Herdr installer exit 1
+bash: line 5: file: command not found
+herdr 0.7.4
+Pinned Herdr version probe exit 0
+{"sessions":[{"default":true,"name":"default","running":false,"session_dir":"/proc/621679/fd/7/c/herdr","socket_path":"/proc/621679/fd/7/c/herdr/herdr.sock"}]}
+Pinned Herdr guarded session list exit 0
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+Pinned Herdr guarded preparation exit 1

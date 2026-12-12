@@ -1,0 +1,31 @@
+{run-worktree}/.boot-check.trPqAn/second home with spaces
+hc 0.1.14
+lab core session fm-hclab-boot-620581-16301 ready (server pid 620656)
+home backend must be herdr or hc (exit 1)
+refused: primary lock is unknown; inspect {run-worktree}/.boot-check.trPqAn/second home with spaces/state/.lock (exit 1)
+stand-down: boot activation already running
+Unsupported backend, malformed lock, and concurrent activation left the named hc inventory empty.
+Real hc terminal capture follows.
+Fixture Claude launched
+CWD={run-worktree}/.boot-check.trPqAn/second home with spaces
+FM_HOME={run-worktree}/.boot-check.trPqAn/second home with spaces
+HC_SESSION=fm-hclab-boot-620581-16301
+PROMPT=Restore this home after boot. Read the native session-start digest, reconcile only recorded work, and let the normal Stop hook arm monitoring and registered checks. Do not invent new work. If this session did not acquire the home lock, remain read-only and end this turn.
+Stale beat and wrong watcher identity withheld readiness.
+Fresh beat with the wrong watcher identity still withheld readiness.
+ready: primary=620872 watcher=620873 beat=1797096165 boot=4fec9058-a54b-44d5-84a8-648485a4a513 pane=t1
+4fec9058-a54b-44d5-84a8-648485a4a513
+started=2026-12-12T17:22:43+00:00
+session=fm-hclab-boot-620581-16301
+terminal=t1
+primary=620872
+watcher=620873
+first_observed_beat_epoch=1797096165
+ready_at=2026-12-12T17:22:48+00:00
+{"hidden_finished":0,"terminals":[{"address":"t1","agent":"launch.sh","cwd":"{run-worktree}/.boot-check.trPqAn/second home with spaces","state":"live","turn":0}]}
+stand-down: primary pid=620872 already owns {run-worktree}/.boot-check.trPqAn/second home with spaces
+{"address":"t1","argv":["{run-worktree}/.boot-check.trPqAn/second home with spaces/config/monitoring-autostart/launch.sh","--pane","{run-worktree}/.boot-check.trPqAn/second home with spaces"],"cols":200,"created_ms":1797096163380,"cwd":"{run-worktree}/.boot-check.trPqAn/second home with spaces","die_with_parent":false,"exit_code":null,"finished_ms":1797096168754,"identity":"ghostty","keep":false,"labels":{"firstmate.home":"firstmate-8ee61892","herdr.space":"fm-firstmate-8ee61892","herdr.tab":"firstmate-8ee61892-boot"},"name":null,"notify":false,"parent":null,"pid":620850,"reason":"killed","reported":false,"rm":false,"rows":120,"screen":"exact","signal":1,"state":"finished","status":null,"status_ms":null,"template":null,"title":"","turn":0}
+Fixture primary exited. Re-invoking with the original same-boot attempt. Inventory: {"hidden_finished":1,"terminals":[]}
+refused: this boot already attempted a primary launch; inspect {run-worktree}/.boot-check.trPqAn/second home with spaces/config/monitoring-autostart/attempt (exit 1)
+Terminal inventory after quarantine: {"hidden_finished":1,"terminals":[]}
+Tore down named hc lab fm-hclab-boot-620581-16301
