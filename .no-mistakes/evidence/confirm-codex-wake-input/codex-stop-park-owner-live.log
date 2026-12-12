@@ -1,0 +1,8 @@
+Native user input in the registered Codex transcript: Firstmate watcher wake: check: {run-worktree}/.wake-owner.C1Ode4/lab/primary/state/labwake.check.sh: LAB_REAL_EVENT
+Run bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.
+Wake ID: CyQjbjkugkaE
+Exactly-once worker decision in drain output: 1797033776	2	signal	labtask.status	needs-decision: {run-worktree}/.wake-owner.C1Ode4/lab/primary/state/labtask.status
+ok - codex codex-cli 0.177.1: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake
+Other Codex thread 01a2678f-ddf0-7993-88ae-efa44a475385 accepted the exact wake Wake ID: U9zEdYG1Hrvm. The owning thread 01a2678f-2a2d-72c1-87bb-7b39a30a376f had no matching native input and Firstmate still recorded delivering.
+After replacing the lock owner: {"session": "01a2678f-2a2d-72c1-87bb-7b39a30a376f", "outcome": "delivery-failed", "reason": "owner"}
+Durable queue row: 1797033811	4	check	{run-worktree}/.wake-owner.C1Ode4/lab/primary/state/labwake.check.sh	check: {run-worktree}/.wake-owner.C1Ode4/lab/primary/state/labwake.check.sh: LAB_REAL_EVENT

@@ -1,0 +1,21 @@
+Native user input in the registered Codex transcript: Firstmate watcher wake: check: {run-worktree}/.wake-lab.UIJM1h/final/primary/state/labwake.check.sh: LAB_REAL_EVENT
+Run bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.
+Wake ID: 8ss5qxFTsVmd
+Exactly-once worker decision in drain output: 1797033695	2	signal	labtask.status	needs-decision: {run-worktree}/.wake-lab.UIJM1h/final/primary/state/labtask.status
+ok - codex codex-cli 0.177.1: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake
+Park status and retained queue row after consumer suspension: {"session": "01a2678d-e714-7793-85ca-30b5926eb521", "outcome": "delivery-failed", "reason": "unconfirmed"}
+1797033729	4	signal	labtask.status	lab final worker result
+ok - codex codex-cli 0.177.1: suspended consumer left the wake pending (unconfirmed)
+second.stderr: [2m2026-12-12T00:01:27.853869Z[0m [31mERROR[0m [2mcodex_app_server[0m[2m:[0m Project-local config, hooks, and exec policies are disabled in the following folders until the project is trusted, but skills still load.
+    1. {run-worktree}/.codex
+       To load project-local config, hooks, and exec policies, add {run-worktree} as a trusted project in {run-worktree}/.wake-lab.UIJM1h/final/codex/config.toml.
+
+[2m2026-12-12T00:01:27.853901Z[0m [31mERROR[0m [2mcodex_app_server[0m[2m:[0m Codex's Linux sandbox uses bubblewrap and needs access to create user namespaces.
+
+first.stderr: [2m2026-12-12T00:01:22.677194Z[0m [31mERROR[0m [2mcodex_app_server[0m[2m:[0m Project-local config, hooks, and exec policies are disabled in the following folders until the project is trusted, but skills still load.
+    1. {run-worktree}/.codex
+       To load project-local config, hooks, and exec policies, add {run-worktree} as a trusted project in {run-worktree}/.wake-lab.UIJM1h/final/codex/config.toml.
+
+[2m2026-12-12T00:01:22.678117Z[0m [31mERROR[0m [2mcodex_app_server[0m[2m:[0m Codex's Linux sandbox uses bubblewrap and needs access to create user namespaces.
+
+not ok - codex codex-cli 0.177.1: resumed Stop park failed: AssertionError('timed out waiting for late final wake after resuming the app-server') (registration=['01a2678d-e714-7793-85ca-30b5926eb521', '382863'], lock=382863)

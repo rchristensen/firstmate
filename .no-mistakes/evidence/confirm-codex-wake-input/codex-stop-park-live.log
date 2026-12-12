@@ -1,0 +1,8 @@
+Native user input in the registered Codex transcript: Firstmate watcher wake: check: {run-worktree}/.wake-lab.UIJM1h/check/primary/state/labwake.check.sh: LAB_REAL_EVENT
+Run bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.
+Wake ID: ms4R7rRKN756
+Exactly-once worker decision in drain output: 1797033695	2	signal	labtask.status	needs-decision: {run-worktree}/.wake-lab.UIJM1h/check/primary/state/labtask.status
+ok - codex codex-cli 0.177.1: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake
+Park status and retained queue row after consumer suspension: {"session": "01a2678d-e71d-7c72-9509-a1ee3b0db849", "outcome": "delivery-failed", "reason": "unconfirmed"}
+1797033730	4	check	{run-worktree}/.wake-lab.UIJM1h/check/primary/state/labwake.check.sh	check: {run-worktree}/.wake-lab.UIJM1h/check/primary/state/labwake.check.sh: LAB_REAL_EVENT
+ok - codex codex-cli 0.177.1: suspended consumer left the wake pending (unconfirmed)
