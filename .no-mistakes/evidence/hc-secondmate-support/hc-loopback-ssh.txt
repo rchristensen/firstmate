@@ -1,0 +1,35 @@
+Linux aarch64
+hc 0.1.23
+lab core session fm-hclab-rsmate-4168747-26043 ready (server pid 4168807)
+$ ssh <lab> fm-remote-doctor.sh --backend hc
+check hc=ok: {run-worktree}/.hc-validation/current/herdr-core (hc 0.1.23)
+check remote-job-worker=fixable: the Linux remote job worker is not running
+check remote-job-worker-loaded=skip: Aqua launch agents do not apply on linux
+check remote-job-probe=fixable: the remote job worker has not reported a fresh probe
+check hc-server=human: the herdr-core core for session fm-hclab-rsmate-4168747-26043 reports no explicit boolean keeps_running_after_logout; persistence is unproven
+action: hc-server: update Herdr Core on that account, then rerun this command
+doctor_exit=1
+ok - remote hc smoke: the control plane launches the mate in the remote hc session with an alive agent
+$ ssh <lab> fm-remote-secondmate-control.sh launch <mate> opencode - - hc
+schema=fm-remote-secondmate-control.v1
+backend=hc
+target=fm-hclab-rsmate-4168747-26043:t1
+hc_session=fm-hclab-rsmate-4168747-26043
+harness=opencode
+model=default
+effort=default
+SSH disconnects recorded=3, active connections=0
+agent_pid=4170127 start_ticks=398931312
+$ ssh <lab> fm-remote-secondmate-control.sh state <mate>
+alive
+agent_pid=4170127 start_ticks=398931312
+ok - remote hc smoke: a steer is recorded and its doorbell reaches the mate
+: Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'rsmhc4168671.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+error: remote endpoint state is unverified; refusing duplicate launch
+ok - remote hc smoke: recovery refuses a sibling task label and preserves the route and terminal
+ok - remote hc smoke: a finished terminal is removed as a husk and the mate relaunched
+$ ssh <lab> fm-remote-secondmate-control.sh relaunch <mate> opencode default default
+error: task rsmhc4168671 runs on the hc backend, which has no recovery-grade agent-state classifier, so 'relaunch' cannot prove the agent actually stopped; refusing rather than reporting an unproven transition as done
+ok - the live remote mate and its route survive the relaunch refusal
+ok - remote hc smoke: retirement closes the mate's terminal and removes its home
+FM_TEST_COMPLETE

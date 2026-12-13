@@ -1,0 +1,10 @@
+Linux aarch64
+hc 0.1.23
+lab core session fm-hclab-rsmate-4096473-20871 ready (server pid 4096592)
+ok - remote hc smoke: the control plane launches the mate in the remote hc session with an alive agent
+ok - remote hc smoke: a steer is recorded and its doorbell reaches the mate
+error: remote endpoint state is unverified; refusing duplicate launch
+ok - remote hc smoke: recovery refuses a sibling task label and preserves the route and terminal
+ok - remote hc smoke: a finished terminal is removed as a husk and the mate relaunched
+ok - remote hc smoke: retirement closes the mate's terminal and removes its home
+FM_TEST_COMPLETE

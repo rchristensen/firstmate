@@ -1,0 +1,36 @@
+Linux aarch64
+hc 0.1.23
+tmux 3.5a
+lab core session fm-hclab-smate-4124800-30907 ready (server pid 4124919)
+ok - hc secondmate smoke: a real --secondmate launch lands in the mate's own space with this home's identity and an alive agent
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the requested message WILL still be sent.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ok - hc secondmate smoke: steer persisted and rang the running terminal
+ok - hc secondmate smoke: a dead mate is closed, removed, and respawned in the same space at a new address
+ok - hc secondmate smoke: recovery preserves the route and terminal when the close refuses a foreign task label
+ok - hc secondmate smoke: a finished terminal is removed as a husk before the mate is respawned
+ok - hc secondmate smoke: an alive mate is left exactly as it is
+$ fm-control.sh <mate> relaunch
+error: task smhc4124095 runs on the hc backend, which has no recovery-grade agent-state classifier, so 'relaunch' cannot prove the agent actually stopped; refusing rather than reporting an unproven transition as done
+$ fm-secondmate-restart.sh <mate>
+nudged: smhc4124095: its runtime cannot prove an agent stopped and came back (backend hc)
+summary: 0 of 1 restarted, 1 nudged, 0 unreached
+/tmp/fm-backend-hc-smate.NHXZVr/home/state/smhc4124095.inbox/002.msg:[fm-from-firstmate]⁣corr=52fdf99be7c19969 firstmate was updated to the latest - please re-read your AGENTS.md to pick up the new instructions.
+ok - hc update preserved the running mate and recorded a re-read nudge
+$ fm-secondmate-move.sh <mate> --backend tmux
+moved smhc4124095 from=hc to=tmux
+spawned smhc4124095 harness=opencode kind=secondmate mode=secondmate yolo=off window=firstmate:fm-smhc4124095 worktree=/tmp/fm-backend-hc-smate.NHXZVr/mate
+$ fm-secondmate-move.sh <mate> --backend hc
+moved smhc4124095 from=tmux to=hc
+spawned smhc4124095 harness=opencode kind=secondmate mode=secondmate yolo=off window=fm-hclab-smate-4124800-30907:t4 worktree=/tmp/fm-backend-hc-smate.NHXZVr/mate
+Keep this backlog item through the move.
+ok - a stopped local mate moved between tmux and hc with its home and backlog preserved
+$ fm-teardown.sh <mate>
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+REFUSED: secondmate smhc4124095 still has an unresolved routed reply
+FM_TEST_COMPLETE
