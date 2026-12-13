@@ -1,0 +1,49 @@
+hc 0.1.23
+lab core session fm-hclab-native-217721-8556 ready (server pid 217784)
+
+[1] Owned terminal with no hook record
+{"address":"t1","state":"live","reported":false,"created_ms":1797135531236,"status_ms":null,"status":null,"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify codex → unknown codex-unverified
+classify claude → unknown missing
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135532292,"status":{"app":"synthetic-osc","state":"working"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify codex → busy hc-native
+classify claude → busy hc-native
+crew_state → state: working · source: pane · harness busy (hc-native)
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135532597,"status":{"app":"synthetic-osc","state":"idle"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify codex → idle hc-native
+classify claude → idle hc-native
+crew_state → state: paused · source: status-log · waiting for review
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135533004,"status":{"app":"synthetic-osc","state":"done"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify codex → idle hc-native
+
+[2] Hook records take precedence over conflicting native activity
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135533207,"status":{"app":"synthetic-osc","state":"working"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude → idle claude-hook
+crew_state → state: paused · source: status-log · waiting for review
+classify codex → unknown codex-unverified
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135533614,"status":{"app":"synthetic-osc","state":"done"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude → busy claude-hook
+crew_state → state: working · source: pane · harness busy (claude-hook)
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135533919,"status":{"app":"synthetic-osc","state":"working"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude → unknown malformed
+classify codex → unknown codex-unverified
+classify claude → busy hc-native
+classify codex → busy hc-native
+
+[3] Reports with unsupported state, bridge origin, or mismatched identity fail closed
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135534224,"status":{"app":"synthetic-osc","state":"blocked"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude → unknown missing
+classify codex → unknown codex-unverified
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135534428,"status":{"app":"firstmate-claude","state":"working"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude → unknown missing
+{"address":"t1","state":"live","reported":true,"created_ms":1797135531236,"status_ms":1797135534428,"status":{"app":"synthetic-osc","state":"working"},"task":"fm-lab-crew","home":"firstmate-64122adb"}
+classify claude wrong-task → unknown missing
+foreign_home → unknown missing
+classify claude → busy hc-native
+fm_busy_classify_live hc fm-hclab-native-217721-8556:t1 claude lab-crew {run-worktree}/.hc-validation/live/home/state fm-lab-crew → dead endpoint-gone
+classify claude → unknown missing
+crew_state → state: unknown · source: none · backend target gone: fm-hclab-native-217721-8556:t1
+
+Assertion failures: 0
+
+Lab teardown completed.
