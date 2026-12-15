@@ -1,5 +1,7 @@
+fm-hc-lab: could not start lab core for 'fm-hclab-smoke-909602-7711'
 not ok - hc lab could not provision with ~/.local/bin/herdr-core
-hc safety guard: refusing - no lab directory /tmp/fm-hc-lab-1000/fm-hclab-smoke-690964-29414; 'fm-hclab-smoke-690964-29414' is not this helper's session
+hc safety guard: refusing - no lab directory /tmp/fm-hc-lab-1000/fm-hclab-smoke-909602-7711; 'fm-hclab-smoke-909602-7711' is not this helper's session
 hc smoke: lab teardown did not confirm the lab stopped; retained task directories:
   
-hc smoke: retained fixture root: /tmp/fm-backend-hc-smoke.zc8yNE
+hc smoke: retained fixture root: /tmp/fm-backend-hc-smoke.Y4rl3b
+exit=1
