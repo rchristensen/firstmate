@@ -1,0 +1,3 @@
+codex-cli 0.177.4 loopback primary, owner-replaced: queue accepted the native submission
+{"session": "01a278a7-c83e-7030-9f4c-dc6b1b1aa16a", "anchor": "127701", "pid": 143530, "at": 1797320602, "outcome": "delivery-failed", "reason": "owner"} after 0.3s since queue accepted
+Pending queue unchanged: 1797320600	1	check	{run-worktree}/.wake-validation-tmp/marked-owner-replaced/primary/state/labwake.check.sh	check: {run-worktree}/.wake-validation-tmp/marked-owner-replaced/primary/state/labwake.check.sh: LAB_REAL_EVENT

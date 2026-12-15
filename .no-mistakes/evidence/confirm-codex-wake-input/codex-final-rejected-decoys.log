@@ -1,0 +1,10 @@
+codex-cli 0.177.4 loopback primary, final-rejected-decoys: queue accepted the native submission
+{"session": "01a278a7-c83e-76c3-b9e6-f36636480a41", "anchor": "127712", "pid": 143692, "at": 1797320630, "outcome": "delivery-failed", "reason": "unconfirmed"} after 29.2s since queue accepted
+Pending queue unchanged: 1797320600	1	check	labwake	LAB_FINAL_RESULT
+{"method": "hook/completed", "params": {"threadId": "01a278a7-c83e-76c3-b9e6-f36636480a41", "turnId": "01a278a8-5f92-7c42-9224-ccd406b6d43b", "run": {"id": "stop:1:{run-worktree}/.wake-validation-tmp/marked-final-rejected-decoys/codex/hooks.json", "eventName": "stop", "handlerType": "command", "executionMode": "sync", "scope": "turn", "sourcePath": "{run-worktree}/.wake-validation-tmp/marked-final-rejected-decoys/codex/hooks.json", "source": "user", "displayOrder": 1, "status": "blocked", "statusMessage": null, "startedAt": 1797320630, "completedAt": 1797320630, "durationMs": 208, "entries": [{"kind": "feedback", "text": "Codex watcher park is in foreground fallback after a failure; inspect state/.codex-park.json and resume bounded foreground checkpoints."}]}}, "emittedAtMs": 1797320630411}
+Exact late native user input left fallback latched and the final wake pending
+Adversarial transcript inputs used while the consumer was suspended:
+other synthetic thread: user/input_text, Wake ID: RPKqW4Tg3aAX
+registered thread: assistant/output_text, Wake ID: RPKqW4Tg3aAX
+registered thread: user/input_text, Wake ID: different-tag
+registered thread: tool output containing the exact tagged wake

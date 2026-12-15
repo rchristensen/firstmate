@@ -1,0 +1,8 @@
+skip: live: disabled by FM_CODEX_HOOK_DIALOG_LIVE=0
+ok - codex codex-cli 0.177.4 still publishes the hook feature flag firstmate disables
+ok - codex codex-cli 0.177.4 accepts the requested hook disablement for a firstmate crewmate launch
+ok - codex codex-cli 0.177.4: Stop parser checked 12 isolated cases with clean wrapper JSON and bounded continuation
+ok - codex codex-cli 0.177.4: the SessionStart hook digest detects the installed Codex and renders its protocol
+ok - codex codex-cli 0.177.4: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake
+ok - codex codex-cli 0.177.4: suspended consumer left the wake pending (unconfirmed)
+# all fm-codex-hook-layer-live-e2e tests passed
