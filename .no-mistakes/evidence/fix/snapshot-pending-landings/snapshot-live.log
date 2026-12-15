@@ -1,0 +1,29 @@
+fm-local-ship 110x32
+fm-review 110x32
+Before first publication, topic=3e256fee31e8f808a686781efc885dfc8aacfa94 and main=25147dbcaf942cb03cdb101ff033f2af60cf340c.
+{"valid":true,"invalidity":{"kind":null,"ids":[]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 01-first-publication
+Persisted local_done_head=3e256fee31e8f808a686781efc885dfc8aacfa94
+Topic moved to 25147dbcaf942cb03cdb101ff033f2af60cf340c while the worker stayed at 3e256fee31e8f808a686781efc885dfc8aacfa94.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 02-topic-moved
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 03-base-missing
+After fast-forward, main=3e256fee31e8f808a686781efc885dfc8aacfa94.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 04-local-landed
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"failed"}]}
+PASS 05-worker-failed
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 06-current-pr-merge-notification
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 07-current-pr-retirement-receipt
+Current ready result names PR 43. Metadata, retirement receipt, and merge notification refer to PR 42.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 08-pr-replaced
+Only the older status event names PR 43. The current result and metadata have no PR identity.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 09-historical-pr-only
+The synthetic current result reports PR closed while metadata still names PR 42.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 10-current-result-closed

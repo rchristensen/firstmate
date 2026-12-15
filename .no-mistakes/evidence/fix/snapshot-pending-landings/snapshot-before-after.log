@@ -1,0 +1,19 @@
+Base 1e7552c52, isolated first publication (driver exit 1)
+Before first publication, topic=0eac8145fc5d2238997a16426fc84e006b2d055c and main=2faf6bf3962ff41c1a986fe431e6765e161b2995.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"unknown"},{"id":"review","state":"done"}]}
+FAIL 01-first-publication
+Persisted local_done_head=0eac8145fc5d2238997a16426fc84e006b2d055c
+
+Earlier commit 09c37f09, isolated replacement PR (driver exit 1)
+Current ready result names PR 43. Metadata, retirement receipt, and merge notification refer to PR 42.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship","review"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+FAIL 08-pr-replaced
+
+Target c9f8d9ac, same scenarios (driver exit 0)
+Before first publication, topic=3e256fee31e8f808a686781efc885dfc8aacfa94 and main=25147dbcaf942cb03cdb101ff033f2af60cf340c.
+{"valid":true,"invalidity":{"kind":null,"ids":[]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 01-first-publication
+Persisted local_done_head=3e256fee31e8f808a686781efc885dfc8aacfa94
+Current ready result names PR 43. Metadata, retirement receipt, and merge notification refer to PR 42.
+{"valid":false,"invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"active_children":[],"endpoints":[{"id":"local-ship","state":"done"},{"id":"review","state":"done"}]}
+PASS 08-pr-replaced
