@@ -1,0 +1,117 @@
+{
+  "thread": "01a278b0-4d48-7c43-a207-4a312fcebbd4",
+  "resolved_registration_anchor": "368424",
+  "wake_transcript_entries": [
+    {
+      "transcript_entry": {
+        "timestamp": "2026-12-15T07:52:49.198Z",
+        "ordinal": 46,
+        "type": "response_item",
+        "payload": {
+          "type": "message",
+          "id": "msg_01a278b0-992e-7c31-a89a-38b1cc07e67e",
+          "role": "user",
+          "content": [
+            {
+              "type": "input_text",
+              "text": "Firstmate watcher wake: signal: <isolated-lab>/resume-lab/primary/state/labtask.status\nRun bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.\nWake ID: F0HPLT7ylDFX"
+            }
+          ],
+          "internal_chat_message_metadata_passthrough": {
+            "turn_id": "01a278b0-9929-75f3-94f6-dbbeb2c68470",
+            "create_time": 1797321169.198521,
+            "content_item_kinds": [
+              "user.text"
+            ],
+            "content_item_metadata": [
+              {
+                "provenance": {
+                  "type": "user"
+                }
+              }
+            ]
+          }
+        },
+        "metadata": {
+          "history_sequence": 15,
+          "sampled_through_sequence": 13,
+          "retained_source": {
+            "id": {
+              "message_id": "msg_01a278b0-992e-7c31-a89a-38b1cc07e67e",
+              "turn_id": "01a278b0-9929-75f3-94f6-dbbeb2c68470",
+              "role": "user"
+            },
+            "revision": "retained_01a278b0-992e-7c31-a89a-38c01720040b",
+            "complete": true
+          },
+          "client_authored": false,
+          "user_input_order": 8
+        }
+      },
+      "exact_transcript_copies": 1,
+      "matching_model_requests": 1
+    },
+    {
+      "transcript_entry": {
+        "timestamp": "2026-12-15T07:53:19.198Z",
+        "ordinal": 60,
+        "type": "response_item",
+        "payload": {
+          "type": "message",
+          "id": "msg_01a278b1-0e5e-7e61-9f08-a17820bfd3df",
+          "role": "user",
+          "content": [
+            {
+              "type": "input_text",
+              "text": "Firstmate watcher wake: check: <isolated-lab>/resume-lab/primary/state/labwake.check.sh: LAB_REAL_EVENT\nRun bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.\nWake ID: 09QJcSbmt896"
+            }
+          ],
+          "internal_chat_message_metadata_passthrough": {
+            "turn_id": "01a278b1-0e59-7393-98f4-3bb0cc00470a",
+            "create_time": 1797321199.1984105,
+            "content_item_kinds": [
+              "user.text"
+            ],
+            "content_item_metadata": [
+              {
+                "provenance": {
+                  "type": "user"
+                }
+              }
+            ]
+          }
+        },
+        "metadata": {
+          "history_sequence": 19,
+          "sampled_through_sequence": 17,
+          "retained_source": {
+            "id": {
+              "message_id": "msg_01a278b1-0e5e-7e61-9f08-a17820bfd3df",
+              "turn_id": "01a278b1-0e59-7393-98f4-3bb0cc00470a",
+              "role": "user"
+            },
+            "revision": "retained_01a278b1-0e5e-7e61-9f08-a18db7bdd3f7",
+            "complete": true
+          },
+          "client_authored": false,
+          "user_input_order": 11
+        }
+      },
+      "exact_transcript_copies": 1,
+      "matching_model_requests": 1
+    }
+  ],
+  "watcher_observations": [
+    "ok - codex codex-cli 0.177.4: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake",
+    "ok - codex codex-cli 0.177.4: suspended consumer left the wake pending (unconfirmed)"
+  ],
+  "target_head": "bd16eeaeab955ae45e1d6351f6434f13490390ae",
+  "repository_live_check": {
+    "command": "FM_CODEX_HOOK_DIALOG_LIVE=0 FM_CODEX_HOOK_LAYER_LIVE=1 bash tests/fm-codex-hook-layer-live-e2e.test.sh",
+    "exit_status": 0,
+    "wake_observations": [
+      "ok - codex codex-cli 0.177.4: a session resumed in a replaced app-server re-registers its park, receives a decision written while no watcher ran exactly once, polls 15s with no model call, and receives one real wake",
+      "ok - codex codex-cli 0.177.4: suspended consumer left the wake pending (unconfirmed)"
+    ]
+  }
+}

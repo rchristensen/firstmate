@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "scenario": "base-unconsumed",
+    "codex": "codex-cli 0.177.4",
+    "thread": "01a278b1-e99c-72c2-b1ae-c1b12342c1ee",
+    "native_queue_payload": "Firstmate watcher wake: check: <isolated-lab>/baseline-wake/primary/state/labwake.check.sh: LAB_REAL_EVENT\nRun bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.",
+    "receipt": {
+      "session": "01a278b1-e99c-72c2-b1ae-c1b12342c1ee",
+      "anchor": "431213",
+      "pid": 435954,
+      "at": 1797321260,
+      "outcome": "delivered"
+    },
+    "exact_user_input_count": 0,
+    "queue_retained": "1797321259\t1\tcheck\t<isolated-lab>/baseline-wake/primary/state/labwake.check.sh\tcheck: <isolated-lab>/baseline-wake/primary/state/labwake.check.sh: LAB_REAL_EVENT\n",
+    "fallback": false,
+    "implementation_commit": "0bf4503c9846798747bc42ac5db7e014780b8409"
+  },
+  "target": {
+    "implementation_commit": "bd16eeaeab955ae45e1d6351f6434f13490390ae",
+    "receipt": {
+      "session": "01a278b0-4d48-7c43-a207-4a312fcebbd4",
+      "anchor": "368424",
+      "pid": 395600,
+      "at": 1797321231,
+      "outcome": "delivery-failed",
+      "reason": "unconfirmed"
+    },
+    "queue_retained": "1797321201\t4\tcheck\t<isolated-lab>/resume-lab/primary/state/labwake.check.sh\tcheck: <isolated-lab>/resume-lab/primary/state/labwake.check.sh: LAB_REAL_EVENT\n",
+    "fallback_thread": "01a278b0-4d48-7c43-a207-4a312fcebbd4"
+  }
+}

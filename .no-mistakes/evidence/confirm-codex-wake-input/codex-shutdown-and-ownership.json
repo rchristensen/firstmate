@@ -1,0 +1,77 @@
+[
+  {
+    "scenario": "owner",
+    "codex": "codex-cli 0.177.4",
+    "thread": "01a278b0-4d74-7813-a108-b193067927b5",
+    "queue_payload": "Firstmate watcher wake: check: <isolated-lab>/owner-lab/primary/state/labwake.check.sh: LAB_REAL_EVENT\nRun bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.\nWake ID: l917tSRFSMfE",
+    "exact_user_input": {
+      "type": "input_text",
+      "text": "Firstmate watcher wake: check: <isolated-lab>/owner-lab/primary/state/labwake.check.sh: LAB_REAL_EVENT\nRun bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. The next Stop re-arms automatically; do not run a foreground checkpoint.\nWake ID: l917tSRFSMfE"
+    },
+    "previous_anchor": "348652",
+    "replacement_registration": [
+      "foreign-lab-thread",
+      "348330"
+    ],
+    "receipt": {
+      "session": "01a278b0-4d74-7813-a108-b193067927b5",
+      "anchor": "348652",
+      "pid": 366484,
+      "at": 1797321161,
+      "outcome": "delivery-failed",
+      "reason": "owner"
+    },
+    "queue_retained": "1797321160\t1\tcheck\t<isolated-lab>/owner-lab/primary/state/labwake.check.sh\tcheck: <isolated-lab>/owner-lab/primary/state/labwake.check.sh: LAB_REAL_EVENT\n",
+    "replacement_fallback": false
+  },
+  {
+    "scenario": "final-confirm",
+    "codex": "codex-cli 0.177.4",
+    "thread": "01a278b0-4d3f-7050-b1a3-05881bcb7ee7",
+    "hold_outcome": "delivering",
+    "receipt": {
+      "session": "01a278b0-4d3f-7050-b1a3-05881bcb7ee7",
+      "anchor": "348677",
+      "pid": 366492,
+      "at": 1797321160,
+      "outcome": "delivered"
+    },
+    "exact_user_input": {
+      "type": "input_text",
+      "text": "Firstmate watcher wake: a final result is queued. Run bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. Supervision has ended; do not run a foreground checkpoint.\nWake ID: wE7hMhoWQqSc"
+    },
+    "queue_before": "1797321159\t1\tcheck\tlab-final\tcheck: LAB_FINAL_RESULT\n",
+    "drain_output": [
+      "1797321159\t1\tcheck\tlab-final\tcheck: LAB_FINAL_RESULT"
+    ],
+    "claim_released": true
+  },
+  {
+    "scenario": "final-timeout",
+    "codex": "codex-cli 0.177.4",
+    "thread": "01a278b0-4d70-7813-8191-02cfcc1e5041",
+    "queue_payload": "Firstmate watcher wake: a final result is queued. Run bin/fm-wake-drain.sh first. Handle every presented wake, open decision and unread status, then run its exact WAKE_ACK_REQUIRED command. Supervision has ended; do not run a foreground checkpoint.\nWake ID: VpAowhFMKY0w",
+    "adversarial_receipts": [
+      "exact assistant echo",
+      "modified user input",
+      "exact user input in another transcript"
+    ],
+    "receipt": {
+      "session": "01a278b0-4d70-7813-8191-02cfcc1e5041",
+      "anchor": "348693",
+      "pid": 366196,
+      "at": 1797321189,
+      "outcome": "delivery-failed",
+      "reason": "unconfirmed"
+    },
+    "seconds_after_queue": 29.45,
+    "guard": [
+      {
+        "kind": "feedback",
+        "text": "Codex watcher park is in foreground fallback after a failure; inspect state/.codex-park.json and resume bounded foreground checkpoints."
+      }
+    ],
+    "queue_retained": "1797321159\t1\tcheck\tlab-final\tcheck: LAB_FINAL_RESULT\n",
+    "fallback_thread": "01a278b0-4d70-7813-8191-02cfcc1e5041"
+  }
+]
