@@ -1,0 +1,90 @@
+Real Firstmate summary publisher and tmux 3.5a in an isolated worktree-local home. PR identities and receipts are synthetic.
+Git base 35a1b8e68b0e4d5312f5eaac715d49a4ce7721d2
+Git target f74f0a136d5365b9fe87c77ff94dabd507cb3cc0
+Current ready PR: https://github.com/example/alpha/pull/42. Durable merge marker belongs to the unrelated PR #41.
+
+--- Base reproduces the false contradiction for a completed PR awaiting landing ---
+backlog: - [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ .snapshot-landing-live.SPsTW5/base-bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["pr-ship"]} and (.reason | contains("pr-ship=done"))
+Result: PASS
+
+--- Publish a summary while the completed PR awaits landing ---
+backlog: - [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":true,"reason":null,"invalidity":{"kind":null,"ids":[]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == true and .invalidity == {kind:null,ids:[]} and .state == "no_active_work" and .active_children == [] and .landed == []
+Result: PASS
+Durable merge marker now records the current PR #42.
+
+--- Publish after the current PR merges while its backlog row is still in flight ---
+backlog: - [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["pr-ship"]} and (.reason | contains("pr-ship=done"))
+Result: PASS
+
+--- Publish after a ship with a recorded PR reports failure ---
+backlog: - [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=failed","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["pr-ship"]} and (.reason | contains("pr-ship=failed"))
+Result: PASS
+The only URL is on an earlier ready event for PR #42.
+
+--- Publish with a historical PR URL and no accepted current delivery identity ---
+backlog: - [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["pr-ship"]} and (.reason | contains("pr-ship=done"))
+Result: PASS
+Worker HEAD equals the surviving topic ref (346bd630589ea0121c11c110fb50b4e1e6cd464b), which is ahead of main. No prior pin.
+
+--- First publication accepts the proven local ship awaiting landing ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == true and .invalidity == {kind:null,ids:[]} and .state == "no_active_work" and .active_children == [] and .landed == []
+Result: FAIL
+Pin after first publication: 346bd630589ea0121c11c110fb50b4e1e6cd464b
+
+--- Base reproduces the false contradiction for an already-pinned local branch ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ .snapshot-landing-live.SPsTW5/base-bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["local-ship"]} and (.reason | contains("local-ship=done"))
+Result: PASS
+
+--- Publish again while the pinned local branch awaits landing ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":true,"reason":null,"invalidity":{"kind":null,"ids":[]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == true and .invalidity == {kind:null,ids:[]} and .state == "no_active_work" and .active_children == [] and .landed == []
+Result: PASS
+Topic advanced to 725eff81f9e20d533b15bb9d736e743ae6a87da9 and still contains the accepted commit.
+
+--- Publish when the named local branch no longer points at its accepted commit ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["local-ship"]} and (.reason | contains("local-ship=done"))
+Result: PASS
+Topic again matches the pin, but the declared base ref no longer exists.
+
+--- Publish when the named local base is missing ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["local-ship"]} and (.reason | contains("local-ship=done"))
+Result: PASS
+Main and topic now both point at 346bd630589ea0121c11c110fb50b4e1e6cd464b.
+
+--- Publish after the local branch lands while its backlog row is still in flight ---
+backlog: - [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Expected: .valid == false and .invalidity == {kind:"terminal_in_flight",ids:["local-ship"]} and (.reason | contains("local-ship=done"))
+Result: PASS
+
+1 expectation(s) failed.

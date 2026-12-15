@@ -1,0 +1,78 @@
+Firstmate target 4ff5ea792b4ac40d7c43a01f4a58d12c4ccc1582
+Firstmate pre-fix f74f0a136d5365b9fe87c77ff94dabd507cb3cc0
+Real local tmux 3.5a with dedicated socket. Shell windows represent endpoints. Busy events, task metadata and PR receipts are synthetic inputs to the real publisher.
+Endpoint fixture:fm-pr-ship (100x30)
+Endpoint fixture:fm-local-ship (100x30)
+Recorded PR is #42. The merge marker belongs to #41.
+
+--- PR awaiting landing with an unrelated merge marker ---
+- [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":true,"reason":null,"invalidity":{"kind":null,"ids":[]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+The merge marker now belongs to #42.
+
+--- Merged PR with a lingering in-flight row ---
+- [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+
+--- Failed ship with a recorded PR ---
+- [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=failed","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+PR #42 occurs only in historical status.
+
+--- Historical PR URL without current delivery identity ---
+- [ ] pr-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: pr-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["pr-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Worker and topic head: e893e04512ab681ac99607e6a3db47694a742699
+Main head: baeaf64af3754b13e4c65c3ce2f55eb8640e9fc9
+
+--- Pre-fix reproduction on the first publication ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ .snapshot-gate/pre-fix/bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Accepted head in metadata: e893e04512ab681ac99607e6a3db47694a742699
+
+--- First publication on target records the local head and accepts pending landing ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":true,"reason":null,"invalidity":{"kind":null,"ids":[]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Accepted head in metadata: e893e04512ab681ac99607e6a3db47694a742699
+
+--- Repeat publication keeps the same accepted local head pending ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":true,"reason":null,"invalidity":{"kind":null,"ids":[]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Accepted head in metadata: e893e04512ab681ac99607e6a3db47694a742699
+Topic advanced to 33520f3627364e8638aff00285bd38a98c079286, worker still at accepted head e893e04512ab681ac99607e6a3db47694a742699.
+
+--- Local branch moved beyond the accepted head ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Topic matches the accepted head. The declared base ref is missing.
+
+--- Local branch with a missing base ref ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+Main has fast-forwarded to e893e04512ab681ac99607e6a3db47694a742699.
+
+--- Landed local branch with a lingering in-flight row ---
+- [ ] local-ship - Synthetic delivery (repo: alpha) (kind: ship) (since 2026-12-14)
+$ bin/fm-home-summary-refresh.sh
+{"schema":"fm-secondmate-home-summary.v1","valid":false,"reason":"in-flight backlog item has terminal child state: local-ship=done","invalidity":{"kind":"terminal_in_flight","ids":["local-ship"]},"state":"no_active_work","active_children":[],"landed":[],"counts":{"active_children":0,"decisions_open":0,"holds":0,"queued":0,"landed":0,"endpoints":1}}
+Result: PASS
+
+Completed all checks with 0 failure(s).
