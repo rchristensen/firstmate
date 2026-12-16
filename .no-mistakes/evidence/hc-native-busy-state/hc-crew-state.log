@@ -1,0 +1,47 @@
+Firstmate 0b241a9c on hc 0.1.23
+lab core session fm-hclab-guarded-state-954960-25181 ready (server pid 955022)
+
+[Protocol fields exposed by the private core]
+
+[Native state reaches crew status, with no hook record]
+unknown missing
+{"address":"t1","state":"live","reported":true,"created_ms":1797437017310,"status_ms":1797437017413,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"idle"}}
+idle hc-native
+state: paused · source: status-log · waiting for review
+{"address":"t1","state":"live","reported":true,"created_ms":1797437017310,"status_ms":1797437017716,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+busy hc-native
+state: working · source: pane · harness busy (hc-native)
+busy hc-native
+
+[Conflicting, unverified, and malformed records take precedence]
+{"address":"t1","state":"live","reported":true,"created_ms":1797437017310,"status_ms":1797437017716,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+idle claude-hook
+state: paused · source: status-log · waiting for review
+unknown codex-unverified
+unknown malformed
+state: unknown · source: pane · harness state unavailable (unknown malformed)
+state: working · source: pane · harness busy (hc-native)
+{"address":"t1","state":"live","reported":true,"created_ms":1797437017310,"status_ms":1797437018522,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"done"}}
+idle hc-native
+state: paused · source: status-log · waiting for review
+{"address":"t1","state":"live","reported":true,"created_ms":1797437017310,"status_ms":1797437018925,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"blocked"}}
+unknown codex-unverified
+state: unknown · source: pane · harness state unavailable (unknown missing)
+
+[Reject wrong task, wrong home, and Firstmate bridge activity]
+wrong-task
+{"address":"t2","state":"live","reported":true,"created_ms":1797437019157,"status_ms":1797437019260,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-neighbor"},"status":{"app":"native-fixture","state":"working"}}
+unknown missing
+wrong-home
+{"address":"t3","state":"live","reported":true,"created_ms":1797437019345,"status_ms":1797437019447,"labels":{"firstmate.home":"another-home","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+unknown missing
+bridge
+{"address":"t4","state":"live","reported":true,"created_ms":1797437019537,"status_ms":1797437019639,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"firstmate-claude","state":"working"}}
+unknown missing
+
+[Closing the target makes its report unusable]
+{"address":"t1","state":"finished","reported":true,"created_ms":1797437017310,"status_ms":1797437019724,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":null}
+unknown missing
+state: unknown · source: none · backend target gone: fm-hclab-guarded-state-954960-25181:t1
+
+Lab teardown verified for fm-hclab-guarded-state-954960-25181

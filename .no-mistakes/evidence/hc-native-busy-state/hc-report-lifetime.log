@@ -1,0 +1,64 @@
+Firstmate 0b241a9c on hc 0.1.23
+lab core session fm-hclab-guarded-state-1008877-27805 ready (server pid 1008964)
+
+[Age and retention of a native working report]
+{"address":"t1","state":"live","reported":true,"created_ms":1797437088775,"status_ms":1797437088878,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+busy hc-native
+{"address":"t1","state":"live","reported":true,"created_ms":1797437088775,"status_ms":1797437088878,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+busy hc-native
+{
+  "snapshot_keys": [
+    "holder",
+    "holder_pids",
+    "next_id",
+    "terminals"
+  ],
+  "terminal_keys": [
+    "address",
+    "argv",
+    "cols",
+    "created_ms",
+    "cwd",
+    "die_with_parent",
+    "exit_code",
+    "finished_ms",
+    "foreground",
+    "holder",
+    "identity",
+    "keep",
+    "labels",
+    "last_cwd",
+    "name",
+    "news",
+    "noted",
+    "notify",
+    "parent",
+    "pid",
+    "printed",
+    "program_started_ms",
+    "reason",
+    "reported",
+    "restart_after_ms",
+    "restart_delay_ms",
+    "resume",
+    "rm",
+    "rows",
+    "scope",
+    "screen",
+    "seen",
+    "seen_ms",
+    "signal",
+    "state",
+    "status",
+    "status_ms",
+    "template",
+    "title",
+    "turn"
+  ]
+}
+{"stopped":true}
+After reopening kept terminal via hc get
+{"address":"t1","state":"live","reported":true,"created_ms":1797437088775,"status_ms":1797437109000,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":null}
+unknown missing
+
+Lab teardown verified for fm-hclab-guarded-state-1008877-27805

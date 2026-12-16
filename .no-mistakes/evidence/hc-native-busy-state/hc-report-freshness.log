@@ -1,0 +1,13 @@
+Firstmate 0b241a9c on hc 0.1.23
+lab core session fm-hclab-guarded-state-1047639-18239 ready (server pid 1047701)
+
+[Reject a report older than the restored terminal creation timestamp]
+{"address":"t1","state":"live","reported":true,"created_ms":1797437140899,"status_ms":1797437141001,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+busy hc-native
+{"stopped":true}
+Advanced the stopped lab terminal creation timestamp by ten minutes.
+{"address":"t1","state":"live","reported":true,"created_ms":1797437740899,"status_ms":1797437141081,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":null}
+{"address":"t1","state":"live","reported":true,"created_ms":1797437740899,"status_ms":1797437142175,"labels":{"firstmate.home":"firstmate-2f333dc3","firstmate.task":"fm-lab"},"status":{"app":"native-fixture","state":"working"}}
+unknown missing
+
+Lab teardown verified for fm-hclab-guarded-state-1047639-18239
