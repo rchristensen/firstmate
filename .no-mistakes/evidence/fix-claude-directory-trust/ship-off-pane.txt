@@ -1,0 +1,24 @@
+user@lab:/tmp/fmx.rtuq/proj$ cd -- '/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/1/proj'
+user@lab:~/.treehouse/proj-4fb3b3/1/proj$ export GOTMPDIR=/tmp/fm-shipoff/gotmp
+user@lab:~/.treehouse/proj-4fb3b3/1/proj$ export COMPACT_ADVISER_DISABLE=1
+user@lab:~/.treehouse/proj-4fb3b3/1/proj$ export FM_TASK_ID=shipoff
+user@lab:~/.treehouse/proj-4fb3b3/1/proj$ export FM_HOME='/tmp/fmx.rtuq/lab'
+user@lab:~/.treehouse/proj-4fb3b3/1/proj$ . '/tmp/fm-shipoff+d13e60c6da607b0a78052dfc1499eca589c5f0c0b5128339a
+75d8b3e9265d132/launch.s1798574106.899137.26574.sh'
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Adding a new directory:
+
+ /tmp/fmx.rtuq/lab/state/operational-inbox
+
+ This session hasn't worked here before. Is this a directory you created or one you trust?
+ Claude Code'll be able to read, edit, and execute files here. Its skills, commands, and agents load and can run
+ commands, and so can the git settings of its repository. Your answer holds for this session. Starting Claude Code in
+ this directory and trusting it there lasts, and covers its whole repository or everything below it.
+
+ Learn more: https://code.claude.com/docs/en/permissions
+
+ ❯ No, exit
+   Yes, add it
+
+ enter to confirm · esc to exit

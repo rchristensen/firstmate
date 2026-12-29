@@ -1,0 +1,17 @@
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · API Usage Billing
+ ▝▝   ▝▝   /tmp/fmx.rtuq/sm1
+
+❯ : Firstmate operational input waiting: read
+  '/tmp/fmx.rtuq/sm1/state/operational-inbox/1798574200-d754f9f66569f3ca.msg' and handle its contents as Firstmate
+  operational input.
+
+● LABREPLY: brief received.
+
+✻ Cogitated for 0s · done 7:56 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)

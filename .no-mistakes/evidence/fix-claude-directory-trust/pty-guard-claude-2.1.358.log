@@ -1,0 +1,6 @@
+FM_TEST_BEGIN 2026-12-29T19:54:37Z tests/fm-claude-add-dir-trust-live.test.sh family=unclassified expected_gate_skip=none
+ok - claude 2.1.358 (Claude Code): unregistered channel prompts; registered channels reach composer
+FM_TEST_END 2026-12-29T19:54:43Z tests/fm-claude-add-dir-trust-live.test.sh exit=0 duration_ms=5671 gate_skip=false
+FM_TEST_SUMMARY total=1 failed=0 skipped_gate=0 duration_ms=5737
+FM_TEST_SUMMARY_FAMILY family=unclassified count=1 duration_ms=5671 failed=0
+FM_TEST_SLOWEST rank=1 script=tests/fm-claude-add-dir-trust-live.test.sh duration_ms=5671

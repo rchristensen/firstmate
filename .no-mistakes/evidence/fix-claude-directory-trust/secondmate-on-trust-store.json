@@ -1,0 +1,10 @@
+{
+  "/tmp/fmx.rtuq/sm1": {
+    "hasTrustDialogAccepted": true,
+    "lastGracefulShutdown": false,
+    "lastVersionBase": "2.1.358"
+  },
+  "/tmp/fmx.rtuq/lab/state/sm1.inbox": {
+    "hasTrustDialogAccepted": true
+  }
+}

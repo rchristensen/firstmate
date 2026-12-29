@@ -1,0 +1,22 @@
+{
+  "/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/1/proj": {
+    "hasTrustDialogAccepted": true
+  },
+  "/tmp/fmx.rtuq/proj": {
+    "hasTrustDialogAccepted": true,
+    "lastGracefulShutdown": false,
+    "lastVersionBase": "2.1.358"
+  },
+  "/tmp/fmx.rtuq/lab/state/operational-inbox": {
+    "hasTrustDialogAccepted": true
+  },
+  "/tmp/fmx.rtuq/lab/state/shipoff.inbox": {
+    "hasTrustDialogAccepted": true
+  },
+  "/tmp/fmx.rtuq/lab/data/shipoff": {
+    "hasTrustDialogAccepted": true
+  },
+  "<code-root>/.agents/skills": {
+    "hasTrustDialogAccepted": true
+  }
+}

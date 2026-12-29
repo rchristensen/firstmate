@@ -1,0 +1,64 @@
+## 1 task inbox symlinked outside state
+store=3e0d8fadb038 model_requests=9
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.treehouse/proj-4fb3b3/4/proj. Run 'treehouse return ~/.treehouse/proj-4fb3b3/4/proj' to release it.
+error: task channel '/tmp/fmx.rtuq/lab/state/evilinbox.inbox' resolves outside its declared path; refusing to prepare Claude channel trust for evilinbox
+rc=1
+store=3e0d8fadb038 model_requests=9
+0
+## 2 task data dir symlinked outside data
+store=3e0d8fadb038 model_requests=9
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.treehouse/proj-4fb3b3/4/proj. Run 'treehouse return ~/.treehouse/proj-4fb3b3/4/proj' to release it.
+error: refusing to pre-register Claude trust: task channel '/tmp/fmx.rtuq/lab/data/evildata' resolves outside its declared path
+error: could not pre-register Claude workspace trust for /tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/4/proj; refusing to launch a claude worker that would wedge on the trust dialog; inspect window fm-lab-trust-898905-19534:w6:p2
+rc=1
+store=3e0d8fadb038 model_requests=9
+## 3 corrupt trust store (registration fails)
+store=e93340d5a35a model_requests=9
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.treehouse/proj-4fb3b3/4/proj. Run 'treehouse return ~/.treehouse/proj-4fb3b3/4/proj' to release it.
+error: Unexpected token 'o', "not json{
+" is not valid JSON
+error: refusing to pre-register Claude trust: could not record trust for '/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/4/proj' and project '/tmp/fmx.rtuq/proj' in '/tmp/fmx.rtuq/h/cfg/.claude.json'
+error: could not pre-register Claude workspace trust for /tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/4/proj; refusing to launch a claude worker that would wedge on the trust dialog; inspect window fm-lab-trust-898905-19534:w7:p2
+rc=1
+store=e93340d5a35a model_requests=9
+## 4 relaunch with data dir redirected
+store=3e0d8fadb038 model_requests=9
+error: refusing to pre-register Claude trust: task channel '/tmp/fmx.rtuq/lab/data/scouton' resolves outside its declared path
+error: could not pre-register Claude workspace trust for /tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/2/proj; refusing to launch a claude worker that would wedge on the trust dialog; inspect window fm-lab-trust-898905-19534:w2:p2
+error: the replacement agent for scouton could not be launched on claude
+error: scouton's agent was stopped but the replacement did not launch; no agent is running, and its work plus the recorded progress note are preserved at /tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/2/proj
+rc=1
+store=4b24b8365c48 model_requests=9
+window=fm-lab-trust-898905-19534:w2:p2
+worktree=/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/2/proj
+spawn_gen=s1798574162.902815.21031
+--- scouton pane
+user@lab:/tmp/fmx.rtuq/proj$ cd -- '/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/2/proj'
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ export GOTMPDIR=/tmp/fm-scouton/gotmp
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ export COMPACT_ADVISER_DISABLE=1
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ export FM_TASK_ID=scouton
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ export FM_HOME='/tmp/fmx.rtuq/lab'
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ . '/tmp/fm-scouton+d13e60c6da607b0a78052dfc1499eca589c5f0c0b5128339a
+75d8b3e9265d132/launch.s1798574162.902815.21031.sh'
+
+Resume this session with:
+claude --resume 5101895d-97c6-4252-8021-1318406b7cfc
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$ cd -- '/tmp/fmx.rtuq/h/.treehouse/proj-4fb3b3/2/proj'
+user@lab:~/.treehouse/proj-4fb3b3/2/proj$
+## 5 secondmate inbox symlinked
+store=4b24b8365c48 model_requests=9
+fm-config-inherit: warning: skipped crew-harness for /tmp/fmx.rtuq/sm2/config: destination does not allow inherited item (not gitignored or guard failed)
+fm-config-inherit: warning: skipped backend for /tmp/fmx.rtuq/sm2/config: destination does not allow inherited item (not gitignored or guard failed)
+error: task channel '/tmp/fmx.rtuq/lab/state/sm2.inbox' resolves outside its declared path; refusing to prepare Claude channel trust for sm2
+rc=1
+store=4b24b8365c48 model_requests=9
+0
+## leftovers
+/tmp/fmx.rtuq/lab/state/otherval.meta
+/tmp/fmx.rtuq/lab/state/scouton.meta
+/tmp/fmx.rtuq/lab/state/shipoff.meta
+/tmp/fmx.rtuq/lab/state/sm1.meta
+no trust entry for any refused task or outside target
