@@ -1,0 +1,42 @@
+--- server stop (hc's own stop) with the daemon running
+20:17:53
+{"stopped":true}
+rc=0
+20:17:53
+daemon alive right after stop: no
+20:18:13
+daemon alive: no
+[2026-12-29T20:17:47+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:48+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:49+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:50+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:52+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:53+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+socket connectable: no
+lab core processes: []
+buffer:
+fake-x1.status: needs-decision: pick a release name PR-7777
+lab core session fm-hclab-drive-945980-30252 ready (server pid 946040)
+fm-afk-launch: the away daemon is not launched on this claude home, which runs the supervision host (docs/supervision-host.md); the away-posture record is the posture here (run bin/fm-afk-launch.sh enter and stop)
+--- daemon running
+alive pid 946435
+[2026-12-29T20:18:26+0000] daemon starting (pid 946435); target=fm-hclab-drive-945980-30252:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+--- hc server stop
+{"stopped":true}
+--- daemon log after stop
+[2026-12-29T20:18:41+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+[2026-12-29T20:18:44+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+[2026-12-29T20:18:47+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+[2026-12-29T20:18:50+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+[2026-12-29T20:18:53+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+[2026-12-29T20:18:56+0000] warn: supervisor target 'fm-hclab-drive-945980-30252:t1' gone; backing off 3s, will retry
+daemon alive: yes
+socket connectable: no
+lab core processes: 0
+--- fresh start, terminal markers naming the stopped core
+error: supervisor target 'fm-hclab-drive-945980-30252:t1' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-drive-945980-30252.sock is not accepting connections
+exit=1
+--- fresh start, explicit target
+error: supervisor target 'fm-hclab-drive-945980-30252:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET
+exit=1
+socket connectable: no

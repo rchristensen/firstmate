@@ -1,0 +1,117 @@
+# real Claude 2.1.358 (not logged in) primary in a real hc 0.1.14 lab; CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION=false; target found from markers
+markers: HC_TERMINAL_ID=t1 HC_SESSION=fm-hclab-drive-863645-4443 HC_TERMINAL_SOCKET=/tmp/fm-hc-lab-1000/fm-hclab-drive-863645-4443.sock
+Away posture recorded at 2026-12-29T20:10:09Z: hold-for-return only. No phone channel is configured; anything that needs you waits for your return. No away instructions were recorded; the away session acts on standing authority only, and anything that needs you waits for your return. Destructive, irreversible, and security-sensitive actions are never pre-authorizable, whatever the words say. Expected return: not given. Spend cap: 4 concurrent workers.
+Away posture (recorded):
+  entered: 2026-12-29T20:10:09Z
+  expected return: not given
+  spend cap: 4 concurrent workers
+  reach: hold-for-return only. No phone channel is configured; anything that needs you waits for your return.
+  your words: (none)
+enter exit=0
+fm-afk-launch: no non-visible daemon-launch primitive for backend 'hc' yet (supported: herdr, tmux, rex)
+terminal 'start' exit=1 (expected refusal on hc)
+start-native exit=0
+--- first digest delivered
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.hnv54Z/state/operational-inbox/1798575042-538fccaab06f815f.msg' and handle its contents as Firstmate operational input.
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+--- second status while input line shows placeholder text
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.hnv54Z/state/operational-inbox/1798575042-538fccaab06f815f.msg' and handle its contents as Firstmate operational input.
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+composer=unknown
+--- buffered files
+.subsuper-escalations
+.subsuper-escalations.since
+.subsuper-inject-wedged
+.subsuper-last-housekeep
+.subsuper-last-scan
+.subsuper-seen-status-fake-c1
+.subsuper-seen-status-fake-c2
+
+fake-c2.status: needs-decision: pick a release name PR-5555
+--- wedge marker
+fm away-mode inject WEDGED: 25s undelivered as of 2026-12-29T20:11:30+0000
+Last delivery failure: deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+The supervisor pane could not accept an escalation. Buffered items:
+fake-c2.status: needs-decision: pick a release name PR-5555
+--- daemon log (tail)
+[2026-12-29T20:11:40+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:41+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:42+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:46+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:47+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:48+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:50+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:11:51+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+--- after /clear
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.hnv54Z/state/operational-inbox/1798575042-538fccaab06f815f.msg' and handle its contents as Firstmate operational input.
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+--- daemon log (tail)
+[2026-12-29T20:12:07+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:08+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:09+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:11+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:12+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+--- inbox records
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): fake-c1.status: done: PR https://example.test/pr/4242 (pre-read; re-arm not needed — watcher daemon-managed)
+buffer after:
+fake-c2.status: needs-decision: pick a release name PR-5555
+.subsuper-escalations
+.subsuper-escalations.since
+.subsuper-inject-wedged
+.subsuper-last-housekeep
+.subsuper-last-scan
+.subsuper-seen-status-fake-c1
+.subsuper-seen-status-fake-c2
+--- hc get (why the second digest waits: note native state)
+{"address":"t1","status":{"app":"claude-code","kind":"auth","msg":"Not logged in · Please run /login","state":"blocked"}}
+--- human runs /clear
+{"started":true,"status":"blocked","turn":1}
+rc=0
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.hnv54Z/state/operational-inbox/1798575154-ca199767d04ea482.msg' and handle its contents as Firstmate operational input.
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+{"address":"t1","status":{"app":"claude-code","kind":"auth","msg":"Not logged in · Please run /login","state":"blocked"}}
+--- daemon log tail
+[2026-12-29T20:12:26+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:28+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:29+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:12:30+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+--- inbox
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): fake-c1.status: done: PR https://example.test/pr/4242 (pre-read; re-arm not needed — watcher daemon-managed)
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): fake-c2.status: needs-decision: pick a release name PR-5555 (pre-read; re-arm not needed — watcher daemon-managed)
+
+buffer:
+.subsuper-escalations
+.subsuper-last-housekeep
+.subsuper-last-scan
+.subsuper-seen-status-fake-c1
+.subsuper-seen-status-fake-c2

@@ -1,0 +1,39 @@
+# real Codex primary (logged in) in a real hc 0.1.14 lab, idle input line showing placeholder text
+markers: HC_TERMINAL_ID=t3 HC_SESSION=fm-hclab-drive-905608-21746 HC_TERMINAL_SOCKET=/tmp/fm-hc-lab-1000/fm-hclab-drive-905608-21746.sock
+--- hc get
+{"address":"t3","status":{"app":"codex","state":"idle"}}
+--- screen
+                                                                                                  ⠈⠙⠛⠿⠿⠿⠿⠛⠉
+  Local  ^x b cycle
+› Ask Codex to do anything
+  GPT-6.3 Astra low · ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+  ← for agents · ? for shortcuts                                                                                                                                              ⚠ 5 warnings · f2 to view
+composer=unknown
+--- buffer
+fake-x1.status: needs-decision: pick a release name PR-7777
+--- delay alarm marker
+fm away-mode inject WEDGED: 25s undelivered as of 2026-12-29T20:16:25+0000
+Last delivery failure: deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+The supervisor pane could not accept an escalation. Buffered items:
+fake-x1.status: needs-decision: pick a release name PR-7777
+--- daemon log
+[2026-12-29T20:15:06+0000] daemon starting (pid 912838); target=fm-hclab-drive-905608-21746:t3; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-29T20:15:59+0000] wake: signal: /tmp/fm-lab.0OIwI8/state/fake-x1.status
+[2026-12-29T20:16:00+0000] escalate: needs-decision: /tmp/fm-lab.0OIwI8/state/fake-x1.status -> fake-x1.status: needs-decision: pick a release name PR-7777
+[2026-12-29T20:16:25+0000] ERROR: away-mode escalation undelivered 25s; last delivery failure: deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle)). Buffer + wake-queue preserved; alarm marker written.
+deferrals: 36
+inbox records: 0
+--- kill -9 the captain core (lab server pid 905667) under the running daemon
+20:16:54
+20:17:14
+daemon alive: yes
+[2026-12-29T20:17:07+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:09+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:10+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:11+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:12+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:17:14+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+core serve processes for this session: 1
+socket connectable: yes
+buffer still held:
+fake-x1.status: needs-decision: pick a release name PR-7777

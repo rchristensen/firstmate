@@ -1,0 +1,35 @@
+# real Claude 2.1.358 primary (not logged in) in hc lab, quiet mode, target from markers only
+markers: HC_TERMINAL_ID=t6 HC_SESSION=fm-hclab-primary-759252-11007
+--- quiet enter
+fm-afk-contract: quiet mode already recorded at 2026-12-29T20:00:21Z; a refresh leaves it untouched
+Quiet mode recorded at 2026-12-29T20:00:21Z: you are present, so nothing waits for your return: every action you ask for, a local landing or a merge included, proceeds now under ordinary attended authority, and quiet mode changes only which updates reach this conversation. Only an explicit /quiet off ends it.
+Quiet mode (recorded):
+  entered: 2026-12-29T20:00:21Z
+  holds: none - you are present, so nothing waits for your return: every action you ask for, a local landing or a merge included, proceeds now under ordinary attended authority, and quiet mode changes only which updates reach this conversation.
+  your words: (none)
+exit=0
+--- quiet start-native
+fm-afk-launch: reconciling leaked daemon terminal none:-
+exit=0
+# state/.afk
+quiet
+# screen
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.L5hBuy/state/operational-inbox/1798574516-4fd6104eb092c2e6.msg' and handle its contents as Firstmate operational input.
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+# delivered inbox record
+## /tmp/fm-lab.L5hBuy/state/operational-inbox/1798574516-4fd6104eb092c2e6.msg
+...FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): check: rearm-resurface (pre-read; re-arm not needed .�� watcher daemon-managed)
+# daemon log
+[2026-12-29T20:01:52+0000] daemon starting (pid 806280); target=fm-hclab-primary-759252-11007:t6; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-29T20:01:53+0000] wake: check: rearm-resurface
+[2026-12-29T20:01:53+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-29T20:02:24+0000] wake: signal: /tmp/fm-lab.L5hBuy/state/fake-c1.status
+[2026-12-29T20:02:24+0000] escalate: signal: /tmp/fm-lab.L5hBuy/state/fake-c1.status -> fake-c1.status: done: PR https://example.test/pr/4242

@@ -1,0 +1,15 @@
+# real Claude 2.1.358, prompt suggestion/placeholder shown: digest stays deferred
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+  Dream even bigger with Opus 5.6 and Sonnet 5.6. /model to switch
+❯ hello from the human
+  ⎿  Not logged in · Please run /login
+                                                                                                                                                                            Not logged in · run /login
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ Once fixed, send a message
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ plan mode on (shift+tab to cycle)
+[2026-12-29T20:01:29+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:01:30+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:01:31+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))

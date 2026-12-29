@@ -1,0 +1,17 @@
+## supervisor discovery, main base 57115c5a vs head 7b6371d0
+[] base: target=firstmate:0 backend=tmux
+[] head: target=firstmate:0 backend=tmux
+[TMUX_PANE=%3] base: target=%3 backend=tmux
+[TMUX_PANE=%3] head: target=%3 backend=tmux
+[HERDR_ENV=1 HERDR_PANE_ID=w1:p2] base: target=default:w1:p2 backend=herdr
+[HERDR_ENV=1 HERDR_PANE_ID=w1:p2] head: target=default:w1:p2 backend=herdr
+[HC_TERMINAL_ID=t9] base: target=firstmate:0 backend=tmux
+[HC_TERMINAL_ID=t9] head: target=firstmate:0 backend=tmux
+[HC_SESSION=x] base: target=firstmate:0 backend=tmux
+[HC_SESSION=x] head: target=firstmate:0 backend=tmux
+[HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] base: target=default:t9 backend=hc
+[HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] head: target=default:t9 backend=hc
+[TMUX_PANE=%3 HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] base: target=%3 backend=tmux
+[TMUX_PANE=%3 HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] head: target=%3 backend=tmux
+[FM_SUPERVISOR_BACKEND=hc] base: target=firstmate:0 backend=hc
+[FM_SUPERVISOR_BACKEND=hc] head: target=firstmate:0 backend=hc

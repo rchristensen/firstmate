@@ -1,0 +1,56 @@
+## wrong core: HC_TERMINAL_SOCKET is core B, session names core A, both have t1
+error: supervisor target 'fm-hclab-corea-820681-7696:t1' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-coreb-820689-12065.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock that session fm-hclab-corea-820681-7696 names, so fm-hclab-corea-820681-7696:t1 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+exit=1
+A t1:
+❯
+B t1:
+❯
+## core stops while the daemon is running
+daemon running
+{"stopped":true}
+daemon still running
+socket: ls: cannot access '/tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock': No such file or directory
+core procs for A: 0
+[2026-12-29T20:01:52+0000] daemon starting (pid 806280); target=fm-hclab-primary-759252-11007:t6; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-29T20:01:53+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-29T20:02:24+0000] escalate: signal: /tmp/fm-lab.L5hBuy/state/fake-c1.status -> fake-c1.status: done: PR https://example.test/pr/4242
+[2026-12-29T20:02:27+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:03:21+0000] daemon starting (pid 821027); target=fm-hclab-corea-820681-7696:t1; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+[2026-12-29T20:03:25+0000] inject failed at Enter confirmation: submit unconfirmed after 3 retries (verdict=unknown, bytes=181, text may be in composer)
+[2026-12-29T20:03:25+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-29T20:03:26+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:03:27+0000] warn: supervisor target 'fm-hclab-corea-820681-7696:t1' gone; backing off 3s, will retry
+after daemon exit, socket: ls: cannot access '/tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock': No such file or directory
+## startup with the named core stopped
+error: another fm-supervise-daemon is already running (pid 821027, lock /tmp/fm-lab.L5hBuy/state/.supervise-daemon.lock held)
+exit=1
+explicit target:
+error: another fm-supervise-daemon is already running (pid 821027, lock /tmp/fm-lab.L5hBuy/state/.supervise-daemon.lock held)
+exit=1
+socket: ls: cannot access '/tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock': No such file or directory
+core procs for A: 0
+## startup with the named core stopped (daemon from previous step terminated first)
+error: supervisor target 'fm-hclab-corea-820681-7696:t1' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock is not accepting connections
+exit=1
+explicit target:
+error: supervisor target 'fm-hclab-corea-820681-7696:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET
+exit=1
+socket: ls: cannot access '/tmp/fm-hc-lab-1000/fm-hclab-corea-820681-7696.sock': No such file or directory
+core procs for A: 0
+## opt-in: discovery and startup refusal, base 57115c5a vs head (no hc markers, then hc markers)
+[] base: target=firstmate:0 backend=tmux
+[] head: target=firstmate:0 backend=tmux
+[TMUX_PANE=%3] base: target=%3 backend=tmux
+[TMUX_PANE=%3] head: target=%3 backend=tmux
+[HERDR_ENV=1 HERDR_PANE_ID=w1:p2] base: target=default:w1:p2 backend=herdr
+[HERDR_ENV=1 HERDR_PANE_ID=w1:p2] head: target=default:w1:p2 backend=herdr
+[TERM_PROGRAM=other] base: target=firstmate:0 backend=tmux
+[TERM_PROGRAM=other] head: target=firstmate:0 backend=tmux
+[HC_TERMINAL_ID=t9] base: target=firstmate:0 backend=tmux
+[HC_TERMINAL_ID=t9] head: target=firstmate:0 backend=tmux
+[HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] base: target=default:t9 backend=hc
+[HC_TERMINAL_ID=t9 HC_TERMINAL_SOCKET=/nonexistent] head: target=default:t9 backend=hc
+startup zellij base: error: away-mode daemon does not support supervisor backend 'zellij' yet (supported: tmux herdr rex t3code); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+startup hc base: error: away-mode daemon does not support supervisor backend 'hc' yet (supported: tmux herdr rex t3code); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+startup zellij head: error: away-mode daemon does not support supervisor backend 'zellij' yet (supported: tmux herdr rex t3code hc); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code|hc and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+startup hc head: error: supervisor target 'fm-hclab-corea-820681-7696:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET

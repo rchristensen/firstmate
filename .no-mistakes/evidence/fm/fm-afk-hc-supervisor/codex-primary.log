@@ -1,0 +1,35 @@
+# real Codex 0.180 primary in hc lab; daemon discovered target from markers only
+markers: HC_TERMINAL_ID=t4 HC_TERMINAL_SOCKET=/tmp/fm-hc-lab-1000/fm-hclab-primary-759252-11007.sock HC_SESSION=fm-hclab-primary-759252-11007
+--- enter
+fm-afk-contract: replaced the earlier away posture; its record is archived at /tmp/fm-lab.L5hBuy/state/afk-contracts/1798574300-superseded-1798574324.afk-contract
+Away posture recorded at 2026-12-29T19:58:44Z: hold-for-return only. No phone channel is configured; anything that needs you waits for your return. Your away instructions are recorded verbatim; the away session will carry them out where it can, and anything it is unsure of, or that needs you, waits for your return. Destructive, irreversible, and security-sensitive actions are never pre-authorizable, whatever the words say. Expected return: not given. Spend cap: 4 concurrent workers.
+Away posture (recorded):
+  entered: 2026-12-29T19:58:20Z
+  expected return: not given
+  spend cap: 4 concurrent workers
+  reach: hold-for-return only. No phone channel is configured; anything that needs you waits for your return.
+  your words (verbatim):
+    hc lab test
+--- start (terminal launch must refuse on hc)
+fm-afk-launch: reconciling leaked daemon terminal none:-
+fm-afk-launch: no non-visible daemon-launch primitive for backend 'hc' yet (supported: herdr, tmux, rex)
+exit=1
+--- start-native
+exit=0
+# hc get (native status)
+{"address":"t4","status":{"app":"codex","state":"idle"}}
+# screen
+  Local  ^x b cycle
+› Ask Codex to do anything
+  GPT-6.3 Astra low · ~/.no-mistakes/worktrees/91d79474e1a0/01MB1NQ0GW7GR20X0H2EKA45YC
+  ← for agents · ? for shortcuts                                                                                                                                              ⚠ 7 warnings · f2 to view
+# daemon log (head/tail)
+[2026-12-29T19:58:45+0000] daemon starting (pid 761912); target=fm-hclab-primary-759252-11007:t4; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-29T19:58:46+0000] wake: check: rearm-resurface
+[2026-12-29T19:58:46+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-29T19:58:49+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T19:58:50+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+...
+[2026-12-29T20:00:10+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:00:11+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-29T20:00:13+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))

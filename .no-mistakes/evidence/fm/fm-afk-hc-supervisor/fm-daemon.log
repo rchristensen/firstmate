@@ -124,7 +124,7 @@ ok - library mode: sourcing the daemon defaults FM_WEDGE_ALARM_EXEC to discard (
 ok - wake helpers replace inherited notifier overrides with the safe recorder
 ok - the discard seam suppresses every notifier, including command: (fires nothing)
 ok - direct notifier helpers honor the discard seam, including command:
-ok - wedge banners support silent delivery and preserve default Basso
+ok - wedge banners honour per-call title with silent and default-Basso delivery
 ok - FM_WEDGE_ALARM_CHANNEL=sound:off keeps the banner silent; empty override falls back to auto
 ok - osascript channel routes through the notifier seam with the summary (never a real notification)
 ok - herdr channel routes through the notifier seam with the summary (never a real notification)
@@ -172,3 +172,4 @@ ok - a dialog name on a first-sight stale reaches the away persistence line
 ok - a seen terminal status on the picker clears like a plain stale
 ok - a dialog name joins the escalation of an unseen status
 ok - a dialog name after demand-deep-inspection still escalates, and a declared wait still pauses
+daemon exit=0
