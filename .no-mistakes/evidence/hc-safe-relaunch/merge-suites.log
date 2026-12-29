@@ -1,0 +1,39 @@
+== tests/fm-backend-hc.test.sh exit 0 (7s)
+ok - hc: relaunch accepts only POSIX shells and sends no launch line it lacks time to confirm
+ok - hc: relaunch input replaces a Bash draft even with the cursor at the line start
+FM_TEST_COMPLETE
+== tests/fm-backend.test.sh exit 1 (301s)
+not ok - fm_backend_detect should detect an app-projected terminal with signal app-terminal
+ok - fm_backend_detect/fm_backend_name: paseo is never auto-detected from PASEO_* markers or its bundle id (tmux default stays silent); only FM_BACKEND or config/backend select it
+ok - fm_backend_detect/fm_backend_name: TERM_PROGRAM=rex + REX_BLOCK -> rex (silent); nested tmux/herdr win; REX_BLOCK alone never selects rex; explicit config wins
+not ok - fm_backend_detect should detect an app-projected terminal with signal app-terminal
+== tests/fm-control.test.sh exit 0 (57s)
+ok - fm-control interrupt: grok's idle footer does not confirm cancellation
+ok - fm-control: a lifecycle command to a secondmate is unmarked and opens no reply expectation
+ok - fm-control's arrival leaves fm-send's from-firstmate marking untouched
+== tests/fm-control-relaunch.test.sh exit 0 (192s)
+ok - relaunch re-reads the backlog item instead of blindly re-running the transition
+ok - relaunch heals an item that drifted out of In flight while the task stayed live
+ok - away supervision relaunches existing In-flight and queued items under the saturated fresh-spawn spend cap
+== tests/fm-park.test.sh exit 0 (70s)
+ok - an action report survives until the tick has recorded its wake, then is reported once
+ok - a merge-time cleanup waits for a relaunch of the same lane that is under way
+FM_TEST_COMPLETE
+== tests/fm-backend-hc-appdetect-smoke.test.sh exit 0 (0s)
+skip: treehouse not found (required by fm-spawn.sh)
+skip: treehouse not found (required by fm-spawn.sh)
+== tests/fm-spawn-dispatch-profile.test.sh exit 124 (501s)
+skip: fish not found (fish pane launch); only a static syntax check ran
+ok - a persistent claude secondmate keeps its supervisor contract without a task-worker authority overlay
+ok - fm-spawn: a Claude launch longer than 1024 bytes is delivered intact through the staging path
+ok - a claude crewmate launch carries the attribution-off policy in its own settings
+== rerun tests/fm-backend.test.sh without the FM_HC_BIN override (it hid the suite's fake hc): exit 0
+ok - fm-spawn.sh honors FM_BACKEND and refuses an unimplemented value loudly
+ok - fm-spawn.sh: an explicit --backend tmux resolves silently and writes no backend= (missing means tmux)
+ok - fm-spawn.sh: explicit --backend tmux wins over an ambient HERDR_ENV=1 auto-detect marker
+ok - fm-spawn.sh: auto-detect resolves nested tmux-in-herdr to tmux and stays silent end to end
+== rerun tests/fm-spawn-dispatch-profile.test.sh (900s limit): exit 0
+ok - keep-ai-trailers is inherited so a secondmate's crew launch keeps AI trailers
+ok - a claude secondmate launch carries the attribution-off policy too
+ok - active crew-dispatch profile does not block secondmate launches
+# all fm-spawn-dispatch-profile tests passed

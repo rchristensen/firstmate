@@ -1,0 +1,19 @@
+core: hc 0.1.15; v3.1.8
+lab core session fm-hclab-appdetect-1377011-18456 ready (server pid 1377091)
+ok - app-terminal: spawn env claiming a herdr.space-labeled terminal auto-selects hc, notices, records backend_detect=app-terminal, and labels the worker
+ok - app-window is not a signal: a live herdr-app.sock over a running spawn core keeps the default backend silently and records nothing
+ok - app-window is not a signal: a live window beside a session with no running core keeps the default silently and starts nothing
+ok - explicit: config/backend=hc wins over the app signals and records no detection provenance
+warning: /tmp/fm-backend-hc-appdetect.dw4O50/data/keepdefault/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepdefault
+warning: /tmp/fm-backend-hc-appdetect.dw4O50/data/keepdefault/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned keepdefault harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-1377011-18456:t5 worktree=/tmp/fm-treehouse-pool.3XPeea/.treehouse/scratch-project-73bd36/1/scratch-project
+warning: /tmp/fm-backend-hc-appdetect.dw4O50/data/keepoptin/launch-brief.md records no ship branch; defaulting to legacy branch fm/keepoptin
+warning: /tmp/fm-backend-hc-appdetect.dw4O50/data/keepoptin/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+🌳 Setting up worktree...
+🌳 Leased worktree at /tmp/fm-treehouse-pool.3XPeea/.treehouse/scratch-project-73bd36/2/scratch-project. Run 'treehouse return /tmp/fm-treehouse-pool.3XPeea/.treehouse/scratch-project-73bd36/2/scratch-project' to release it.
+spawned keepoptin harness=sh kind=ship mode=no-mistakes yolo=off window=fm-hclab-appdetect-1377011-18456:t6 worktree=/tmp/fm-treehouse-pool.3XPeea/.treehouse/scratch-project-73bd36/2/scratch-project
+{"stopped":true}
+hc: no systemd user manager here: the core ends with whatever started it
+ok - keep: the lab core restores only the opted-in terminal in its leased worktree, and teardown removes it
+FM_TEST_COMPLETE
+exit 0

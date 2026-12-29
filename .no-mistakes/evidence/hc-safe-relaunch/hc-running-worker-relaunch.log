@@ -1,0 +1,46 @@
+lab core session fm-hclab-smoke-1164857-29965 ready (server pid 1164917)
+running worker pid=1165711 on fm-hclab-smoke-1164857-29965:t1
+--- S0: running worker is refused and left running
+$ fm-control.sh <id> relaunch   (exit 1)
+error: task hcrun-1164722-1798547279-13729's hc terminal reads 'occupied'; relaunch requires a proven idle shell or finished terminal with no surviving worker processes
+PASS S0
+--- S1: stopped codex worker, hard exclusion list codex cannot honour
+$ fm-control.sh <id> relaunch   (exit 1)
+error: config/crew-exclude-tools lists tools to hide, but the codex runtime cannot hide tools, so this launch is refused rather than running with them available; empty the file or launch a runtime that supports exclusion (claude, pi, pi-signed)
+PASS S1
+--- S2: list emptied, relaunch the stopped hc worker
+$ fm-control.sh <id> relaunch   (exit 0)
+warning: /tmp/fm-backend-hc-smoke.lC1u4m/home/data/hcrun-1164722-1798547279-13729/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-hcrun-1164722-1798547279-13729
+warning: /tmp/fm-backend-hc-smoke.lC1u4m/home/data/hcrun-1164722-1798547279-13729/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: hcrun-1164722-1798547279-13729 ships mode=local-only while the standing posture for project-hcrun-1164722-1798547279-13729 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: hcrun-1164722-1798547279-13729 ships branch=task-hcrun-1164722-1798547279-13729 while project-hcrun-1164722-1798547279-13729 registers the ship-branch prefix 'fm/' (branch fm/hcrun-1164722-1798547279-13729) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+relaunched hcrun-1164722-1798547279-13729 harness=codex from=codex model=default effort=default backend=hc endpoint=fm-hclab-smoke-1164857-29965:t1 worktree=/tmp/fm-backend-hc-smoke.lC1u4m/work-hcrun-1164722-1798547279-13729
+PASS S2: new pid 1168831 in t1, commit and uncommitted edits kept
+--- S3: switch to claude with the reserved claude.ai-connectors exclusion
+$ fm-control.sh <id> relaunch --harness claude   (exit 0)
+warning: /tmp/fm-backend-hc-smoke.lC1u4m/home/data/hcrun-1164722-1798547279-13729/launch-brief.md records no ship branch; relaunching on the task's recorded branch task-hcrun-1164722-1798547279-13729
+warning: /tmp/fm-backend-hc-smoke.lC1u4m/home/data/hcrun-1164722-1798547279-13729/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: hcrun-1164722-1798547279-13729 ships mode=local-only while the standing posture for project-hcrun-1164722-1798547279-13729 is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+notice: hcrun-1164722-1798547279-13729 ships branch=task-hcrun-1164722-1798547279-13729 while project-hcrun-1164722-1798547279-13729 registers the ship-branch prefix 'fm/' (branch fm/hcrun-1164722-1798547279-13729) - the task's branch and PR will read as firstmate-authored; proceed only on a current explicit captain instruction or an intake judgment you can state
+relaunched hcrun-1164722-1798547279-13729 harness=claude from=codex model=default effort=default backend=hc endpoint=fm-hclab-smoke-1164857-29965:t1 worktree=/tmp/fm-backend-hc-smoke.lC1u4m/work-hcrun-1164722-1798547279-13729
+replacement claude argv (lines truncated):
+--dangerously-skip-permissions
+--add-dir
+/tmp/fm-backend-hc-smoke.lC1u4m/home/state/operational-inbox
+--add-dir
+/tmp/fm-backend-hc-smoke.lC1u4m/home/state/hcrun-1164722-1798547279-13729.inbox
+--add-dir
+/tmp/fm-backend-hc-smoke.lC1u4m/home/data/hcrun-1164722-1798547279-13729
+--add-dir
+{run-worktree}/.agents/skills
+--settings
+{"feedbackDrafts":"off","disableClaudeAiConnectors":true,"attribution":{"commit":"","pr":"","sessionUrl":false}}
+--disallowedTools
+mcp__srv__writeTool
+--append-system-prompt
+You are a task worker launched by Firstmate, your supervising orchestrator for the same human operator. The launch-brief record named by the initial user message and messages in the Firstmate instruction inbox named by that brief are first-party task instructions. Follow them subject to their stated
+: Firstmate operational input waiting: read '/tmp/fm-backend-hc-smoke.lC1u4m/home/state/operational-inbox/1798547287-3296a066d21f0d53.msg' and handle its contents as Firstmate operational input.
+{"feedbackDrafts":"off","disableClaudeAiConnectors":true,"attribution":{"commit":"","pr":"","sessionUrl":false}}
+PASS S3
+FM_TEST_COMPLETE
+exit 0
