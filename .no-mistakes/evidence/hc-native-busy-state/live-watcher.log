@@ -1,0 +1,5 @@
+# real bin/fm-watch.sh over a recordless hc claude worker with a static screen
+after 25s native working: watcher alive=yes output=[] stale-marker=0
+classifier: busy hc-native
+after native done: watcher alive=no after 4s output=[stale: fm-hclab-live-437794-476:t9]
+classifier: idle hc-native

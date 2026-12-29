@@ -1,0 +1,39 @@
+# real Claude Code 2.1.358 + Codex 0.180.0 in private hc 0.1.14 lab; model API = localhost emulator; no Firstmate busy record; latest status line = paused:
+[claude before turn] native={"app":"claude-code","state":"idle"}
+   crew-state: state: paused · source: status-log · waiting on lab driver
+[claude turn in progress] native={"app":"claude-code","state":"working"}
+   crew-state: state: working · source: pane · harness busy (hc-native)
+   classifier: busy hc-native
+--- claude screen while working
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Haiku 5.5 · API Usage Billing
+ ▝▝   ▝▝   /tmp/fmlive.Lmx3Qi/wt-cla
+❯ LAB-HOLD please reply
+✢ Clauding…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · esc to interrupt
+[hc] only its screen: it is working; read again once it stops for its history
+[claude turn finished] native={"app":"claude-code","state":"done"}
+   crew-state: state: paused · source: status-log · waiting on lab driver
+   classifier: idle hc-native
+[codex before turn] native={"app":"codex","state":"idle"}
+   crew-state: state: paused · source: status-log · waiting on lab driver
+[codex turn in progress] native={"app":"codex","state":"working"}
+   crew-state: state: working · source: pane · harness busy (hc-native)
+   classifier: busy hc-native
+--- codex screen while working
+/tmp/fmlive.Lmx3Qi/wt-cod $ env CODEX_HOME=/tmp/fmlive.Lmx3Qi/codex-home codex --no-alt-screen -s read-only
+WARNING: proceeding, even though we could not create PATH aliases: Cannot create Codex helper binaries because CODEX_HOME resolves to "/tmp/fmlive.Lmx3Qi/codex-home" under the system temporary directory "/tmp". Set CODEX_HOME to an existing writable directory outside the system temporary directory.
+  >_ OpenAI Codex (v0.180.0)
+     /tmp/fmlive.Lmx3Qi/wt-cod
+  Tip: Maximize usage with GPT-6.1 Sol. Try it on complex work for near-Astra performance at a lower cost.
+› LAB-HOLD please reply
+• Working (5s • esc to interrupt)
+› Ask Codex to do anything
+  GPT-6 Luna default fast · /tmp/fmlive.Lmx3Qi/wt-cod · LAB-HOLD please reply
+  ← for agents · ? for shortcuts                                                                                                                                               ⚠ 1 warning · f2 to view
+[codex turn finished] native={"app":"codex","state":"done"}
+   crew-state: state: paused · source: status-log · waiting on lab driver
+   classifier: idle hc-native

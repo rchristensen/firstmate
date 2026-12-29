@@ -1,0 +1,12 @@
+# adversarial: reports that must NOT count (controlled OSC 7501 reporter in real hc terminals)
+good: status={"app":"lab","state":"working"} -> busy hc-native
+bridge: status={"app":"firstmate-bridge","state":"working"} -> unknown missing
+blocked: status={"app":"lab","state":"blocked"} -> unknown missing
+silent: status=null -> unknown missing
+another task id pointed at good's terminal -> unknown missing
+good terminal, kimi harness -> unknown kimi-unverified
+closed terminal -> unknown missing
+# ownership: the same live working report read by its owner and by two other Firstmate identities
+owner -> busy hc-native
+different code root (other primary install) -> unknown missing
+secondmate home -> unknown missing

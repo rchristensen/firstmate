@@ -1,0 +1,13 @@
+# precedence while the real client is natively working
+claude no record : busy hc-native
+claude idle hook record : idle claude-hook
+claude malformed record : unknown malformed
+claude record retired : busy hc-native
+codex with (unverified) record : unknown codex-unverified | state: unknown · source: pane · harness state unavailable (unknown codex-unverified)
+codex record retired : busy hc-native
+
+# done-head latch on a recordless hc codex ship (local-only)
+working + done: line -> state: working · source: pane · harness busy (hc-native)
+latched: 0
+native done + done: line -> state: done · source: status-log · ready in branch fm/cod
+latched: local_done_head=c913df877b643f30fa67794eb9125aebb31e3dff (worktree HEAD c913df877b643f30fa67794eb9125aebb31e3dff)
