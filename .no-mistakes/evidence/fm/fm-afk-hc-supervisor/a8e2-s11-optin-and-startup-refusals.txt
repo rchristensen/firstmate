@@ -1,0 +1,23 @@
+## no hc markers, no FM_SUPERVISOR_BACKEND: base 8bb26a63
+exit=1
+  out: warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+  out: error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+  log: startup failed: target 'firstmate:0' not found (backend=tmux)
+## same: this change
+exit=1
+  out: warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+  out: error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+  log: startup failed: target 'firstmate:0' not found (backend=tmux)
+## hc markers but HC_SESSION names another session than the terminal's core
+exit=1
+  out: error: supervisor target 'fm-hclab-other-1784497-29773:t7' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-live-1749428-17405.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-other-1784497-29773.sock that session fm-hclab-other-1784497-29773 names, so fm-hclab-other-1784497-29773:t7 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+  log: startup failed: hc supervisor identity: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-live-1749428-17405.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-other-1784497-29773.sock that session fm-hclab-other-1784497-29773 names, so fm-hclab-other-1784497-29773:t7 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+## hc markers: base refuses hc
+exit=1
+  out: error: away-mode daemon does not support supervisor backend 'hc' yet (supported: tmux herdr rex t3code); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+  log: startup failed: unsupported supervisor backend 'hc' (source=FALLBACK(tmux))
+## explicit FM_SUPERVISOR_BACKEND=hc + target, core stopped
+exit=1
+  out: error: supervisor target 'fm-hclab-other-1784497-29773:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET
+  log: startup failed: target 'fm-hclab-other-1784497-29773:t1' not found (backend=hc)
+server for that session afterwards: []

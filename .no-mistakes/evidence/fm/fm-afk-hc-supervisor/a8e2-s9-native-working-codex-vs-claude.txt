@@ -1,0 +1,16 @@
+## native status (no busy line on screen): {"app":"claude-code","msg":"1 shell still running","state":"working"}
+✻ Sautéed for 0s · done 5:11 AM · 1 shell still running
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · ↓ to manage
+## daemon treating the primary as codex
+[2026-12-30T05:11:13+0000] daemon starting (pid 1850703); target=fm-hclab-live-1749428-17405:t8; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+[2026-12-30T05:11:15+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T05:11:16+0000] inject deferred: supervisor pane busy (agent mid-turn)
+# prompts: []  buffer: check: rearm-resurface
+labtask-g1.status: done: PR https://example.test/pr/561
+## same terminal, daemon treating the primary as claude
+[2026-12-30T05:11:44+0000] daemon starting (pid 1858158); target=fm-hclab-live-1749428-17405:t8; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+# prompts: [05:11:46  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607506-2308b45d29cc2397.msg' and handle its contents as Firstmate operational input.
+05:11:55  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607515-ff5878cda4388792.msg' and handle its contents as Firstmate operational input.]  buffer: 

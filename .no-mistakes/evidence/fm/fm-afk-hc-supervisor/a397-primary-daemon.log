@@ -1,0 +1,64 @@
+[2026-12-30T04:31:43+0000] daemon starting (pid 1452670); target=fm-hclab-primary-1451455-25501:t2; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:32:04+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-a1.status
+[2026-12-30T04:32:05+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-a1.status -> labtask-a1.status: done: PR https://example.test/pr/501
+[2026-12-30T04:32:31+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-b1.status
+[2026-12-30T04:32:32+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-b1.status -> labtask-b1.status: done: PR https://example.test/pr/511
+[2026-12-30T04:32:32+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:34+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:35+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:36+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:38+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:39+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:40+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:42+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:43+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:44+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:46+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:47+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:48+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:50+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:51+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:52+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:54+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:55+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:56+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:58+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:59+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:20+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-b2.status
+[2026-12-30T04:33:21+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-b2.status -> labtask-b2.status: done: PR https://example.test/pr/512
+[2026-12-30T04:33:21+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:22+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:24+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:25+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:26+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:28+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:29+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:30+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:32+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:33+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:34+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:36+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:37+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:38+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:40+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:41+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:42+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:44+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:45+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:46+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:48+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:34:29+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:34:59+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-c1.status
+[2026-12-30T04:35:00+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-c1.status -> labtask-c1.status: done: PR https://example.test/pr/601
+[2026-12-30T04:35:22+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-d1.status
+[2026-12-30T04:35:23+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-d1.status -> labtask-d1.status: done: PR https://example.test/pr/701
+[2026-12-30T04:35:23+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:35:24+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:35:24+0000] inject refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal
+[2026-12-30T04:35:24+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:35:54+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:36:55+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-e1.status
+[2026-12-30T04:36:56+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-e1.status -> labtask-e1.status: done: PR https://example.test/pr/801
+[2026-12-30T04:37:45+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' gone; backing off 30s, will retry
+[2026-12-30T04:38:15+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-f1.status
+[2026-12-30T04:38:16+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-f1.status -> labtask-f1.status: done: PR https://example.test/pr/901

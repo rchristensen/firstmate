@@ -1,0 +1,20 @@
+# buffered while A is mid-turn
+labtask-b2.status: done: PR https://example.test/pr/512
+# replacement core B on the path (A's turn over): buffer
+labtask-b2.status: done: PR https://example.test/pr/512
+# daemon log
+[2026-12-30T05:01:14+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:01:22+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:01:30+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:01:38+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+# prompts
+05:01:01  LAB-SLOW 20
+# A back
+[2026-12-30T05:01:22+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:01:30+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:01:38+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+05:01:01  LAB-SLOW 20
+05:01:51  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798606911-86598bd2b5ccb7e7.msg' and handle its contents as Firstmate operational input.
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-b2.status: done: PR https://example.test/pr/512 (pre-read; re-arm not needed — watcher daemon-managed)
+# buffer after
+(end)

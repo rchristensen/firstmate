@@ -1,0 +1,32 @@
+## quiet mode delivery
+.afk: quiet
+[2026-12-30T04:38:44+0000] daemon starting (pid 1538639); target=fm-hclab-other-1491796-4105:t2; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:38:52+0000] wake: signal: /tmp/fm-lab.rbQjtN/state/labtask-q1.status
+[2026-12-30T04:38:53+0000] escalate: signal: /tmp/fm-lab.rbQjtN/state/labtask-q1.status -> labtask-q1.status: done: PR https://example.test/pr/1001
+# prompts
+04:38:54  : Firstmate operational input waiting: read '/tmp/fm-lab.rbQjtN/state/operational-inbox/1798605533-9ae275d1a53e3215.msg' and handle its contents as Firstmate operational input.
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-q1.status: done: PR https://example.test/pr/1001 (pre-read; re-arm not needed — watcher daemon-managed)
+
+## core stopped right after the daemon's next 'hc read'
+# hc CLI calls
+04:39:02.029284261 get --json t2
+04:39:03.146758930 get --json t2
+04:39:04.262198877 get --json t2
+04:39:05.102526390 get --json t2
+04:39:05.145993833 get --json t2
+04:39:05.187981993 read --lines 40 t2
+--- fault: core stopped here
+04:39:07.696063433 server stop --json
+# calls after fault: 1
+# daemon log
+[2026-12-30T04:39:04+0000] wake: signal: /tmp/fm-lab.rbQjtN/state/labtask-q2.status
+[2026-12-30T04:39:04+0000] escalate: signal: /tmp/fm-lab.rbQjtN/state/labtask-q2.status -> labtask-q2.status: done: PR https://example.test/pr/1002
+[2026-12-30T04:39:07+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-30T04:39:08+0000] warn: supervisor target 'fm-hclab-other-1491796-4105:t2' gone; backing off 30s, will retry
+# buffer
+labtask-q2.status: done: PR https://example.test/pr/1002
+# socket: absent
+# serve processes for this session: 0
+# prompts
+(end)
+(note: the single 'server stop --json' after the fault marker is the injected fault itself, issued by the test wrapper; the daemon made no hc CLI call after the core stopped.)

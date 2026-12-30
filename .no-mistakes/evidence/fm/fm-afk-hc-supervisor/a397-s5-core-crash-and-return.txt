@@ -1,0 +1,14 @@
+core id before: f5a5cdc067cefbecf562cd58cf3ff37f; server pid: 1451514
+# server pid 1451514 killed (SIGKILL)
+server pid 2s later: 
+server pid after: 1531037
+core id after: f5a5cdc067cefbecf562cd58cf3ff37f
+# status
+{"app":"claude-code","state":"done"}
+# daemon log since crash
+[2026-12-30T04:37:45+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' gone; backing off 30s, will retry
+[2026-12-30T04:38:15+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-f1.status
+[2026-12-30T04:38:16+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-f1.status -> labtask-f1.status: done: PR https://example.test/pr/901
+# prompts
+04:38:19  : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605499-2da03ee522b8cb38.msg' and handle its contents as Firstmate operational input.
+# buffer

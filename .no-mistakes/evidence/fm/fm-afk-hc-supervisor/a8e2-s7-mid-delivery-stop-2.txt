@@ -1,0 +1,16 @@
+## core stops right after delivery read #2
+# hc calls the daemon made
+      4 05:08:44 hc get
+      1 05:08:48 hc read
+      1 05:08:48 hc get
+      1 05:08:48 hc read
+      1 05:08:48 hc server
+      1 05:08:48 == core stopped by injector after that read ==
+# server pids 30s later: []
+[2026-12-30T05:08:33+0000] daemon starting (pid 1829660); target=fm-hclab-live-1749428-17405:t6; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+[2026-12-30T05:08:48+0000] inject failed at initial send or Enter delivery (verdict=send-failed, bytes=176; text may be in composer on backends that typed before Enter failed): no transport error output
+[2026-12-30T05:08:49+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t6' gone; backing off 6s, will retry
+[2026-12-30T05:08:55+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t6' gone; backing off 6s, will retry
+[2026-12-30T05:09:01+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t6' gone; backing off 6s, will retry
+# buffer: labtask-e2.status: done: PR https://example.test/pr/542
+# prompts submitted: [05:08:38  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607317-46b6be70f7dc4553.msg' and handle its contents as Firstmate operational input.]

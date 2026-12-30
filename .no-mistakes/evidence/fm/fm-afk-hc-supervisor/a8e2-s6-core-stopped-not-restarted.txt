@@ -1,0 +1,16 @@
+[2026-12-30T05:06:30+0000] daemon starting (pid 1818392); target=fm-hclab-live-1749428-17405:t4; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+# operator stopped the core; server pids []
+/bin/bash: line 7: kill: (1818390) - No such process
+# 30s later: server pids [] daemon alive: 
+[2026-12-30T05:06:31+0000] wake: check: rearm-resurface
+[2026-12-30T05:06:31+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-30T05:06:39+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+[2026-12-30T05:06:45+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+[2026-12-30T05:06:51+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+[2026-12-30T05:06:57+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+[2026-12-30T05:07:03+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+[2026-12-30T05:07:09+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t4' gone; backing off 6s, will retry
+# prompts [05:06:35  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607195-24b594385bb4c9ff.msg' and handle its contents as Firstmate operational input.]
+
+NOTE: the blank "daemon alive:" is a test-script artifact (the recorded pid was the setsid wrapper). The repeating
+"gone; backing off" lines above are written by the daemon that was still running.

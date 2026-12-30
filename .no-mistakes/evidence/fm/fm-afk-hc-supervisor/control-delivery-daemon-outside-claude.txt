@@ -1,0 +1,32 @@
+# daemon log
+[2026-12-30T04:04:50+0000] daemon starting (pid 1232566); target=fm-hclab-primary-1231918-16248:t1; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:05:24+0000] wake: signal: /tmp/fm-lab.dTbTLx/state/labtask-a1.status
+[2026-12-30T04:05:25+0000] escalate: signal: /tmp/fm-lab.dTbTLx/state/labtask-a1.status -> labtask-a1.status: done: PR https://example.test/pr/501
+[2026-12-30T04:07:10+0000] daemon shutting down
+[2026-12-30T04:07:17+0000] daemon starting (pid 1268063); target=fm-hclab-primary-1231918-16248:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:07:21+0000] wake: check: rearm-resurface
+[2026-12-30T04:07:22+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+# what the real Claude TUI submitted to its model
+{"at": "04:04:49", "user": "LAB-START-AWAY please"}
+{"at": "04:07:21", "user": ": Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798603641-b306c02005586ee7.msg' and handle its contents as Firstmate operational input."}
+{"at": "04:07:25", "user": ": Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798603645-fc98b4ca5a3d6ef9.msg' and handle its contents as Firstmate operational input."}
+# inbox messages those pointers name
+== /tmp/fm-lab.dTbTLx/state/operational-inbox/1798603641-b306c02005586ee7.msg
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-a1.status: done: PR https://example.test/pr/501 (pre-read; re-arm not needed — watcher daemon-managed)
+== /tmp/fm-lab.dTbTLx/state/operational-inbox/1798603645-fc98b4ca5a3d6ef9.msg
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): check: rearm-resurface (pre-read; re-arm not needed — watcher daemon-managed)
+# screen
+✻ Baked for 0s · done 4:04 AM
+● Background command "Away daemon" completed (exit code 0)
+● Noted.
+✻ Cooked for 0s · done 4:07 AM
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798603641-b306c02005586ee7.msg' and handle its contents as Firstmate operational input.
+● Noted.
+✻ Churned for 0s · done 4:07 AM
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798603645-fc98b4ca5a3d6ef9.msg' and handle its contents as Firstmate operational input.
+● Noted.
+✻ Worked for 0s · done 4:07 AM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · ? for shortcuts

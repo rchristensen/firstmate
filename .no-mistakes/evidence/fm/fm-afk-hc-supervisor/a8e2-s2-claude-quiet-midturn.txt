@@ -1,0 +1,34 @@
+# Claude mid-turn: screen
+✻ Crunched for 0s · done 4:57 AM
+❯ LAB-SLOW 40
+✽ Jitterbugging… (23s)
+  ⎿  Tip: enter to queue messages while Claude works
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · esc to interrupt · ↓ to manage
+# daemon log
+[2026-12-30T04:58:09+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:11+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:13+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:15+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:17+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:19+0000] inject deferred: supervisor pane busy (agent mid-turn)
+# prompts submitted so far
+04:57:57  LAB-SLOW 40
+# after the turn ends
+[2026-12-30T04:58:21+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:23+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:25+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:27+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:30+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:31+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:34+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:58:35+0000] inject deferred: supervisor pane busy (agent mid-turn)
+04:57:57  LAB-SLOW 40
+04:58:41  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798606720-52ab74d36d11d181.msg' and handle its contents as Firstmate operational input.
+# inbox (quiet mode)
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-a2.status: done: PR https://example.test/pr/502 (pre-read; re-arm not needed — watcher daemon-managed)
+# mode
+quiet
+1798606647

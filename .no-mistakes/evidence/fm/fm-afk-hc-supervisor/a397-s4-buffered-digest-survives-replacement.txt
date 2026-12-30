@@ -1,0 +1,34 @@
+# buffered while Claude is mid-turn
+labtask-d1.status: done: PR https://example.test/pr/701
+# core B now serves the socket path
+# daemon log
+[2026-12-30T04:34:29+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:35:23+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-d1.status -> labtask-d1.status: done: PR https://example.test/pr/701
+[2026-12-30T04:35:24+0000] inject refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal
+[2026-12-30T04:35:24+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:35:54+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+# buffer while refused
+labtask-d1.status: done: PR https://example.test/pr/701
+# prompts
+04:35:14  LAB-THINK 25
+# B screen
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB2HCKYHHT3NZ5NR2RHXP5XN
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · ? for shortcuts
+# core A back
+[2026-12-30T04:35:24+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:35:24+0000] inject refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal
+[2026-12-30T04:35:24+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+[2026-12-30T04:35:54+0000] warn: supervisor target 'fm-hclab-primary-1451455-25501:t2' refused: the hc core now serving session fm-hclab-primary-1451455-25501 (5fca88ae3e704a68b32ca948010783b8) is not the core f5a5cdc067cefbecf562cd58cf3ff37f proved at startup, so fm-hclab-primary-1451455-25501:t2 may be another terminal; backing off 30s, will retry
+# prompts
+04:35:14  LAB-THINK 25
+04:36:29  : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605388-2b291e48ae4e003a.msg' and handle its contents as Firstmate operational input.
+/tmp/fm-lab.fedujJ/state/operational-inbox/1798605388-2b291e48ae4e003a.msg
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-d1.status: done: PR https://example.test/pr/701 (pre-read; re-arm not needed — watcher daemon-managed)
+# buffer

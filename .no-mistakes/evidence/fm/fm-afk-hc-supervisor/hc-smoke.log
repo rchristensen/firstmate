@@ -1,8 +1,9 @@
-lab core session fm-hclab-afkinject-856524-461 ready (server pid 856583)
+lab core session fm-hclab-afkinject-1221232-13872 ready (server pid 1221299)
+lab core session fm-hclab-afkother-1221240-21574 ready (server pid 1221362)
 ok - real hc: the plain-screen composer reader proves the idle supervisor composer empty
 ok - real hc: a terminal's own markers resolve <session>:<address> + hc and pass identity; another core's address is refused
 ok - real hc: the daemon accepts backend=hc and delivers exactly one clean envelope-first digest through send --wait
 ok - real hc: a composer holding a draft defers the digest; it arrives clean once the draft is submitted
 ok - real hc: the rendered busy line defers injection, and a gone core reads as gone without being started
+ok - real hc: a replacement core on the same socket path and address is refused; the original core still takes a digest and keeps its id across a restart
 FM_TEST_COMPLETE
-smoke exit=0

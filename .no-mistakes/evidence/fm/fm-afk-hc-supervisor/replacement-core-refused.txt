@@ -1,0 +1,19 @@
+# replacement core B: same socket path, same session, terminal t1, real Claude TUI
+{"address":"t1","state":"live","status":{"app":"claude-code","state":"idle"},"cwd":"{run-worktree}"}
+# daemon log while B serves
+[2026-12-30T04:07:22+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-30T04:08:02+0000] warn: supervisor target 'fm-hclab-primary-1231918-16248:t1' refused: the hc core now serving session fm-hclab-primary-1231918-16248 (ee3a332cac9b6fc028c9c51f4b2335ae) is not the core d9735e86c0ef7df2c02307d093677935 proved at startup, so fm-hclab-primary-1231918-16248:t1 may be another terminal; backing off 5s, will retry
+[2026-12-30T04:08:07+0000] warn: supervisor target 'fm-hclab-primary-1231918-16248:t1' refused: the hc core now serving session fm-hclab-primary-1231918-16248 (ee3a332cac9b6fc028c9c51f4b2335ae) is not the core d9735e86c0ef7df2c02307d093677935 proved at startup, so fm-hclab-primary-1231918-16248:t1 may be another terminal; backing off 5s, will retry
+[2026-12-30T04:08:12+0000] warn: supervisor target 'fm-hclab-primary-1231918-16248:t1' refused: the hc core now serving session fm-hclab-primary-1231918-16248 (ee3a332cac9b6fc028c9c51f4b2335ae) is not the core d9735e86c0ef7df2c02307d093677935 proved at startup, so fm-hclab-primary-1231918-16248:t1 may be another terminal; backing off 5s, will retry
+[2026-12-30T04:08:17+0000] warn: supervisor target 'fm-hclab-primary-1231918-16248:t1' refused: the hc core now serving session fm-hclab-primary-1231918-16248 (ee3a332cac9b6fc028c9c51f4b2335ae) is not the core d9735e86c0ef7df2c02307d093677935 proved at startup, so fm-hclab-primary-1231918-16248:t1 may be another terminal; backing off 5s, will retry
+# B screen
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB2HCKYHHT3NZ5NR2RHXP5XN
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · ? for shortcuts
+# prompts submitted by any Claude while B served
+0
+# buffer

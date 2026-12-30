@@ -1,0 +1,13 @@
+# core server killed (crash); 16s later
+serve processes for this session: 1 (hc's own `hold` process respawns a crashed core within ~4s, verified separately with no daemon running)
+[2026-12-30T04:09:16+0000] warn: supervisor target 'fm-hclab-primary-1276801-5443:t1' gone; backing off 5s, will retry
+digests Claude received: 1
+# same core state after the respawn
+{"address":"t1","state":"live","status":{"app":"claude-code","state":"done"}}
+# daemon log after return
+[2026-12-30T04:09:02+0000] daemon starting (pid 1277384); target=fm-hclab-primary-1276801-5443:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_
+[2026-12-30T04:09:21+0000] escalate: signal: /tmp/fm-lab.dTbTLx/state/labtask-c3.status -> labtask-c3.status: done: PR https://example.test/pr/601
+# Claude received
+{"at": "04:09:25", "user": ": Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798603764-5bf18fcdf8d11a9a.msg' and handle its contents as Firstmate operational input."}
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-c3.status: done: PR https://example.test/pr/601 (pre-read; re-arm not needed — watcher daemon-managed)
+# buffer

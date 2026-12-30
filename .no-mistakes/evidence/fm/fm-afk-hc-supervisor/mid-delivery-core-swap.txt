@@ -1,0 +1,19 @@
+# mid-delivery fault: swap (real core A stopped right after the daemon's next 'hc read', different-state core B then serves the same socket)
+## hc calls around the fault
+04:12:10.899238044 hc get --json t1
+04:12:10.940913296 hc get --json t1
+04:12:10.981098189 hc read --lines 40 t1
+--- fault: core stopped here (swap)
+## hc CLI calls made after the fault: 0
+## daemon log
+[2026-12-30T04:12:01+0000] daemon starting (pid 1296246); target=fm-hclab-primary-1296069-9426:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:12:10+0000] escalate: signal: /tmp/fm-lab.dTbTLx/state/labtask-d-swap.status -> labtask-d-swap.status: done: PR https://example.test/pr/70-swap
+[2026-12-30T04:12:13+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-30T04:12:13+0000] inject refused: the hc core now serving session fm-hclab-primary-1296069-9426 (8c6d2c301b57076beb6fbe3ac9858897) is not the core 0adb86b7ba00e6fac945675b8e376fec proved at startup, so fm-hclab-primary-1296069-9426:t1 may be another terminal
+[2026-12-30T04:12:14+0000] inject refused: the hc core now serving session fm-hclab-primary-1296069-9426 (8c6d2c301b57076beb6fbe3ac9858897) is not the core 0adb86b7ba00e6fac945675b8e376fec proved at startup, so fm-hclab-primary-1296069-9426:t1 may be another terminal
+## buffer
+labtask-d-swap.status: done: PR https://example.test/pr/70-swap
+## terminals on core B
+{"hidden_finished":0,"terminals":[]}
+digests Claude received: 0
+{"stopped":true}

@@ -1,0 +1,54 @@
+## A: this terminal's markers name core A's socket, but HC_SESSION names core B
+hc: no systemd user manager here: the core ends with whatever started it
+t3
+error: supervisor target 'fm-hclab-other-1491796-4105:t2' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-primary-1451455-25501.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-other-1491796-4105.sock that session fm-hclab-other-1491796-4105 names, so fm-hclab-other-1491796-4105:t2 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: hc supervisor identity: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-primary-1451455-25501.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-other-1491796-4105.sock that session fm-hclab-other-1491796-4105 names, so fm-hclab-other-1491796-4105:t2 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+## B: explicit hc target whose core is stopped
+error: supervisor target 'fm-hclab-other-1491796-4105:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'fm-hclab-other-1491796-4105:t1' not found (backend=hc)
+socket after: absent
+# opt-in comparison. No tmux binary exists on this host: the tmux row sets only the TMUX_PANE marker, so it shows selection precedence, not tmux delivery.
+## no markers
+-- base 8bb26a63
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+## only HC_TERMINAL_ID
+-- base 8bb26a63
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+## only HC_TERMINAL_SOCKET
+-- base 8bb26a63
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+## TMUX_PANE plus hc markers (tmux must win)
+-- base 8bb26a63
+error: supervisor target '%9' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target '%9' not found (backend=tmux)
+-- this change
+error: supervisor target '%9' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target '%9' not found (backend=tmux)

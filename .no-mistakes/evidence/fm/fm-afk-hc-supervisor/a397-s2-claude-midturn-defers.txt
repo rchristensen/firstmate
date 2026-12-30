@@ -1,0 +1,66 @@
+## model still generating (35s)
+# screen mid-turn
+
+● Noted.
+
+✻ Churned for 0s · done 4:32 AM
+
+❯ LAB-THINK 35
+
+✽ Propagating… (18s)
+  ⎿  Tip: Use /theme to change the color theme
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · esc to interrupt · ↓ to manage
+# status
+{"app":"claude-code","state":"working"}
+# daemon log tail (mid-turn)
+[2026-12-30T04:32:38+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:39+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:40+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:42+0000] inject deferred: supervisor pane busy (agent mid-turn)
+# prompts so far
+04:32:25  LAB-THINK 35
+# after turn ended
+04:32:25  LAB-THINK 35
+04:33:04  : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605183-b26e604538ba2513.msg' and handle its contents as Firstmate operational input.
+# daemon log tail
+[2026-12-30T04:32:55+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:56+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:58+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:32:59+0000] inject deferred: supervisor pane busy (agent mid-turn)
+## long foreground Bash tool (sleep 35)
+# screen mid-turn
+
+❯ LAB-FG sleep 35
+
+  Long task · 17s
+  ⎿  $ sleep 35 (17s)
+     (ctrl+b to run in background)
+
+✶ Forging… (18s · ↓ 5 tokens)
+  ⎿  Tip: enter to queue messages while Claude works
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · esc to interrupt · ↓ to manage
+# status
+{"app":"claude-code","msg":"Long task","state":"working"}
+# daemon log tail (mid-turn)
+[2026-12-30T04:33:26+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:28+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:29+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:30+0000] inject deferred: supervisor pane busy (agent mid-turn)
+# prompts so far
+04:33:13  LAB-FG sleep 35
+# after turn ended
+04:33:13  LAB-FG sleep 35
+04:33:52  : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605232-22a4b5806a303d41.msg' and handle its contents as Firstmate operational input.
+# daemon log tail
+[2026-12-30T04:33:44+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:45+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:46+0000] inject deferred: supervisor pane busy (agent mid-turn)
+[2026-12-30T04:33:48+0000] inject deferred: supervisor pane busy (agent mid-turn)

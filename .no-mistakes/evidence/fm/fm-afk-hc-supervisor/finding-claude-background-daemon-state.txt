@@ -1,0 +1,14 @@
+# hc get while the daemon is Claude's own background job
+{"address":"t1","state":"live","status":{"app":"claude-code","msg":"1 shell still running","state":"working"},"records":{"bwgn3l354":{"app":"claude-code","state":"working","title":"Away daemon"}}}
+# screen
+  Ran 2 shell commands
+● Noted.
+✻ Baked for 0s · done 4:04 AM · 1 shell still running
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · ↓ to manage
+# buffered
+labtask-a1.status: done: PR https://example.test/pr/501
+# digests Claude received
+0

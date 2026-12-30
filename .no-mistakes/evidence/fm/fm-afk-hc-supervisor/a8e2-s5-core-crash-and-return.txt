@@ -1,0 +1,19 @@
+[2026-12-30T05:03:28+0000] daemon starting (pid 1806955); target=fm-hclab-live-1749428-17405:t3; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+# core server pid 1806514 - SIGKILL (crash)
+# 25s later: core server pids [1808953] (empty = daemon did not start a core)
+[2026-12-30T05:03:36+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t3' gone; backing off 6s, will retry
+[2026-12-30T05:03:42+0000] wake: signal: /tmp/fm-lab.ONfnDC/state/labtask-c1.status
+[2026-12-30T05:03:43+0000] escalate: signal: /tmp/fm-lab.ONfnDC/state/labtask-c1.status -> labtask-c1.status: done: PR https://example.test/pr/521
+# prompts [05:03:46  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607025-507366fc18ff724e.msg' and handle its contents as Firstmate operational input.]
+# operator starts the core again: pid 1808953
+core id 07de7f7f0853e96c5baa5422b977745e
+[2026-12-30T05:03:36+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t3' gone; backing off 6s, will retry
+[2026-12-30T05:03:42+0000] wake: signal: /tmp/fm-lab.ONfnDC/state/labtask-c1.status
+[2026-12-30T05:03:43+0000] escalate: signal: /tmp/fm-lab.ONfnDC/state/labtask-c1.status -> labtask-c1.status: done: PR https://example.test/pr/521
+05:03:46  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607025-507366fc18ff724e.msg' and handle its contents as Firstmate operational input.
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-c1.status: done: PR https://example.test/pr/521 (pre-read; re-arm not needed — watcher daemon-managed)
+{"address":"t3","status":{"app":"claude-code","state":"done"}}
+
+NOTE: the core that reappears within 25s of the SIGKILL was not started by the daemon. A control with no daemon
+running showed the same: hc's own `herdr-core hold` process (the new server's parent) restarts the core within ~4s.
+The stopped-core-stays-stopped proof is a8e2-s6 (clean `server stop`).

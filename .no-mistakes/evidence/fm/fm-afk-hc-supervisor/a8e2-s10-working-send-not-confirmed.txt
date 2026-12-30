@@ -1,0 +1,13 @@
+## raw hc on a terminal already working, text that starts no turn (trailing backslash = newline)
+status before: {"app":"claude-code","msg":"1 shell still running","state":"working"}
+{"started":true,"status":"working","wait":{"children":[],"ended":false,"exit_code":null,"reason":"timeout","signal":null,"status":"working","terminal":"t9","turn":0}}
+# prompts submitted: []
+## the adapter on a second such terminal
+status before: {"app":"claude-code","msg":"1 shell still running","state":"working"}
+adapter verdict: unknown
+                                                                                                                                                                             ctrl+g to edit in VS Code
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ adapter probe
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell
+# prompts submitted: []

@@ -1,0 +1,19 @@
+# mid-delivery fault: stop (real core stopped right after the daemon's next 'hc read')
+## hc calls around the fault
+04:11:22.204497712 hc get --json t1
+04:11:22.246380622 hc get --json t1
+04:11:22.287613453 hc get --json t1
+04:11:22.327512149 hc read --lines 40 t1
+--- fault: core stopped here (stop)
+## hc CLI calls made after the fault: 0
+## daemon log
+[2026-12-30T04:11:12+0000] daemon starting (pid 1289914); target=fm-hclab-primary-1289641-25449:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:11:22+0000] escalate: signal: /tmp/fm-lab.dTbTLx/state/labtask-d-stop.status -> labtask-d-stop.status: done: PR https://example.test/pr/70-stop
+[2026-12-30T04:11:24+0000] inject deferred: supervisor composer not confirmed-empty (state=unknown: composer not proven empty or pending (unrecognized screen, or harness not idle))
+[2026-12-30T04:11:26+0000] warn: supervisor target 'fm-hclab-primary-1289641-25449:t1' gone; backing off 5s, will retry
+[2026-12-30T04:11:31+0000] warn: supervisor target 'fm-hclab-primary-1289641-25449:t1' gone; backing off 5s, will retry
+[2026-12-30T04:11:36+0000] warn: supervisor target 'fm-hclab-primary-1289641-25449:t1' gone; backing off 5s, will retry
+## buffer
+labtask-d-stop.status: done: PR https://example.test/pr/70-stop
+## socket present: no
+digests Claude received: 0

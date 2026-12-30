@@ -1,0 +1,26 @@
+# hc status while the daemon is Claude's background job
+{"app":"claude-code","state":"done"}
+# daemon log
+[2026-12-30T04:54:45+0000] daemon starting (pid 1751436); target=fm-hclab-live-1749428-17405:t1; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=90s
+[2026-12-30T04:55:16+0000] wake: signal: /tmp/fm-lab.ONfnDC/state/labtask-a1.status
+[2026-12-30T04:55:17+0000] self-handle: signal: /tmp/fm-lab.ONfnDC/state/labtask-a1.status -> signal already escalated (catch-all scan): labtask-a1.status: done: PR https://example.test/pr/501
+# prompts Claude submitted to its model
+04:54:45  LAB-BG bin/fm-afk-launch.sh enter --words lab-away >/dev/null && bin/fm-afk-launch.sh start-native && bin/fm-afk-start.sh
+04:56:16  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798606576-260cb7a52c7364f4.msg' and handle its contents as Firstmate operational input.
+# inbox
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-a1.status: done: PR https://example.test/pr/501 (catch-all scan) (pre-read; re-arm not needed — watcher daemon-managed)
+# primary screen
+● Background command "lab" failed with exit code 1
+● Noted.
+✻ Cooked for 0s · done 4:53 AM
+❯ LAB-BG bin/fm-afk-launch.sh enter --words lab-away >/dev/null && bin/fm-afk-launch.sh start-native && bin/fm-afk-start.sh
+  Ran 1 shell command
+● Noted.
+✻ Sautéed for 0s · done 4:54 AM
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798606576-260cb7a52c7364f4.msg' and handle its contents as Firstmate operational input.
+● Noted.
+✻ Sautéed for 0s · done 4:56 AM · 1 shell still running
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · ↓ to manage

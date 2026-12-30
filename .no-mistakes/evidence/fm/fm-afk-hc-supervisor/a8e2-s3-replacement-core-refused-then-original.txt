@@ -1,0 +1,33 @@
+core A id: 07de7f7f0853e96c5baa5422b977745e
+core B id: abf58c29297251adf2f5535bbfcaa1b2
+# daemon's socket path now serves core B, B terminal t2:
+{"address":"t2","status":{"app":"claude-code","state":"idle"}}
+# daemon log
+[2026-12-30T04:59:30+0000] daemon starting (pid 1785233); target=fm-hclab-live-1749428-17405:t2; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+[2026-12-30T04:59:31+0000] wake: check: rearm-resurface
+[2026-12-30T04:59:32+0000] escalate: check: rearm-resurface -> check: rearm-resurface
+[2026-12-30T05:00:06+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:00:14+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:00:22+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:00:30+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+# prompts submitted to any model
+(end)
+# B screen
+▎ blocks the rest.
+▎ https://code.claude.com/docs/en/permission-modes
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)
+# buffer
+
+# core A back on the path
+[2026-12-30T05:00:22+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:00:30+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t2' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t2 may be another terminal; backing off 8s, will retry
+[2026-12-30T05:00:38+0000] wake: signal: /tmp/fm-lab.ONfnDC/state/labtask-b1.status
+[2026-12-30T05:00:39+0000] escalate: signal: /tmp/fm-lab.ONfnDC/state/labtask-b1.status -> labtask-b1.status: done: PR https://example.test/pr/511
+# prompts
+05:00:42  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798606842-0b0e2b0265ea0ec7.msg' and handle its contents as Firstmate operational input.
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-b1.status: done: PR https://example.test/pr/511 (pre-read; re-arm not needed — watcher daemon-managed)
+# buffer after
+(end)

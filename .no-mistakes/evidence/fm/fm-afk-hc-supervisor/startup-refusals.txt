@@ -1,0 +1,20 @@
+## A: terminal markers name a different core than the session (marker-composed target)
+error: supervisor target 'fm-hclab-starta-1304332-9035:t1' is not provably this hc terminal: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-starto-1304340-1325.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-starta-1304332-9035.sock that session fm-hclab-starta-1304332-9035 names, so fm-hclab-starta-1304332-9035:t1 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: hc supervisor identity: the hc terminal core socket /tmp/fm-hc-lab-1000/fm-hclab-starto-1304340-1325.sock is not the core /tmp/fm-hc-lab-1000/fm-hclab-starta-1304332-9035.sock that session fm-hclab-starta-1304332-9035 names, so fm-hclab-starta-1304332-9035:t1 would reach another terminal; set HC_SESSION to the session of this terminal or set FM_SUPERVISOR_TARGET
+
+## B: markers agree with the session (control: accepted, runs until the 12s timeout)
+Terminated
+exit=124
+daemon starting (pid N); target=fm-hclab-starta-1304332-9035:t1; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=off; inject_skip='heartbeat'; stale_escalate=240s; batch=90s
+daemon shutting down
+
+## C: explicit hc target whose core is stopped
+error: supervisor target 'fm-hclab-starta-1304332-9035:t1' does not resolve to a hc pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'fm-hclab-starta-1304332-9035:t1' not found (backend=hc)
+socket after refusal: absent
+## socket accepts connections but never reports a core id
+error: the hc core serving supervisor target 'muteses:t1' did not report its identity
+exit=1
+startup failed: the hc core serving 'muteses:t1' did not report its identity

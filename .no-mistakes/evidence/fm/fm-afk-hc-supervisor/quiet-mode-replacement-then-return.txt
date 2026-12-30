@@ -1,0 +1,26 @@
+lab core session fm-hclab-primary-1306846-19771 ready (server pid 1306905)
+lab core session fm-hclab-quieto-1307007-20718 ready (server pid 1307066)
+other core terminal t1
+quiet
+## socket path now serves a second core
+[2026-12-30T04:14:14+0000] warn: supervisor target 'fm-hclab-primary-1306846-19771:t1' refused: the hc core now serving session fm-hclab-primary-1306846-19771 (c0f06a4daa5239e446d511a63ba017b3) is not the core ed9b6373108ba615f951063e70ca99e7 proved at startup, so fm-hclab-primary-1306846-19771:t1 may be another terminal; backing off 5s, will retry
+[2026-12-30T04:14:19+0000] warn: supervisor target 'fm-hclab-primary-1306846-19771:t1' refused: the hc core now serving session fm-hclab-primary-1306846-19771 (c0f06a4daa5239e446d511a63ba017b3) is not the core ed9b6373108ba615f951063e70ca99e7 proved at startup, so fm-hclab-primary-1306846-19771:t1 may be another terminal; backing off 5s, will retry
+digests Claude received: 0
+## original core back on the path
+[2026-12-30T04:14:06+0000] daemon starting (pid 1307641); target=fm-hclab-primary-1306846-19771:t1; target_source=FM_SUPERVISOR_TARGET; backend=hc; backend_source=FM_SUPERVISOR_BACKEND; afk=on; inject
+[2026-12-30T04:14:35+0000] escalate: signal: /tmp/fm-lab.dTbTLx/state/labtask-q1.status -> labtask-q1.status: done: PR https://example.test/pr/801
+## Claude received
+{"at": "04:14:38", "user": ": Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798604078-74affcfeb12e623b.msg' and handle its contents as Firstmate operational input."}
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-q1.status: done: PR https://example.test/pr/801 (pre-read; re-arm not needed — watcher daemon-managed)
+## buffer
+## screen
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Sonnet 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.no-mistakes/worktrees/91d79474e1a0/01MB2HCKYHHT3NZ5NR2RHXP5XN
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.dTbTLx/state/operational-inbox/1798604078-74affcfeb12e623b.msg' and handle its contents as Firstmate operational input.
+● Noted.
+✻ Sautéed for 0s · done 4:14 AM
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · ? for shortcuts

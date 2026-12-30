@@ -1,0 +1,33 @@
+# hc status while the daemon is Claude's background job
+{"app":"claude-code","msg":"1 shell still running","state":"working"}
+# daemon log
+[2026-12-30T04:31:43+0000] daemon starting (pid 1452670); target=fm-hclab-primary-1451455-25501:t2; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=999999s; batch=0s
+[2026-12-30T04:32:04+0000] wake: signal: /tmp/fm-lab.fedujJ/state/labtask-a1.status
+[2026-12-30T04:32:05+0000] escalate: signal: /tmp/fm-lab.fedujJ/state/labtask-a1.status -> labtask-a1.status: done: PR https://example.test/pr/501
+# prompts Claude submitted to its model
+04:31:43  LAB-BG bin/fm-afk-launch.sh enter --words lab-away >/dev/null && bin/fm-afk-launch.sh start-native && bin/fm-afk-start.sh
+04:32:05  : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605125-6be709304a378453.msg' and handle its contents as Firstmate operational input.
+# inbox
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-a1.status: done: PR https://example.test/pr/501 (pre-read; re-arm not needed — watcher daemon-managed)
+
+# primary screen
+❯ LAB-BG bin/fm-afk-launch.sh enter --words lab-away >/dev/null && bin/fm-afk-launch.sh start-native && bin/fm-afk-start.sh
+
+  Ran 1 shell command
+
+● Noted.
+
+✻ Cogitated for 0s · done 4:31 AM
+
+❯ : Firstmate operational input waiting: read '/tmp/fm-lab.fedujJ/state/operational-inbox/1798605125-6be709304a378453.msg' and handle its contents as Firstmate operational input.
+
+● Noted.
+
+✻ Churned for 0s · done 4:32 AM · 1 shell still running
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on · 1 shell · ↓ to manage
+# status after
+{"app":"claude-code","state":"done"}

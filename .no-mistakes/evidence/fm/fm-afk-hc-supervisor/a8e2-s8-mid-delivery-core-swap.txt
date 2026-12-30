@@ -1,0 +1,21 @@
+## core replaced between calls of one delivery (same address t7 exists on B: t7)
+      4 05:09:48 hc get
+      1 05:09:53 hc read
+      1 05:09:53 hc get
+      1 05:09:53 hc read
+      1 05:09:53 == socket path now serves core B ==
+[2026-12-30T05:09:35+0000] daemon starting (pid 1838287); target=fm-hclab-live-1749428-17405:t7; target_source=HC_TERMINAL_ID; backend=hc; backend_source=HC_TERMINAL_ID; afk=on; inject_skip='heartbeat'; stale_escalate=240s; batch=0s
+[2026-12-30T05:09:53+0000] inject failed at initial send or Enter delivery (verdict=send-failed, bytes=176; text may be in composer on backends that typed before Enter failed): no transport error output
+[2026-12-30T05:09:53+0000] inject refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal
+[2026-12-30T05:09:54+0000] inject refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal
+[2026-12-30T05:09:54+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t7' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal; backing off 6s, will retry
+[2026-12-30T05:10:00+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t7' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal; backing off 6s, will retry
+# buffer: labtask-f1.status: done: PR https://example.test/pr/551
+# bytes core B's terminal received: 0
+# prompts submitted: []
+# A back
+[2026-12-30T05:09:54+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t7' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal; backing off 6s, will retry
+[2026-12-30T05:10:00+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t7' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal; backing off 6s, will retry
+[2026-12-30T05:10:06+0000] warn: supervisor target 'fm-hclab-live-1749428-17405:t7' refused: the hc core now serving session fm-hclab-live-1749428-17405 (abf58c29297251adf2f5535bbfcaa1b2) is not the core 07de7f7f0853e96c5baa5422b977745e proved at startup, so fm-hclab-live-1749428-17405:t7 may be another terminal; backing off 6s, will retry
+05:10:14  : Firstmate operational input waiting: read '/tmp/fm-lab.ONfnDC/state/operational-inbox/1798607414-dd2ed6f327d6cba5.msg' and handle its contents as Firstmate operational input.
+⁣FIRSTMATE_OP: v1 away-supervisor: Supervisor escalate (1 event(s)): labtask-f1.status: done: PR https://example.test/pr/551 (pre-read; re-arm not needed — watcher daemon-managed)

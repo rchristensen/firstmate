@@ -1,0 +1,55 @@
+## nomarkers
+-- main 8bb26a63:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+RESULT: differs
+## partial-hc-id-only
+-- main 8bb26a63:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+RESULT: differs
+## partial-hc-socket-only
+-- main 8bb26a63:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+-- this change:
+warn: could not auto-discover supervisor pane (no FM_SUPERVISOR_TARGET, TMUX_PANE, HERDR_ENV/HERDR_PANE_ID, Rex block, hc terminal, or single live T3 thread in this home); falling back to 'firstmate:0' - verify this is firstmate's pane
+error: supervisor target 'firstmate:0' does not resolve to a tmux pane; set FM_SUPERVISOR_TARGET
+exit=1
+startup failed: target 'firstmate:0' not found (backend=tmux)
+RESULT: differs
+## explicit-zellij
+-- main 8bb26a63:
+error: away-mode daemon does not support supervisor backend 'zellij' yet (supported: tmux herdr rex t3code); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+exit=1
+startup failed: unsupported supervisor backend 'zellij' (source=FM_SUPERVISOR_BACKEND)
+-- this change:
+error: away-mode daemon does not support supervisor backend 'zellij' yet (supported: tmux herdr rex t3code hc); set FM_SUPERVISOR_BACKEND=tmux|herdr|rex|t3code|hc and FM_SUPERVISOR_TARGET to run firstmate's own pane under a supported backend
+exit=1
+startup failed: unsupported supervisor backend 'zellij' (source=FM_SUPERVISOR_BACKEND)
+RESULT: differs
+## marker precedence (backend and target discovery, main vs this change)
+main [] -> tmux firstmate:0
+change [] -> tmux firstmate:0
+main [TMUX_PANE=%9 HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> tmux %9
+change [TMUX_PANE=%9 HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> tmux %9
+main [HERDR_ENV=1 HERDR_PANE_ID=p3 HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> herdr default:p3
+change [HERDR_ENV=1 HERDR_PANE_ID=p3 HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> herdr default:p3
+main [HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> hc default:t1
+change [HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=/x] -> hc default:t1
