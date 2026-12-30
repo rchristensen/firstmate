@@ -1,0 +1,68 @@
+raw claude launch command, setting on
+
+  ## Firstmate spec
+  No file changes.
+
+  # Herdr lifecycle declaration - NOT ENABLED
+  **HARD SAFETY GATE:** this scaffold cannot inspect the task text filled in above.
+  If the task will start, stop, delete, restart, profile, or otherwise drive Herdr lifecycle behavior, stop and
+  regenerate the brief with `--herdr-lab` before dispatch.
+  Do not add Herdr lifecycle commands to this unguarded brief by hand.
+
+  # Setup
+  You are in a disposable git worktree of demo, at a detached HEAD on a clean default branch.
+  This is a SCOUT task: the deliverable is a written report, not a PR.
+  The worktree is your laboratory - install, run, edit, and make scratch commits freely; all of it is discarded at
+  teardown.
+  The report is the only thing that survives, so anything worth keeping must be in it.
+
+  # Rules
+  1. Never push
+  ──── (55 lines hidden) ─────────────────────────────────────────────────────────────────────────────────────────────
+  x' -maxdepth 1 -name '*.msg' 2>/dev/null | sort -V`, read the complete contents of each record (including its final
+  line even when it is not newline-terminated) and act on each message in numeric order, then acknowledge each handled
+  message by moving it: `mv '$T/lab/state/s-raw.inbox'/NNN.msg
+  '$T/lab/state/s-raw.inbox'/handled/`.
+  Prefer the format-aware `fm_task_inbox_body` reader from `bin/fm-task-inbox-lib.sh` when it is available. If you
+  read manually, a header line `body-terminator=1` means the writer added exactly one synthetic final newline to
+  terminate the record file; that marked newline is not part of the logical message body, so remove only it and
+  preserve any intentional trailing newlines. Legacy records without that marker may end without a newline; read them
+  through the file end.
+  The move IS the acknowledgement: without it firstmate rings again and eventually treats you as stuck. An empty or
+  absent inbox needs no action.
+
+  # Definition of done
+  Write your findings to `$T/lab/data/s-raw/report.md`.
+  The report must stand alone: what you did, what you found, the evidence (commands run, output, file:line
+  references), and what you recommend.
+  Lavish is unavailable (lavish-axi is missing or below its supported version floor), so deliver your findings as a
+  text report without Lavish, even for a visual deliverable.
+  Before reporting done, read and follow `{run-worktree}/.a
+  gents/skills/captain-hold-lifecycle/SKILL.md` and pass its shared completion gate for the report and any visual
+  review.
+  Only when the reviewed inventory is empty, run `FM_HOME='$T/lab' bash
+  '{run-worktree}/bin/fm-captain-hold.sh' complete 's-raw'
+  --none`.
+  This exception permits only that command, not direct metadata edits, another task, or any backlog write.
+  If any captain call remains, ask firstmate to register the inventory and attest completion before you report done.
+  If the command refuses, report the refusal to firstmate and stop rather than bypassing the completion gate.
+  When the report is complete, append `done [at=<epoch>]: {one-line conclusion}` to the status file and stop.
+  If your findings reveal work that should ship (e.g. you reproduced a bug and the fix is clear), say so in the
+  report; firstmate may promote this task in place, and you would then receive mode-specific ship instructions as a
+  follow-up message.
+
+● MOCK-API: brief received, worker is running.
+
+✻ Worked for 0s · done 7:58 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+--- trust store
+$T/home/.treehouse/demo-0da1f4/4/demo {'hasTrustDialogAccepted': True}
+$T/lab/projects/demo {'hasTrustDialogAccepted': True}
+$T/lab/state/operational-inbox {'hasTrustDialogAccepted': True}
+$T/lab/state/s-raw.inbox {'hasTrustDialogAccepted': True}
+$T/lab/data/s-raw {'hasTrustDialogAccepted': True}
+{run-worktree}/.agents/skills {'hasTrustDialogAccepted': True}

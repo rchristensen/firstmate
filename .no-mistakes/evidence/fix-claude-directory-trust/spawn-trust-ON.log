@@ -1,0 +1,28 @@
+config/claude-channel-trust=ON
+onit@824d9ff4389c:$T/lab/projects/demo$ cd -- '$T/home/.treehouse/demo-0da1f4/3/demo'
+onit@824d9ff4389c:~/.treehouse/demo-0da1f4/3/demo$ export GOTMPDIR=/tmp/fm-s-onx/gotmp
+onit@824d9ff4389c:~/.treehouse/demo-0da1f4/3/demo$ export COMPACT_ADVISER_DISABLE=1
+onit@824d9ff4389c:~/.treehouse/demo-0da1f4/3/demo$ export FM_TASK_ID=s-onx
+onit@824d9ff4389c:~/.treehouse/demo-0da1f4/3/demo$ export FM_HOME='$T/lab'
+onit@824d9ff4389c:~/.treehouse/demo-0da1f4/3/demo$ . '/tmp/fm-s-onx+8fe466b04baf674870da9f52d920783df533c2251bbeba79412
+d0bf759d38ce5/launch.s1798660655.3373082.9733.sh'
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Adding a new directory:
+
+ $T/lab/state/operational-inbox
+
+ This session hasn't worked here before. Is this a directory you created or one you trust?
+ Claude Code'll be able to read, edit, and execute files here. Its skills, commands, and agents load and can run
+ commands, and so can the git settings of its repository. Your answer holds for this session. Starting Claude Code in
+ this directory and trusting it there lasts, and covers its whole repository or everything below it.
+
+ Learn more: https://code.claude.com/docs/en/permissions
+
+ ❯ No, exit
+   Yes, add it
+
+ enter to confirm · esc to exit
+--- trust store
+$T/home/.treehouse/demo-0da1f4/3/demo {'hasTrustDialogAccepted': True}
+$T/lab/projects/demo {'hasTrustDialogAccepted': True}

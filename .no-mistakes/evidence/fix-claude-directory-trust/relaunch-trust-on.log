@@ -1,0 +1,25 @@
+previous launch stopped on the dialog; config/claude-channel-trust=on; fm-control.sh s-absentx relaunch
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.treehouse/demo-0da1f4/2/demo
+
+❯ : Firstmate operational input waiting: read
+  '$T/lab/state/operational-inbox/1798660678-1a526619db5df692.msg' and handle its contents as Firstmate
+  operational input.
+
+● MOCK-API: brief received, worker is running.
+
+✻ Brewed for 0s · done 7:57 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+--- trust store
+$T/home/.treehouse/demo-0da1f4/2/demo {'hasTrustDialogAccepted': True}
+$T/lab/projects/demo {'hasTrustDialogAccepted': True}
+$T/lab/state/operational-inbox {'hasTrustDialogAccepted': True}
+$T/lab/state/s-absentx.inbox {'hasTrustDialogAccepted': True}
+$T/lab/data/s-absentx {'hasTrustDialogAccepted': True}
+{run-worktree}/.agents/skills {'hasTrustDialogAccepted': True}

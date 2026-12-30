@@ -1,0 +1,25 @@
+config/claude-channel-trust=on
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · API Usage Billing
+ ▝▝   ▝▝   ~/.treehouse/demo-0da1f4/1/demo
+
+❯ : Firstmate operational input waiting: read
+  '$T/lab/state/operational-inbox/1798660614-1763fa8f8c8da4e7.msg' and handle its contents as Firstmate
+  operational input.
+
+● MOCK-API: brief received, worker is running.
+
+✻ Crunched for 0s · done 7:56 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+--- trust store
+$T/home/.treehouse/demo-0da1f4/1/demo {'hasTrustDialogAccepted': True}
+$T/lab/projects/demo {'hasTrustDialogAccepted': True}
+$T/lab/state/operational-inbox {'hasTrustDialogAccepted': True}
+$T/lab/state/s-on.inbox {'hasTrustDialogAccepted': True}
+$T/lab/data/s-on {'hasTrustDialogAccepted': True}
+{run-worktree}/.agents/skills {'hasTrustDialogAccepted': True}

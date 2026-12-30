@@ -1,0 +1,21 @@
+secondmate spawn, parent setting on
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 · API Usage Billing
+ ▝▝   ▝▝   $T/sm
+
+❯ : Firstmate operational input waiting: read
+  '$T/sm/state/operational-inbox/1798660750-6f79bf69e58a0d81.msg' and handle its contents as Firstmate
+  operational input.
+
+● MOCK-API: brief received, worker is running.
+
+✻ Worked for 0s · done 7:59 PM
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)
+--- trust store
+$T/sm {'hasTrustDialogAccepted': True}
+$T/lab/state/sm1.inbox {'hasTrustDialogAccepted': True}

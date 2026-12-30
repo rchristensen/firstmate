@@ -1,0 +1,34 @@
+HEAD b8e82abb8f9d5a7b517582e9cd00ba7177f7f4c1
+parents 342faff4a9460970958ee38d3ee3f4bb6bf6c156 76a8cb175ca9a518c2f5bb0a44f4bca4579ea1a5
+published head 342faff4 is an ancestor
+main 76a8cb17 is an ancestor
+upstream main now: 76a8cb175ca9a518c2f5bb0a44f4bca4579ea1a5
+no conflicts against main
+FM_TEST_COVERAGE ok total=366 parallel=27 parallel_max_ms=1387786 parallel_imbalance_ms=220 parallel_unhinted=0 serial=323 serial_shards=19 serial_unhinted=7 serial_max_ms=959433 serial_budget_ms=900000 herdr=16
+coverage rc=0
+scheduled rc=0
+header notes in merge (from each side):
+# Firstmate CI portable timing hints.
+# Each duration_ms is the median successful sample of that tests/*.test.sh
+# script across the listed green main CI runs, taking one sample per run.
+# Failed scripts are ignored so a timeout does not become a packing weight.
+# bin/fm-test-run.sh reads this file to pack portable parallel and serial shards.
+# source_runs: 47097184207 47088910373 47083511760 46952505319 46917905059 46836205214 46804713521
+# refreshed: 2026-12-03
+# fm-mail-check carries its measured sample plus the budget timeouts its
+# new .env budget cases wait out, pending a refresh from green CI.
+# fm-claude-add-dir-trust-live uses the Linux skip duration measured with
+# PATH=/usr/bin:/bin and Claude absent on 2026-11-17, pending green CI timings.
+# The fm-afk-inject-hc-smoke weight is provisional for the portable lane,
+# where the script takes the optional-binary skip path (86 ms locally).
+# fm-wake-drain-result-replay is a provisional scaled local measurement,
+# pending a refresh from green CI.
+path	duration_ms
+tests/fm-abacusai-harness.test.sh	15000
+tests/fm-abacusai-signals-live-e2e.test.sh	345
+tests/fm-quarscope-harness.test.sh	12000
+tests/fm-quarscope-signals-live-e2e.test.sh	400
+tests/fm-afk-contract.test.sh	11737
+tests/fm-afk-inject-e2e.test.sh	41251
+tests/fm-afk-inject-hc-smoke.test.sh	250
+tests/fm-afk-inject-herdr-e2e.test.sh	59547

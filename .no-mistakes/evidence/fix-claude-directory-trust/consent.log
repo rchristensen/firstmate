@@ -1,0 +1,7 @@
+project entry had standing external-import consent
+$T/lab/projects/demo {'hasClaudeMdExternalIncludesApproved': True, 'hasClaudeMdExternalIncludesWarningShown': True, 'hasTrustDialogAccepted': True}
+$T/home/.treehouse/demo-0da1f4/5/demo {'hasTrustDialogAccepted': True, 'hasClaudeMdExternalIncludesApproved': True, 'hasClaudeMdExternalIncludesWarningShown': True}
+$T/lab/state/operational-inbox {'hasTrustDialogAccepted': True}
+$T/lab/state/s-consent.inbox {'hasTrustDialogAccepted': True}
+$T/lab/data/s-consent {'hasTrustDialogAccepted': True}
+{run-worktree}/.agents/skills {'hasTrustDialogAccepted': True}
