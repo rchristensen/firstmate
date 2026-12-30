@@ -1,0 +1,19 @@
+lab core session fm-hclab-handoff-432315-13641 ready (server pid 432374)
+trusted: /tmp/fm-sh-hc.8J1ATO/fm
+# hc 0.1.14, 2.1.358 (Claude Code), terminal fm-hclab-handoff-432315-13641:t1
+# Claude setup readiness launch=exec-claude state=live native=idle foreground=unreported exit=unreported capture=ok glyph=present composer=empty dialog=none
+# Claude after hand-back native=done
+# native=working
+
+✢ Mustering… (22s)
+  ⎿  Tip: Use /statusline to add your own status line below the prompt
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ don't ask on (shift+tab to cycle) · esc to interrupt
+1798660686	retry	host-432916-1798660672	deferred
+1798660698	retry	host-432916-1798660672	deferred
+ok - a busy Claude defers the retry
+FM_TEST_COMPLETE
+removed lab trust: /tmp/fm-sh-hc.8J1ATO/fm

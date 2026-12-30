@@ -1,0 +1,9 @@
+lab core session fm-hclab-handoff-408408-11212 ready (server pid 408468)
+trusted: /tmp/fm-sh-hc.WdQCd2/fm
+# hc 0.1.14, 2.1.358 (Claude Code), terminal fm-hclab-handoff-408408-11212:t1
+# Claude setup readiness launch=exec-claude state=live native=idle foreground=unreported exit=unreported capture=ok glyph=present composer=empty dialog=none
+# Claude after hand-back native=done
+1798660600	retry	host-409015-1798660585	empty
+ok - hc live e2e: Claude recovered a lost continuation through its inherited terminal and acknowledged the queued check
+FM_TEST_COMPLETE
+removed lab trust: /tmp/fm-sh-hc.WdQCd2/fm
