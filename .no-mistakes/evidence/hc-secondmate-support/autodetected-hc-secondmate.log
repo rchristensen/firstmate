@@ -1,0 +1,44 @@
+lab core session fm-hclab-smate-84000-11537 ready (server pid 84165)
+$ HC_TERMINAL_ID=t1 HC_TERMINAL_SOCKET=<lab socket> fm-spawn.sh smhc83020 <mate home> --secondmate   # no --backend, no config/backend
+NOTICE: auto-detected a Herdr-app-projected terminal (fm-hclab-smate-84000-11537:t1 carries a herdr.space label) - spawning into the EXPERIMENTAL hc backend with Herdr app presentation (herdr.space/herdr.tab labels). Set config/backend or pass --backend <name> to opt out.
+spawned smhc83020 harness=opencode kind=secondmate mode=secondmate yolo=off window=fm-hclab-smate-84000-11537:t2 worktree=/tmp/fm-backend-hc-smate.hnl8LO/mate
+spawn exit 0
+--- record
+window=fm-hclab-smate-84000-11537:t2
+kind=secondmate
+backend=hc
+backend_detect=app-terminal
+hc_session=fm-hclab-smate-84000-11537
+hc_terminal=t2
+agent state: alive
+--- core labels
+{
+  "state": "live",
+  "labels": {
+    "firstmate.home": "firstmate-22a01d53",
+    "firstmate.task": "fm-smhc83020",
+    "herdr.space": "fm-2ndmate-smhc83020-2a794770",
+    "herdr.tab": "firstmate-22a01d53-fm-smhc83020"
+  }
+}
+$ fm-send.sh smhc83020 ...
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the requested message WILL still be sent.
+●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+send exit 0
+--- mate terminal screen
+/tmp/fm-backend-hc-smate.hnl8LO/mate $ export GOTMPDIR=/tmp/fm-smhc83020/gotmp
+/tmp/fm-backend-hc-smate.hnl8LO/mate $ export COMPACT_ADVISER_DISABLE=1
+/tmp/fm-backend-hc-smate.hnl8LO/mate $ export FM_HOME='/tmp/fm-backend-hc-smate.hnl8LO/mate'
+/tmp/fm-backend-hc-smate.hnl8LO/mate $ . '/tmp/fm-smhc83020+f760b4d61aa0cdc1eeed43ce7e4fa91f3edc707dfc187813646e4ec82f5bb91e/launch.s1798665583.84534.4749.sh'
+: Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'smhc83020.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+$ fm-teardown.sh smhc83020
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown smhc83020 complete (window fm-hclab-smate-84000-11537:t2, worktree /tmp/fm-backend-hc-smate.hnl8LO/mate)
+teardown exit 0
+hc get after retirement exit 3 (3 = gone)
+FM_TEST_COMPLETE

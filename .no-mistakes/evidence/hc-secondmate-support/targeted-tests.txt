@@ -1,0 +1,10 @@
+== fm-backend-hc: fm-backend-hc exit 0 ok=22 not_ok=0
+== fm-backend: fm-backend exit 0 ok=46 not_ok=0
+== fm-secondmate-liveness: fm-secondmate-liveness exit 0 ok=44 not_ok=0
+== fm-remote-secondmate-hc: fm-remote-secondmate-hc exit 0 ok=8 not_ok=0
+== fm-remote-doctor: fm-remote-doctor exit 0 ok=50 not_ok=0
+== fm-backend-t3code: fm-backend-t3code exit 0 ok=90 not_ok=0
+== fm-on: fm-on exit 0 ok=19 not_ok=0
+== fm-hc-lab: fm-hc-lab exit 0 ok=2 not_ok=0
+== fm-remote-secondmate-lifecycle-e2e (rerun alone): exit 0 ok=44
+ALL TESTS PASSED

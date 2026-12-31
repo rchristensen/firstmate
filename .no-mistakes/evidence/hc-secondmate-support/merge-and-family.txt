@@ -1,0 +1,42 @@
+PR head on GitHub: ec5d554e; base/upstream main: 76a8cb17
+$ git merge-tree --write-tree 76a8cb17 ec5d554e   # before
+54b63a753a47d0a67fa69932b1bdd232a14e00f7
+bin/fm-test-run.sh
+docs/hc-backend.md
+docs/verification/runtime-backends.md
+
+Auto-merging bin/backends/hc.sh
+Auto-merging bin/fm-backend.sh
+Auto-merging bin/fm-control.sh
+Auto-merging bin/fm-pending-reply-lib.sh
+Auto-merging bin/fm-spawn.sh
+Auto-merging bin/fm-test-run.sh
+CONFLICT (content): Merge conflict in bin/fm-test-run.sh
+Auto-merging docs/agent-control.md
+Auto-merging docs/architecture.md
+Auto-merging docs/configuration.md
+Auto-merging docs/hc-backend.md
+CONFLICT (content): Merge conflict in docs/hc-backend.md
+Auto-merging docs/scripts.md
+Auto-merging docs/trace-context.md
+Auto-merging docs/verification/runtime-backends.md
+CONFLICT (content): Merge conflict in docs/verification/runtime-backends.md
+Auto-merging tests/fm-backend-hc.test.sh
+Auto-merging tests/fm-backend.test.sh
+Auto-merging tests/lib.sh
+exit 1
+$ git merge-tree --write-tree 76a8cb17 c280e1d6   # after
+72f2afe781602baa71c3c51c8f38e325ec48ff9d
+exit 0
+$ git merge-base --is-ancestor 76a8cb17 c280e1d6
+exit 0
+$ bin/fm-test-run.sh --list --family hc
+tests/fm-afk-inject-hc-smoke.test.sh
+tests/fm-backend-hc-appdetect-smoke.test.sh
+tests/fm-backend-hc-secondmate-smoke.test.sh
+tests/fm-backend-hc-smoke.test.sh
+tests/fm-backend-hc.test.sh
+tests/fm-remote-secondmate-hc-smoke.test.sh
+$ bin/fm-test-run.sh --check-coverage
+FM_TEST_COVERAGE ok total=368 parallel=27 parallel_max_ms=1387786 parallel_imbalance_ms=220 parallel_unhinted=0 serial=325 serial_shards=19 serial_unhinted=10 serial_max_ms=959433 serial_budget_ms=900000 herdr=16
+exit 0
